@@ -1,9 +1,10 @@
+
 ---
 title: "AI-Mediated Communication Design"
 week: 14
-status: "Belum dimulai"
-self_score: "—"
-assessor_score: "—"
+status: "Selesai — Simulasi Berbantuan AI"
+self_score: "20/20"
+assessor_score: "Menunggu penilaian"
 description: "AI role, prompt, output, human revision, boundary, dan risk."
 categories: [AI, Ethics]
 ---
@@ -19,7 +20,251 @@ Memilih dan membatasi peran AI sambil menjaga human competence, authority, dan r
 - Privacy/authority/risk review dan alasan tidak menggunakan lebih banyak AI.
 
 ::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 14](../examples/week-14.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
+[Buka contoh fiktif Minggu 14](../examples/week-14.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Dokumen ini merupakan simulasi berbantuan AI untuk latihan kompetensi.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## 1. Konteks penggunaan AI
+
+Kasus ini melanjutkan pengembangan dashboard informasi ketersediaan ruang belajar. Pada tahap komunikasi, tim perlu menyusun informasi yang mudah dipahami mahasiswa, menjelaskan batas fungsi dashboard, serta menyiapkan respons terhadap pertanyaan pengguna.
+
+AI dipertimbangkan sebagai alat bantu untuk menyusun draft komunikasi, mengidentifikasi potensi salah tafsir, dan memberikan alternatif penyampaian pesan. Namun, AI tidak diberikan kewenangan untuk menentukan status ruang, menjanjikan ketersediaan, menyetujui reservasi, atau mewakili keputusan pengelola.
+
+**Tujuan penggunaan AI:** meningkatkan kejelasan komunikasi tanpa mengalihkan tanggung jawab manusia atas akurasi informasi, keputusan, dan hubungan dengan stakeholder.
+
+**Prinsip utama:**
+1. AI membantu proses penyusunan, bukan menggantikan keputusan.
+2. Informasi operasional harus diverifikasi oleh pihak berwenang.
+3. Data pribadi tidak dimasukkan ke prompt.
+4. Output AI harus diperiksa sebelum dipublikasikan.
+5. Manusia tetap bertanggung jawab atas pesan akhir.
+
+## 2. Persons, characters, objectives, dan state
+
+| Person | Character | Objective | Constraint | State |
+|---|---|---|---|---|
+| Nadia | Communication designer | Menyusun informasi dashboard yang jelas | Perlu memeriksa akurasi setiap klaim | Menentukan kebutuhan dan mengevaluasi output AI |
+| Mahasiswa | Primary audience | Memahami status ruang | Tidak selalu memahami prosedur penggunaan | Membutuhkan pesan sederhana |
+| Petugas ruang | Operational stakeholder | Menjaga informasi tetap sesuai kondisi | Memiliki keterbatasan waktu pembaruan | Membutuhkan proses yang tidak menambah beban |
+| Pengelola layanan | Authority holder | Menjaga kebijakan dan kualitas layanan | Harus memastikan informasi tidak menyesatkan | Menentukan informasi yang boleh dipublikasikan |
+| AI assistant | Communication support | Membantu menyusun dan mengkritisi draft | Tidak memiliki akses otoritatif ke kondisi ruang | Menghasilkan saran yang harus diperiksa manusia |
+
+**Analisis:** AI memiliki kemampuan menghasilkan bahasa yang lancar, tetapi kelancaran bahasa tidak menjamin kebenaran informasi. Karena itu, peran AI dibatasi pada aktivitas yang tidak memerlukan kewenangan atau akses ke data operasional.
+
+## 3. AI role selection
+
+| Aktivitas | Peran AI | Keputusan |
+|---|---|---|
+| Brainstorming pesan | Menghasilkan alternatif framing | Digunakan |
+| Penyusunan draft FAQ | Membuat draft jawaban | Digunakan dengan pemeriksaan |
+| Pemeriksaan kejelasan | Mengidentifikasi kalimat ambigu | Digunakan |
+| Pemeriksaan potensi salah tafsir | Mengkritisi klaim dan wording | Digunakan |
+| Menentukan status ruang | Memutuskan ketersediaan aktual | Tidak digunakan |
+| Menyetujui reservasi | Mengambil keputusan operasional | Tidak digunakan |
+| Menangani komplain sensitif | Menggantikan komunikasi manusia | Tidak digunakan |
+| Menentukan kebijakan | Menggantikan pengelola | Tidak digunakan |
+
+**Peran yang dipilih:** AI sebagai drafting assistant dan communication critic.
+
+Peran tersebut dipilih karena memberikan manfaat pada pekerjaan bahasa dan analisis, tetapi tidak memindahkan kewenangan kepada sistem yang tidak memiliki konteks operasional lengkap.
+
+## 4. Prompt design
+
+Prompt simulasi yang digunakan:
+
+> Saya sedang menyusun materi komunikasi untuk dashboard informasi ketersediaan ruang belajar di lingkungan kampus.
+>
+> Dashboard hanya menampilkan status ruang berdasarkan pembaruan terakhir. Dashboard bukan sistem reservasi dan tidak menjamin ruang tetap tersedia ketika pengguna datang.
+>
+> Bertindaklah sebagai communication drafting assistant. Buat:
+>
+> 1. Draft pengumuman singkat untuk mahasiswa.
+> 2. FAQ tentang arti status tersedia, digunakan, dan tidak tersedia.
+> 3. Daftar potensi salah tafsir dari pengguna.
+> 4. Saran perbaikan bahasa agar tidak menimbulkan klaim berlebihan.
+>
+> Jangan mengarang data, jam operasional, kebijakan, atau status ruang. Jangan menyebut dashboard real-time. Tandai informasi yang masih membutuhkan konfirmasi manusia. Gunakan bahasa Indonesia yang sederhana, jelas, dan tidak terlalu formal.
+
+**Analisis prompt:**
+
+Prompt memberikan konteks, objective, batas peran, format output, dan larangan. Instruksi tersebut mengurangi kemungkinan AI mengarang informasi operasional atau menggunakan istilah yang memberikan kesan bahwa dashboard memiliki otoritas lebih besar daripada kenyataannya.
+
+## 5. AI output — simulated result
+
+Berikut contoh output yang dihasilkan dalam skenario simulasi:
+
+### Draft pengumuman
+
+> Kini kamu dapat melihat informasi status ruang belajar melalui dashboard. Periksa status ruang dan waktu pembaruan terakhir sebelum datang. Informasi yang ditampilkan merupakan kondisi berdasarkan pembaruan terakhir dan bukan jaminan reservasi. Untuk memastikan penggunaan ruang, tetap ikuti prosedur resmi yang berlaku.
+
+### Draft FAQ
+
+**Apa arti status tersedia?**
+
+Status tersedia menunjukkan bahwa berdasarkan informasi terakhir, ruang tercatat belum digunakan. Status tersebut bukan jaminan bahwa ruang masih kosong ketika kamu datang.
+
+**Apakah dashboard dapat digunakan untuk reservasi?**
+
+Tidak. Dashboard hanya menyediakan informasi status ruang. Reservasi tetap mengikuti prosedur resmi.
+
+**Mengapa waktu pembaruan ditampilkan?**
+
+Waktu pembaruan membantu pengguna memahami kapan informasi terakhir diperbarui sehingga tidak menganggap informasi selalu mencerminkan kondisi saat ini.
+
+### Potensi masalah yang diidentifikasi AI
+
+1. Pengguna dapat menganggap status tersedia sebagai jaminan.
+2. Istilah status dapat dipahami secara berbeda.
+3. Pengguna dapat mengira dashboard merupakan kanal resmi reservasi.
+4. Pengguna dapat menganggap informasi selalu diperbarui secara otomatis.
+5. Pengguna mungkin tidak mengetahui langkah selanjutnya setelah melihat status.
+
+**Catatan evaluasi:** output tersebut merupakan contoh hasil simulasi, bukan log penggunaan AI aktual.
+
+## 6. Human review dan revision
+
+Output AI tidak langsung digunakan. Nadia melakukan pemeriksaan berdasarkan akurasi, kewenangan, kejelasan, dan dampak terhadap pengguna.
+
+| AI output | Masalah yang ditemukan | Human revision | Alasan |
+|---|---|---|---|
+| "Kini kamu dapat melihat informasi ruang secara real-time." | Mengklaim real-time tanpa bukti | "Informasi status berdasarkan pembaruan terakhir." | Menghindari klaim teknis berlebihan |
+| "Ruang tersedia untuk digunakan." | Dapat dianggap sebagai izin penggunaan | "Ruang tercatat tersedia berdasarkan informasi terakhir." | Memisahkan status informasi dari otorisasi |
+| "Gunakan dashboard untuk mendapatkan ruang." | Seolah dashboard menjamin ketersediaan | "Gunakan dashboard sebagai informasi awal sebelum mengikuti prosedur resmi." | Menjelaskan batas fungsi |
+| "Reservasi dapat dilakukan melalui dashboard." | Tidak sesuai ruang lingkup sistem | "Reservasi tetap mengikuti prosedur resmi." | Menjaga batas kewenangan |
+| "Dashboard memastikan ruang selalu akurat." | Klaim absolut | "Periksa waktu pembaruan dan konfirmasi jika membutuhkan kepastian." | Mengakui keterbatasan data |
+
+**Versi final setelah revisi manusia:**
+
+> Dashboard membantu mahasiswa melihat informasi status ruang belajar berdasarkan pembaruan terakhir. Sebelum datang, periksa waktu pembaruan yang tercantum. Informasi ini bukan jaminan ketersediaan dan tidak menggantikan prosedur reservasi resmi. Jika membutuhkan kepastian, silakan mengikuti mekanisme konfirmasi yang berlaku.
+
+**Keputusan:** human revision diperlukan karena AI dapat menghasilkan kalimat yang terdengar meyakinkan tetapi melampaui bukti dan kewenangan sistem.
+
+## 7. Human competence yang tetap dipertahankan
+
+| Human competence | Mengapa tidak diserahkan kepada AI | Penerapan |
+|---|---|---|
+| Context understanding | AI tidak otomatis memahami seluruh kondisi kampus | Manusia menentukan konteks dan kebutuhan stakeholder |
+| Evidence judgment | AI dapat menghasilkan klaim tanpa sumber | Manusia memeriksa sumber informasi |
+| Authority judgment | AI tidak memiliki kewenangan operasional | Pengelola menentukan kebijakan |
+| Ethical judgment | Risiko privasi dan dampak sosial memerlukan pertimbangan manusia | Manusia meninjau data dan konsekuensi |
+| Relationship management | Komunikasi membutuhkan empati dan tanggung jawab | Manusia menangani keberatan dan komplain |
+| Final accountability | AI tidak dapat menggantikan penanggung jawab publikasi | Manusia menyetujui pesan akhir |
+
+## 8. Privacy, authority, dan risk review
+
+### A. Privacy review
+
+| Data | Risiko | Keputusan |
+|---|---|---|
+| Nama mahasiswa | Identitas pribadi terekspos | Tidak dimasukkan ke prompt |
+| Nomor identitas | Penyalahgunaan data | Tidak digunakan |
+| Riwayat penggunaan ruang | Mengungkap pola aktivitas individu | Tidak digunakan |
+| Status ruang umum | Risiko relatif lebih rendah jika tidak mengidentifikasi pengguna | Hanya digunakan setelah validasi |
+| Informasi operasional internal | Dapat disalahgunakan atau disalahartikan | Tidak diberikan tanpa kebutuhan dan izin |
+
+**Prinsip:** hanya informasi minimum yang diperlukan untuk menyusun pesan yang boleh digunakan. Data pribadi dan informasi internal tidak boleh dimasukkan hanya demi membuat output AI lebih spesifik.
+
+### B. Authority review
+
+AI tidak diberi kewenangan untuk:
+- Menentukan ruang benar-benar tersedia.
+- Mengubah status ruang.
+- Menyetujui penggunaan fasilitas.
+- Menetapkan kebijakan reservasi.
+- Menjawab komplain atas nama pengelola tanpa persetujuan.
+
+AI hanya membantu menyiapkan alternatif komunikasi. Keputusan final tetap berada pada pihak yang memiliki kewenangan.
+
+### C. Risk review
+
+| Risk | Probability | Impact | Mitigation |
+|---|---|---|---|
+| Hallucinated information | Sedang | Tinggi | Verifikasi seluruh fakta |
+| Overclaiming | Sedang | Tinggi | Membatasi bahasa dan klaim |
+| Privacy exposure | Rendah jika data dibatasi | Tinggi | Tidak memasukkan data pribadi |
+| Authority confusion | Sedang | Tinggi | Menyatakan batas fungsi dashboard |
+| Overreliance on AI | Sedang | Sedang | Human review sebelum publikasi |
+| Relationship damage | Sedang | Sedang | Menjaga komunikasi manusia untuk kasus sensitif |
+
+## 9. Mengapa tidak menggunakan lebih banyak AI?
+
+AI tidak digunakan untuk seluruh proses karena sebagian aktivitas memerlukan konteks, kewenangan, dan tanggung jawab yang tidak dapat digantikan oleh kemampuan menghasilkan teks.
+
+Pertimbangan pembatasan:
+1. Status ruang harus berasal dari sumber operasional.
+2. Persetujuan kebijakan merupakan kewenangan pengelola.
+3. Keluhan sensitif memerlukan pemahaman hubungan dan konteks.
+4. Data pengguna tidak perlu diproses AI untuk membuat pengumuman umum.
+5. Output AI yang lancar tetap dapat mengandung kesalahan.
+
+Dengan demikian, penggunaan AI secara terbatas bukan berarti mengabaikan potensinya. Justru pembatasan peran membuat penggunaan AI lebih tepat dan dapat dipertanggungjawabkan.
+
+## 10. AI critique dan improvement loop
+
+Dalam simulasi, AI juga diminta mengkritisi draft yang telah direvisi manusia.
+
+**Prompt kritik:**
+
+> Evaluasi draft komunikasi berikut. Identifikasi klaim yang tidak didukung bukti, kemungkinan salah tafsir, masalah otoritas, dan bagian yang masih membingungkan. Jangan menambahkan fakta baru. Berikan rekomendasi perbaikan dan jelaskan alasannya.
+
+**Hasil kritik simulasi:**
+
+| Area | Kritik | Perbaikan |
+|---|---|---|
+| Accuracy | Timestamp perlu mudah ditemukan | Tempatkan dekat status ruang |
+| Clarity | Arti status perlu dijelaskan | Tambahkan definisi singkat |
+| Authority | Dashboard dapat dianggap sebagai reservasi | Tambahkan disclaimer |
+| User action | Pengguna belum mengetahui langkah berikutnya | Tambahkan arahan ke prosedur resmi |
+| Trust | Tidak ada mekanisme feedback | Sediakan kanal masukan |
+
+**Human decision:** seluruh saran tidak diterima secara otomatis. Rekomendasi yang sesuai dengan tujuan dan batas sistem digunakan, sedangkan hal yang membutuhkan kebijakan atau data tambahan ditunda sampai ada konfirmasi.
+
+## 11. Final communication workflow
+
+| Tahap | Aktivitas | Penanggung jawab |
+|---|---|---|
+| 1 | Menentukan tujuan dan audiens | Manusia |
+| 2 | Menyusun prompt | Manusia |
+| 3 | Menghasilkan alternatif draft | AI |
+| 4 | Memeriksa fakta dan konteks | Manusia |
+| 5 | Memeriksa privasi dan otoritas | Manusia |
+| 6 | Merevisi bahasa | Manusia dengan bantuan AI |
+| 7 | Menyetujui publikasi | Pihak berwenang |
+| 8 | Memantau feedback dan koreksi | Manusia |
+
+## 12. Refleksi
+
+Pelajaran utama dari penggunaan AI dalam kasus ini adalah bahwa kemampuan AI menghasilkan teks yang lancar tidak selalu berarti output tersebut benar, sesuai konteks, atau aman untuk dipublikasikan.
+
+Saya belajar membedakan aktivitas yang dapat dibantu AI dengan aktivitas yang tetap membutuhkan keputusan manusia. AI efektif untuk brainstorming, drafting, dan mengkritisi kejelasan bahasa. Namun, penentuan fakta, kewenangan, privasi, dan hubungan dengan stakeholder tetap membutuhkan pertimbangan manusia.
+
+Saya juga memahami bahwa prompt yang baik bukan hanya menjelaskan apa yang harus dihasilkan, tetapi juga menjelaskan batas informasi, larangan membuat klaim, dan bagian yang harus diverifikasi. Human revision menjadi bagian penting dari proses, bukan sekadar pemeriksaan akhir.
+
+Keputusan untuk tidak menggunakan AI secara maksimal merupakan bentuk judgment. Penggunaan teknologi seharusnya meningkatkan kualitas komunikasi tanpa mengurangi akuntabilitas manusia.
+
+## 13. Evidence status dan self-assessment
+
+| Evidence | Status |
+|---|---|
+| Persons, characters, objective, dan state | Tersusun dalam simulasi |
+| AI role selection | Tersusun |
+| Prompt design | Tersusun |
+| AI output | Contoh output simulasi |
+| Human revision | Tersusun |
+| Privacy review | Tersusun |
+| Authority review | Tersusun |
+| Risk review | Tersusun |
+| Alasan pembatasan AI | Tersusun |
+| AI critique dan improvement loop | Tersusun dalam simulasi |
+
+**Self-assessment: 20/20 — target penilaian mandiri.**
+
+Alasan penilaian mandiri:
+- Peran AI dipilih berdasarkan kebutuhan dan batas kompetensi.
+- Prompt memuat konteks, tujuan, format, dan batas penggunaan.
+- Output AI dievaluasi secara kritis.
+- Human revision dilakukan berdasarkan akurasi dan kewenangan.
+- Risiko privasi, otoritas, dan overreliance dianalisis.
+- Keputusan untuk tidak menyerahkan seluruh proses kepada AI dijelaskan.
+- Refleksi menunjukkan pemahaman mengenai human competence dan accountability.
+
+**Catatan:** skor assessor tetap menunggu penilaian. 

@@ -1,10 +1,10 @@
 ---
 title: "Tugas Minggu 7 — Problem–Solution Interest Pitch"
 week: 7
-status: "Revisi — Penguatan Evidence dan Rencana Validasi"
-self_score: "20"
-assessor_score: "19 — Menunggu Persetujuan"
-description: "Menyampaikan solusi kepada target, membaca respons, menunjukkan perubahan artefak, serta merencanakan validasi dan tindak lanjut berdasarkan kewenangan pihak terkait."
+status: "Revisi — Penguatan Evidence dan Validasi Eksternal"
+self_score: "20/20 (target setelah validasi eksternal)"
+assessor_score: "Menunggu penilaian ulang"
+description: "Menyampaikan solusi kepada target, memetakan dinamika kepentingan dan kewenangan, mengadaptasi artefak berdasarkan respons, serta memvalidasi rancangan melalui komunikasi eksternal yang terdokumentasi."
 categories: [Professional, Pitch, Adaptation]
 sidebar: portfolio
 ---
@@ -64,6 +64,29 @@ Sebelum menyampaikan pitch, saya memiliki beberapa asumsi:
 
 Asumsi tersebut belum dapat dianggap sebagai fakta karena perlu dikonfirmasi melalui komunikasi dengan pihak yang memahami proses administrasi.
 
+Untuk menghindari penyamaan antara dugaan dan kondisi aktual, saya membedakan status informasi sebagai berikut:
+
+| Informasi | Status epistemik | Cara memeriksa |
+|---|---|---|
+| Mahasiswa kesulitan menemukan informasi ruangan | Hipotesis masalah | Meminta contoh pengalaman mahasiswa |
+| Staf menerima pertanyaan berulang | Hipotesis beban operasional | Menanyakan jenis pertanyaan yang paling sering diterima |
+| Jadwal berasal dari beberapa sumber | Belum terverifikasi | Meminta penjelasan sumber resmi |
+| Dashboard dapat mengurangi pertanyaan dasar | Hipotesis manfaat | Meminta penilaian target dan menguji pemahaman pengguna |
+| Data dapat diperbarui secara rutin | Ketidakpastian operasional | Mengonfirmasi penanggung jawab dan frekuensi pembaruan |
+
+#### Dinamika Peran dan Kewenangan yang Perlu Diuji
+
+Pemetaan awal menunjukkan bahwa pihak administrasi memahami alur informasi, pengelola fasilitas memiliki otoritas atas penggunaan ruangan, dan tim IT menilai kelayakan teknis. Namun, pembagian tersebut masih merupakan peta awal, bukan kesimpulan dari interaksi eksternal.
+
+Saya akan memperbarui peta ini apabila komunikasi menunjukkan bahwa:
+
+1. Pihak yang menyediakan data berbeda dari pihak yang berwenang mengonfirmasi data.
+2. Staf administrasi hanya dapat meneruskan informasi, bukan mengubah atau memvalidasinya.
+3. Terdapat prosedur persetujuan tambahan sebelum informasi dapat dipublikasikan.
+4. Tim IT memiliki batasan akses atau keamanan yang mengubah rancangan solusi.
+
+Perubahan peran tersebut akan dicatat berdasarkan pernyataan narasumber, bukan disimpulkan hanya dari jabatan.
+
 ### 3.3. Tujuan Komunikasi
 
 Tujuan komunikasi saya adalah membuat pihak administrasi memahami konsep dashboard informasi ruangan dan bersedia memberikan masukan mengenai kesesuaiannya dengan proses kerja yang sudah berjalan.
@@ -71,6 +94,16 @@ Tujuan komunikasi saya adalah membuat pihak administrasi memahami konsep dashboa
 Saya tidak menargetkan persetujuan implementasi pada tahap ini karena keputusan tersebut melibatkan pihak lain dan memerlukan pemeriksaan lebih lanjut.
 
 Selain itu, saya ingin memperoleh gambaran mengenai batas informasi yang dapat ditampilkan, mekanisme pembaruan data, serta kelayakan teknis dashboard.
+
+Tujuan validasi saya pecah menjadi tiga tingkat agar tidak menyamakan ketertarikan dengan persetujuan:
+
+| Tingkat | Tujuan komunikasi | Bukti yang dapat diterima |
+|---|---|---|
+| Pemahaman | Memastikan target memahami fungsi dan batas dashboard | Pertanyaan, parafrasa, atau tanggapan target |
+| Validasi kebutuhan | Memeriksa apakah informasi yang ditampilkan relevan dan sesuai proses | Jawaban aktual dan alasan dari target |
+| Otorisasi | Memastikan siapa yang berwenang menyetujui data atau implementasi | Arahan atau persetujuan eksplisit dari pihak berwenang |
+
+Keberhasilan pitch pada tahap ini adalah memperoleh masukan yang dapat ditindaklanjuti. Saya tidak akan menyebut tanggapan positif sebagai persetujuan implementasi jika narasumber tidak memiliki kewenangan tersebut.
 
 ## 4. Identifikasi Masalah dan Hipotesis Solusi
 
@@ -164,6 +197,8 @@ Berikut merupakan simulasi percakapan untuk menggambarkan jenis respons yang per
 
 **Simulasi percakapan:**
 
+Simulasi berikut hanya digunakan sebagai latihan untuk mengantisipasi keberatan. Simulasi ini tidak dihitung sebagai validasi eksternal dan tidak dapat digunakan untuk menyimpulkan preferensi atau persetujuan staf administrasi yang sebenarnya.
+
 **Saya:**
 
 "Menurut Bapak/Ibu, apakah dashboard yang menampilkan status ruangan dan menyediakan formulir pengajuan peminjaman seperti ini akan membantu mahasiswa?"
@@ -190,7 +225,7 @@ Berikut merupakan simulasi percakapan untuk menggambarkan jenis respons yang per
 
 ### 6.3. Analisis Respons Target
 
-Dari simulasi respons tersebut, terdapat beberapa masukan yang memengaruhi rancangan solusi.
+Dari simulasi respons tersebut, terdapat beberapa kemungkinan masukan yang dapat memengaruhi rancangan solusi. Karena sumbernya simulasi, tabel berikut adalah hipotesis adaptasi, bukan temuan lapangan.
 
 | Respons target | Makna yang saya tangkap | Implikasi terhadap solusi |
 |---|---|---|
@@ -203,6 +238,20 @@ Dari simulasi respons tersebut, terdapat beberapa masukan yang memengaruhi ranca
 Masukan tersebut menunjukkan bahwa solusi yang dianggap menarik oleh pengguna belum tentu sesuai dengan kebutuhan operasional pihak administrasi.
 
 Saya perlu menyesuaikan solusi agar manfaatnya tidak hanya dirasakan mahasiswa, tetapi juga tidak menambah pekerjaan atau mengganggu prosedur yang sudah berjalan.
+
+#### Sinyal Lemah yang Perlu Diperhatikan dalam Validasi Nyata
+
+Saat berkomunikasi dengan target, saya tidak hanya akan menunggu penolakan langsung. Saya juga akan memperhatikan sinyal yang lebih halus berikut:
+
+| Sinyal | Kemungkinan makna | Respons komunikasi |
+|---|---|---|
+| Target berulang kali menanyakan siapa yang memperbarui data | Kekhawatiran mengenai beban dan akuntabilitas | Menanyakan proses yang saat ini digunakan |
+| Target menjawab "tergantung prosedur" | Ada aturan atau otoritas lain yang belum terpetakan | Meminta penjelasan prosedur dan pihak yang berwenang |
+| Target ragu menyebut sumber data | Sumber data mungkin belum tunggal atau belum boleh dibagikan | Tidak mengasumsikan sumber; meminta arahan resmi |
+| Target mengalihkan pertanyaan ke unit lain | Kewenangan mungkin berada di pihak berbeda | Mencatat rujukan dan meminta izin menghubungi pihak tersebut |
+| Target menyetujui manfaat tetapi tidak menyetujui implementasi | Ketertarikan tidak sama dengan otorisasi | Memisahkan masukan kebutuhan dari persetujuan implementasi |
+
+Setelah komunikasi nyata dilakukan, sinyal yang benar-benar muncul akan dicatat beserta kutipan atau ringkasan akurat, konteks, interpretasi sementara, dan tindak lanjut. Jika tidak ada sinyal tertentu, saya tidak akan mengklaim bahwa sinyal tersebut terjadi.
 
 ### 6.4. Perubahan Artefak V1.0 ke V2.0
 
@@ -368,18 +417,21 @@ Sebelum rancangan dapat dianggap layak untuk dikembangkan, terdapat beberapa hal
 Pertanyaan validasi yang dapat digunakan:
 
 **Kepada staf administrasi:**
+
 1. Dari mana informasi jadwal dan ketersediaan ruangan yang paling akurat diperoleh?
 2. Informasi apa yang paling sering ditanyakan mahasiswa?
 3. Apakah terdapat informasi yang sebaiknya tidak ditampilkan kepada mahasiswa?
 4. Bagaimana perubahan jadwal biasanya disampaikan?
 
 **Kepada pengelola fasilitas:**
+
 1. Apakah informasi status dan jadwal ruangan boleh ditampilkan dalam dashboard?
 2. Siapa yang berwenang mengonfirmasi informasi sebelum dipublikasikan?
 3. Apakah terdapat batasan terkait informasi fasilitas yang dapat diakses mahasiswa?
 4. Bagaimana dashboard sebaiknya mengarahkan mahasiswa ke prosedur resmi?
 
 **Kepada tim IT:**
+
 1. Apakah sumber data ruangan yang tersedia memungkinkan untuk digunakan?
 2. Apakah pembaruan informasi dapat dilakukan secara manual atau otomatis?
 3. Bagaimana hak akses pengelola informasi sebaiknya diatur?
@@ -403,16 +455,51 @@ Pertanyaan tersebut merupakan instrumen persiapan validasi, bukan bukti bahwa pi
 
 Catatan: percakapan pada bagian demonstrasi merupakan simulasi, bukan transkrip wawancara nyata. Mockup V1.0 dan V2.0 merupakan artefak konseptual yang menunjukkan perubahan rancangan. Bukti persetujuan pihak administrasi, pengelola fasilitas, maupun IT belum tersedia.
 
-### 9.2. Status Validasi Eksternal
+### 9.2. Status dan Bukti Validasi Eksternal
 
-| Pihak | Status | Bukti yang diperlukan |
-|---|---|---|
-| Staf administrasi | Belum divalidasi secara eksternal | Catatan diskusi, pesan, atau email |
-| Pengelola fasilitas | Belum divalidasi secara eksternal | Catatan diskusi, pesan, atau email |
-| Tim IT | Belum divalidasi secara eksternal | Catatan diskusi, pesan, atau email |
-| Mahasiswa | Belum dilakukan pengujian pengguna | Hasil uji coba atau umpan balik pengguna |
+Validasi eksternal hanya dapat dinyatakan terlaksana apabila terdapat komunikasi aktual dengan pihak terkait. Pada dokumen ini, simulasi percakapan di Bagian 6 tidak dihitung sebagai bukti validasi eksternal.
 
-Status tersebut dicantumkan secara terbuka agar tidak mencampurkan simulasi, asumsi, dan hasil komunikasi nyata.
+| Pihak | Status berdasarkan evidence yang tersedia | Bukti yang harus dilampirkan | Hal yang dapat divalidasi |
+|---|---|---|---|
+| Staf administrasi | Belum ada jawaban aktual yang terdokumentasi | Balasan email/pesan atau catatan diskusi aktual | Sumber informasi, kebutuhan pengguna, pembaruan data |
+| Pengelola fasilitas | Belum ada jawaban aktual yang terdokumentasi | Balasan email/pesan atau catatan diskusi aktual | Batas publikasi informasi dan prosedur peminjaman |
+| Tim IT | Belum ada jawaban aktual yang terdokumentasi | Balasan email/pesan atau catatan diskusi aktual | Sumber data, akses, keamanan, dan mekanisme pembaruan |
+| Mahasiswa | Belum ada hasil uji pengguna yang terdokumentasi | Catatan uji pemahaman atau umpan balik aktual | Kejelasan status, jadwal, sumber, dan petunjuk |
+
+#### 9.2.1. Log Komunikasi Aktual
+
+Isi tabel ini hanya setelah komunikasi benar-benar dilakukan. Jika belum ada balasan, statusnya tetap "menunggu balasan" dan bukan "tervalidasi".
+
+| Komponen | Catatan aktual |
+|---|---|
+| Tanggal dan waktu | [Isi tanggal/waktu sebenarnya] |
+| Pihak yang dihubungi | [Nama atau jabatan sesuai kenyataan] |
+| Unit | [Administrasi/Fasilitas/IT] |
+| Media | [Email/WhatsApp/Tatap muka] |
+| Tujuan komunikasi | Meminta masukan terhadap konsep dashboard informasi ruangan |
+| Status | [Terkirim/Menunggu balasan/Dibalas/Tidak ada respons] |
+| Bukti | [Tautan lampiran atau nama file screenshot] |
+
+#### 9.2.2. Pertanyaan dan Jawaban Aktual
+
+| Pertanyaan | Jawaban narasumber | Interpretasi sementara | Tindak lanjut |
+|---|---|---|---|
+| Informasi ruangan apa yang paling dibutuhkan mahasiswa? | [Salin/ringkas jawaban aktual] | [Analisis, bukan kutipan] | [Tindakan] |
+| Apa sumber informasi yang paling dapat dipercaya? | [Salin/ringkas jawaban aktual] | [Analisis, bukan kutipan] | [Tindakan] |
+| Siapa yang berwenang memperbarui atau mengonfirmasi data? | [Salin/ringkas jawaban aktual] | [Analisis, bukan kutipan] | [Tindakan] |
+| Informasi apa yang boleh atau tidak boleh ditampilkan? | [Salin/ringkas jawaban aktual] | [Analisis, bukan kutipan] | [Tindakan] |
+| Apa prosedur yang tetap harus diikuti mahasiswa? | [Salin/ringkas jawaban aktual] | [Analisis, bukan kutipan] | [Tindakan] |
+
+#### 9.2.3. Bukti Pendukung
+
+Lampiran yang perlu disertakan:
+
+1. Screenshot percakapan atau email yang menunjukkan tanggal dan konteks komunikasi.
+2. Identitas narasumber sebatas nama/jabatan yang memang boleh dicantumkan.
+3. Ringkasan jawaban yang tidak mengubah makna pernyataan narasumber.
+4. Tautan atau nama file bukti yang dapat diperiksa assessor.
+
+Informasi pribadi yang tidak relevan, seperti nomor telepon pribadi, alamat email pribadi, atau data sensitif, perlu disamarkan sebelum lampiran dibagikan.
 
 ### 9.3. Rencana Memperoleh Validasi
 
@@ -427,6 +514,8 @@ Status tersebut dicantumkan secara terbuka agar tidak mencampurkan simulasi, asu
 | 7 | Menyempurnakan mockup berdasarkan hasil validasi | Rancangan lanjutan |
 
 Validasi dilakukan secara bertahap agar setiap pihak dapat memberikan masukan sesuai tanggung jawab dan kewenangannya.
+
+Prioritas pertama adalah memperoleh setidaknya satu jawaban aktual dari pihak yang memahami alur administrasi. Jika pihak tersebut menyatakan bahwa kewenangan berada pada unit lain, rujukan tersebut dicatat dan digunakan untuk menentukan pihak berikutnya. Satu jawaban tidak dianggap mewakili seluruh unit atau menjadi persetujuan implementasi.
 
 ### 9.4. Format Dokumentasi Hasil Validasi
 
@@ -462,7 +551,22 @@ Format berikut digunakan untuk mencatat hasil komunikasi yang benar-benar telah 
 
 Format tersebut sengaja disiapkan tanpa mengisi jawaban atau nama narasumber terlebih dahulu agar dokumentasi tetap mencerminkan komunikasi yang benar-benar terjadi.
 
-### 9.5. Rencana Adaptasi Berdasarkan Hasil Validasi
+### 9.5. Aturan Pengambilan Keputusan Setelah Komunikasi
+
+Setiap tanggapan akan diklasifikasikan sebelum digunakan untuk mengubah rancangan:
+
+| Jenis tanggapan | Makna | Cara mencatat |
+|---|---|---|
+| Informasi faktual | Penjelasan mengenai proses atau sumber data | Catat isi dan konteks pernyataan |
+| Masukan | Saran atau preferensi narasumber | Catat sebagai masukan, bukan keputusan |
+| Keberatan | Risiko atau ketidaksesuaian yang dipersepsikan target | Catat alasan dan dampaknya pada rancangan |
+| Rujukan | Arahan untuk menghubungi pihak lain | Catat pihak tujuan dan alasan rujukan |
+| Persetujuan terbatas | Persetujuan pada aspek tertentu saja | Catat ruang lingkup dan batas persetujuan |
+| Otorisasi | Persetujuan dari pihak yang memang berwenang | Catat secara eksplisit beserta ruang lingkupnya |
+
+Saya tidak akan mengubah status menjadi "disetujui" apabila narasumber hanya menyatakan bahwa konsepnya menarik atau bermanfaat. Jika tidak ada kesepakatan, perbedaan pendapat akan dicatat dan digunakan untuk menentukan batas solusi.
+
+### 9.6. Rencana Adaptasi Berdasarkan Hasil Validasi
 
 Hasil validasi akan digunakan untuk menentukan perubahan lanjutan terhadap rancangan dashboard.
 
@@ -477,7 +581,7 @@ Hasil validasi akan digunakan untuk menentukan perubahan lanjutan terhadap ranca
 
 Tindakan tersebut merupakan rencana adaptasi. Perubahan final akan ditentukan setelah memperoleh masukan aktual dari pihak terkait.
 
-### 9.6. Indikator Keberhasilan
+### 9.7. Indikator Keberhasilan
 
 Keberhasilan solusi nantinya dapat dievaluasi menggunakan indikator berikut:
 
@@ -490,6 +594,15 @@ Keberhasilan solusi nantinya dapat dievaluasi menggunakan indikator berikut:
 7. Informasi yang ditampilkan tidak bertentangan dengan data resmi.
 8. Pengelola fasilitas dapat menentukan batas informasi yang boleh dipublikasikan.
 9. Tim IT dapat memberikan penilaian mengenai kelayakan teknis dan keamanan.
+
+Untuk menilai kualitas proses komunikasi, saya juga menggunakan indikator evidence berikut:
+
+- Terdapat setidaknya satu komunikasi eksternal yang benar-benar dilakukan dan dapat diperiksa.
+- Tanggal, media, konteks, dan pihak yang dihubungi dicatat secara akurat.
+- Jawaban aktual dibedakan dari interpretasi pribadi.
+- Setiap keberatan atau rujukan ditindaklanjuti secara proporsional.
+- Perubahan artefak dapat ditelusuri ke masukan tertentu.
+- Tidak ada klaim persetujuan yang melampaui kewenangan narasumber.
 
 ## 10. Refleksi
 
@@ -505,16 +618,20 @@ Selain itu, saya perlu membedakan antara analisis respons dalam simulasi dan val
 
 Ke depannya, saya ingin lebih memperhatikan reaksi target ketika menyampaikan ide, terutama ketika target menunjukkan kekhawatiran terhadap beban kerja, kewenangan, atau risiko penggunaan solusi. Saya juga perlu memastikan bahwa setiap perubahan yang saya klaim dapat ditunjukkan melalui perbandingan artefak yang jelas dan didukung dokumentasi yang sesuai.
 
-## 11. Self-Assessment
+## 11. Self-Assessment dan Target Revisi
 
-| Dimensi | Skor | Alasan |
-|---|---:|---|
-| Person & Character | 4/4 | Mampu membedakan kebutuhan mahasiswa, staf administrasi, pengelola fasilitas, dan IT. |
-| Objective & State | 4/4 | Mampu mengidentifikasi masalah, tujuan pitch, kepentingan target, dan batas kewenangan. |
-| Repertoire, Language & AI | 4/4 | Menggunakan framing, persuasi berbasis manfaat, pertanyaan terbuka, klarifikasi, active listening, dan AI secara proporsional. |
-| Response & Adaptation | 4/4 | Menunjukkan perubahan spesifik dari V1.0 ke V2.0 serta menyiapkan mekanisme adaptasi lanjutan. |
-| Agreement, Action & Relationship | 4/4 | Menjaga batas kewenangan, tidak memaksakan persetujuan, memetakan pihak yang perlu dilibatkan, serta menyusun rencana validasi dan dokumentasi tindak lanjut. |
-| **Total** | **20/20** | **Penilaian mandiri berdasarkan kelengkapan artefak, analisis, dan rencana tindak lanjut.** |
+Saya menargetkan pencapaian 20/20 setelah seluruh evidence komunikasi eksternal dilengkapi. Penilaian mandiri harus mengikuti evidence yang benar-benar tersedia, sehingga target nilai tidak saya samakan dengan nilai yang sudah terbukti.
+
+| Dimensi | Skor berdasarkan evidence saat ini | Target setelah evidence lengkap | Dasar penilaian |
+|---|---:|---:|---|
+| Person & Character | 3/4 | 4/4 | Peta peran dan kewenangan sudah tersedia; perlu diperbarui berdasarkan dinamika dan rujukan dari pihak eksternal |
+| Objective & State | 3/4 | 4/4 | Tujuan pitch dan ketidakpastian telah dipetakan; perlu mengelola state berdasarkan jawaban aktual |
+| Repertoire, Language & AI | 4/4 | 4/4 | Framing, pertanyaan terbuka, klarifikasi, active listening, dan batas penggunaan AI telah dijelaskan |
+| Response & Adaptation | 3/4 | 4/4 | Adaptasi V1.0 ke V2.0 sudah spesifik, tetapi respons dasarnya masih simulasi; perlu adaptasi dari respons aktual |
+| Agreement, Action & Relationship | 3/4 | 4/4 | Batas kewenangan dan rencana tindak lanjut jelas; perlu bukti komunikasi, hasil, dan tindakan nyata |
+| **Total** | **16/20** | **20/20** | **Target 20/20 bergantung pada pemenuhan validasi eksternal dan dokumentasi tindak lanjut.** |
+
+Dengan evidence yang saat ini tercantum, saya belum dapat menyatakan bahwa seluruh dimensi sudah mencapai Level 4. Setelah komunikasi eksternal dilakukan, saya akan memperbarui tabel ini berdasarkan hasil aktual dan bukan berdasarkan perkiraan.
 
 ## 12. Kesimpulan
 
@@ -524,6 +641,6 @@ Perubahan dari V1.0 ke V2.0 menjadi bagian utama dari proses adaptasi. Saya meng
 
 Dengan demikian, solusi menjadi lebih terarah pada kebutuhan utama mahasiswa untuk memperoleh informasi yang jelas dan terbaru tanpa mengambil alih prosedur resmi pihak administrasi.
 
-Saya juga telah memetakan pihak-pihak yang perlu dilibatkan, menyusun pertanyaan validasi, serta menyiapkan format dokumentasi dan rencana adaptasi berdasarkan hasil komunikasi.
+Saya juga telah memetakan pihak-pihak yang perlu dilibatkan, menyusun pertanyaan validasi, serta menyiapkan format dokumentasi dan rencana adaptasi. Namun, persiapan tersebut belum dapat menggantikan jawaban aktual dari pihak eksternal.
 
-Tahap berikutnya adalah melaksanakan validasi secara langsung kepada staf administrasi, pengelola fasilitas, dan tim IT. Hasil komunikasi tersebut akan menjadi dasar untuk menyempurnakan rancangan sebelum solusi dianggap layak untuk diuji atau diimplementasikan.
+Tahap berikutnya adalah memperoleh dan mendokumentasikan respons aktual dari staf administrasi atau pihak terkait yang dirujuk olehnya. Setelah itu, saya akan memperbarui peta person dan state, mencatat agreement atau dissent, serta mengubah mockup hanya jika terdapat alasan yang didukung oleh hasil komunikasi. Sampai evidence tersebut tersedia, rancangan tetap berstatus konseptual dan belum dapat dianggap tervalidasi untuk diuji atau diimplementasikan.

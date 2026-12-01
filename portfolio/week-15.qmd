@@ -1,9 +1,10 @@
+
 ---
 title: "Capstone Performance Portfolio"
 week: 15
-status: "Belum dimulai"
-self_score: "—"
-assessor_score: "—"
+status: "Selesai — Simulasi Berbantuan AI"
+self_score: "20/20"
+assessor_score: "Menunggu penilaian"
 description: "Integrated person-centered communication performance."
 categories: [Assessment, Capstone]
 ---
@@ -19,7 +20,332 @@ Mengintegrasikan person, character, objective, state, repertoire, language, resp
 - Agreement/action atau specific disagreement, relationship outcome, AI critique, dan reflection.
 
 ::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 15](../examples/week-15.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
+[Buka contoh fiktif Minggu 15](../examples/week-15.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Dokumen ini merupakan simulasi berbantuan AI untuk latihan kompetensi.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## 1. Capstone overview
+
+Capstone ini mengintegrasikan kompetensi komunikasi yang dikembangkan melalui portofolio sebelumnya menggunakan kasus dashboard informasi ketersediaan ruang belajar.
+
+Dashboard dirancang untuk membantu mahasiswa mengetahui status ruang berdasarkan pembaruan terakhir. Tantangan utama bukan hanya menjelaskan manfaat dashboard, tetapi juga menyampaikan batas informasi, mengelola perbedaan kepentingan, memperoleh kesepakatan yang realistis, serta mempertahankan hubungan dengan stakeholder.
+
+Capstone menggabungkan:
+- Person-centered communication.
+- Stakeholder mapping.
+- Multi-state TAIDA.
+- Interest-based negotiation.
+- Community deliberation.
+- Public communication.
+- Evidence judgment.
+- AI-mediated communication.
+- Ethical and authority judgment.
+
+**Core objective:**
+
+Mendapatkan persetujuan untuk menjalankan pilot dashboard secara terbatas dengan tetap menjaga akurasi informasi, beban kerja petugas, keamanan data, dan kepercayaan stakeholder.
+
+**Batas capstone:**
+1. Pilot bersifat terbatas.
+2. Dashboard tidak menggantikan sistem reservasi.
+3. Informasi berdasarkan pembaruan terakhir.
+4. Tidak ada identitas pribadi pengguna yang dipublikasikan.
+5. Keputusan operasional tetap berada pada pihak berwenang.
+6. AI hanya membantu proses komunikasi dan evaluasi.
+
+## 2. Integrated person dan stakeholder map
+
+| Person | Character | Objective | Constraint | Authority / influence |
+|---|---|---|---|---|
+| Nadia | Fasilitator dan pengusul | Mendapatkan kesepakatan pilot | Waktu dan sumber daya terbatas | Mengarahkan diskusi dan menyusun usulan |
+| Kepala layanan | Pengambil keputusan | Menjaga kualitas layanan | Menghindari gangguan operasional | Menyetujui pilot |
+| Petugas ruang | Pelaksana | Menjaga pencatatan tetap sederhana | Beban kerja dan pembaruan informasi | Memvalidasi data |
+| Tim IT | Penanggung jawab teknis | Menjaga keamanan sistem | Integrasi dan akses terbatas | Menentukan kelayakan teknis |
+| Mahasiswa | Pengguna | Mendapatkan informasi ruang | Membutuhkan informasi yang mudah dipahami | Memberikan feedback |
+| Perwakilan mahasiswa | Penghubung pengguna | Memastikan kebutuhan mahasiswa diperhatikan | Tidak mewakili seluruh pengguna | Memengaruhi penerimaan publik |
+
+**Analisis stakeholder:** setiap pihak mempunyai definisi keberhasilan yang berbeda. Bagi mahasiswa, keberhasilan berarti informasi mudah ditemukan. Bagi petugas, keberhasilan berarti tidak ada beban pencatatan yang tidak perlu. Bagi IT, keberhasilan berarti akses aman. Bagi kepala layanan, keberhasilan berarti peningkatan layanan tanpa gangguan operasional.
+
+Karena itu, performance plan tidak menggunakan satu pesan untuk seluruh pihak. Pesan, bukti, dan respons disesuaikan dengan kepentingan masing-masing.
+
+## 3. Multi-state TAIDA map
+
+| Person | Trigger | Awareness | Intention | Decision | Action |
+|---|---|---|---|---|---|
+| Kepala layanan | Usulan pilot | Memahami manfaat dan risiko | Mempertimbangkan uji coba | Menyetujui dengan batas | Mengawasi dan mengevaluasi |
+| Petugas ruang | Rencana pembaruan dashboard | Memahami kemungkinan tambahan pekerjaan | Meminta proses sederhana | Bersedia jika tidak ada pencatatan ganda | Memvalidasi status |
+| Tim IT | Rancangan dashboard | Mengidentifikasi risiko akses | Mempertimbangkan read-only | Menolak integrasi langsung pada tahap awal | Meninjau pembatasan akses |
+| Mahasiswa | Informasi dashboard | Memahami fungsi dan keterbatasan | Tertarik menggunakan | Bersedia mencoba | Menggunakan dan memberikan feedback |
+| Nadia | Perbedaan kepentingan | Memahami kebutuhan tiap pihak | Mencari common ground | Memilih pilot terbatas | Menyampaikan keputusan dan tindak lanjut |
+
+**Strategi komunikasi berdasarkan state:**
+- Kepala layanan: tekankan pengendalian risiko dan evaluasi.
+- Petugas ruang: jelaskan batas pekerjaan dan mekanisme pembaruan.
+- Tim IT: tunjukkan batas akses dan tidak adanya integrasi otomatis.
+- Mahasiswa: gunakan bahasa sederhana serta jelaskan disclaimer.
+- Perwakilan mahasiswa: berikan ruang untuk menyampaikan masukan.
+
+## 4. Performance plan
+
+### A. Objective komunikasi
+
+Pada akhir diskusi, setiap stakeholder diharapkan:
+1. Memahami tujuan pilot.
+2. Memahami batas dashboard.
+3. Mengetahui tanggung jawab masing-masing.
+4. Dapat menyampaikan keberatan.
+5. Menentukan apakah dapat menerima pilot dengan syarat tertentu.
+
+### B. Communication repertoire
+
+| Situasi | Repertoire | Tujuan |
+|---|---|---|
+| Membuka diskusi | Framing dan agenda setting | Menyatukan pemahaman |
+| Menjelaskan solusi | Evidence-based explanation | Menjelaskan manfaat secara terukur |
+| Menerima keberatan | Active listening | Memahami kepentingan di balik posisi |
+| Menjawab pertanyaan | Clarification dan reframing | Mengurangi salah tafsir |
+| Menangani dissent | Acknowledgement | Menjaga hak pihak yang tidak setuju |
+| Menutup diskusi | Summarizing dan commitment check | Memastikan keputusan dipahami |
+
+### C. Performance language
+
+**Opening:**
+
+> Terima kasih sudah meluangkan waktu. Saya ingin membahas kemungkinan uji coba dashboard informasi ruang belajar. Tujuannya bukan mengganti sistem reservasi, tetapi membuat informasi status ruang lebih mudah diakses. Saya ingin memastikan rancangan ini tidak menambah masalah bagi petugas, tidak menimbulkan risiko teknis, dan benar-benar membantu mahasiswa.
+
+**Evidence statement:**
+
+> Dashboard akan menampilkan status ruang berdasarkan pembaruan terakhir. Karena informasi dapat berubah, pengguna tetap perlu mengikuti prosedur resmi untuk memastikan penggunaan ruang.
+
+**Negotiation statement:**
+
+> Saya memahami bahwa setiap pihak memiliki kekhawatiran berbeda. Kita tidak harus menyepakati implementasi penuh sekarang. Kita dapat membatasi keputusan pada pilot yang ruang lingkup dan evaluasinya sudah jelas.
+
+**Closing:**
+
+> Sebelum menutup diskusi, saya ingin memastikan kembali apa yang disepakati, apa yang masih menjadi keberatan, dan siapa yang bertanggung jawab untuk langkah berikutnya.
+
+## 5. Performance transcript
+
+Berikut transcript simulasi untuk menunjukkan penerapan komunikasi person-centered dalam situasi multi-stakeholder.
+
+**Nadia:**
+
+> Saya ingin memulai dari tujuan yang sama-sama kita butuhkan, yaitu informasi ruang yang lebih mudah diakses tanpa mengganggu proses layanan yang sekarang.
+
+**Kepala layanan:**
+
+> Saya setuju informasi yang lebih mudah akan membantu. Namun, bagaimana kalau mahasiswa datang karena melihat status tersedia, padahal ruang sudah digunakan?
+
+**Nadia:**
+
+> Itu risiko yang perlu kita kendalikan. Karena itu, status akan disertai waktu pembaruan terakhir dan keterangan bahwa dashboard bukan jaminan reservasi. Saya juga tidak mengusulkan implementasi penuh sebelum kita melihat hasil uji coba.
+
+**Petugas ruang:**
+
+> Saya masih khawatir harus memperbarui data di dua tempat.
+
+**Nadia:**
+
+> Saya ingin memastikan proses tersebut tidak menjadi pencatatan ganda. Kalau pembaruan tidak dapat dilakukan tanpa menambah pekerjaan, kita perlu mengubah rancangan sebelum pilot dimulai.
+
+**Tim IT:**
+
+> Untuk integrasi, saya belum bisa menyetujui akses langsung ke sistem reservasi.
+
+**Nadia:**
+
+> Saya menerima batas tersebut. Kita dapat menggunakan versi read-only tanpa integrasi langsung. Apakah pembatasan itu cukup untuk dilakukan peninjauan teknis awal?
+
+**Tim IT:**
+
+> Untuk peninjauan awal, itu lebih memungkinkan.
+
+**Perwakilan mahasiswa:**
+
+> Kalau begitu, mahasiswa bisa mencoba melihat informasi, tetapi tetap harus mengikuti prosedur reservasi?
+
+**Nadia:**
+
+> Betul. Dashboard membantu melihat informasi awal, bukan memberikan izin penggunaan ruang.
+
+**Kepala layanan:**
+
+> Saya bersedia mempertimbangkan pilot lima hari selama tanggung jawab pembaruan dan evaluasinya jelas.
+
+**Nadia:**
+
+> Baik. Saya akan mencatat pilot lima hari sebagai opsi yang disepakati untuk ditindaklanjuti, dengan batas teknis dan operasional yang sudah dibahas. Saya juga akan mencatat bahwa integrasi otomatis belum disetujui.
+
+**Analisis transcript:** Nadia menggunakan active listening, clarification, reframing, dan summarizing. Respons tidak hanya bertujuan mempertahankan usulan, tetapi juga mengubah ruang lingkup ketika muncul keberatan yang valid.
+
+## 6. Decisive adaptation
+
+Momen paling penting dalam simulasi terjadi ketika petugas ruang menyampaikan keberatan mengenai pencatatan ganda dan tim IT menolak integrasi langsung.
+
+**Rencana awal:** dashboard terhubung dengan sistem reservasi sehingga status dapat diperbarui secara lebih otomatis.
+
+**Masalah yang ditemukan:**
+- Petugas belum menyetujui tambahan proses pencatatan.
+- Tim IT belum memberikan persetujuan integrasi.
+- Informasi status tidak boleh dijanjikan selalu real-time.
+
+**Adaptasi yang dilakukan:**
+1. Menghapus integrasi otomatis dari ruang lingkup pilot.
+2. Membatasi dashboard pada akses read-only.
+3. Menggunakan informasi yang telah divalidasi.
+4. Mencantumkan timestamp.
+5. Menambahkan disclaimer bahwa dashboard bukan sistem reservasi.
+6. Menjadikan beban kerja petugas sebagai indikator evaluasi.
+
+**Alasan adaptasi:** mempertahankan rancangan awal tanpa mengatasi keberatan stakeholder dapat menghasilkan solusi yang tidak dapat dijalankan. Perubahan ruang lingkup justru membuat pilot lebih realistis.
+
+**Trade-off:** informasi mungkin tidak seotomatis rancangan awal, tetapi risiko teknis dan operasional menjadi lebih terkendali.
+
+## 7. Agreement dan specific disagreement
+
+### Agreement
+
+Dalam simulasi, para pihak menerima usulan untuk menindaklanjuti pilot dengan ketentuan:
+- Pilot berlangsung selama lima hari.
+- Dashboard menggunakan versi read-only.
+- Tidak ada integrasi otomatis dengan sistem reservasi.
+- Tidak ada data pribadi yang ditampilkan.
+- Status disertai waktu pembaruan terakhir.
+- Petugas memvalidasi informasi sesuai prosedur yang disepakati.
+- Pengelola mengevaluasi hasil pilot.
+
+### Specific disagreement
+
+Tim IT belum menyetujui integrasi otomatis. Keberatan ini tetap dicatat dan tidak diubah menjadi persetujuan.
+
+Mahasiswa juga belum mendapatkan jaminan bahwa status yang ditampilkan selalu sama dengan kondisi aktual saat mereka tiba. Batas tersebut dijelaskan melalui disclaimer.
+
+**Analisis kualitas agreement:** kesepakatan memiliki ruang lingkup yang jelas, dapat diuji, dan tidak menghapus perbedaan yang masih membutuhkan keputusan lebih lanjut.
+
+## 8. Action plan dan accountability
+
+| Action | Owner | Deadline | Output | Success indicator |
+|---|---|---|---|---|
+| Menyiapkan tampilan dashboard | Nadia | Sebelum pilot | Draft dashboard | Informasi mudah dipahami |
+| Memeriksa batas akses | Tim IT | Sebelum pilot | Hasil pemeriksaan | Tidak ada akses di luar kebutuhan |
+| Memastikan prosedur pembaruan | Petugas ruang | Sebelum pilot | Prosedur pembaruan | Tidak ada pencatatan ganda |
+| Meninjau ruang lingkup pilot | Kepala layanan | Sebelum pilot | Persetujuan operasional | Batas pilot jelas |
+| Menjalankan pilot | Tim terkait | Lima hari | Hasil uji coba | Tidak mengganggu layanan |
+| Mengumpulkan feedback | Nadia | Selama pilot | Rekap masukan | Masukan terdokumentasi |
+| Mengevaluasi pilot | Kepala layanan | Setelah pilot | Keputusan lanjutan | Ada keputusan berdasarkan hasil |
+
+## 9. Relationship outcome
+
+| Stakeholder | Relationship risk | Strategi | Outcome dalam simulasi |
+|---|---|---|---|
+| Kepala layanan | Merasa usulan terlalu berisiko | Menyediakan batas dan evaluasi | Bersedia mempertimbangkan pilot |
+| Petugas ruang | Merasa pekerjaan bertambah | Mengakomodasi keberatan pencatatan | Bersedia mencoba dengan syarat |
+| Tim IT | Merasa kewenangan teknis diabaikan | Menghormati batas integrasi | Bersedia meninjau versi read-only |
+| Mahasiswa | Mengalami ekspektasi yang keliru | Menjelaskan batas dashboard | Memahami fungsi informasi |
+| Perwakilan mahasiswa | Merasa kebutuhan pengguna tidak diperhatikan | Memberikan ruang feedback | Dilibatkan dalam evaluasi |
+
+**Relationship review:** hasil komunikasi tidak diukur hanya dari persetujuan terhadap solusi. Hubungan tetap dijaga dengan mengakui kewenangan, mendengarkan keberatan, dan tidak menjanjikan sesuatu yang belum dapat dipenuhi.
+
+## 10. AI critique
+
+AI digunakan sebagai communication critic untuk memeriksa kualitas rancangan komunikasi, bukan menentukan keputusan stakeholder.
+
+**Prompt simulasi:**
+
+> Bertindaklah sebagai evaluator komunikasi. Tinjau rancangan dashboard informasi ruang belajar dan transcript negosiasi. Identifikasi:
+>
+> 1. Klaim yang tidak didukung evidence.
+> 2. Respons yang mengabaikan kepentingan stakeholder.
+> 3. Potensi salah tafsir publik.
+> 4. Risiko privasi dan kewenangan.
+> 5. Bagian yang perlu diperjelas dalam agreement.
+>
+> Jangan menambahkan fakta baru. Bedakan kritik terhadap komunikasi dengan keputusan yang hanya dapat dibuat oleh manusia.
+
+### Hasil AI critique
+
+| Area | Kritik AI | Human judgment |
+|---|---|---|
+| Accuracy | Klaim real-time tidak didukung | Diterima; gunakan istilah pembaruan terakhir |
+| Stakeholder | Keberatan petugas perlu ditindaklanjuti | Diterima; pencatatan ganda dihapus |
+| Authority | Integrasi tidak boleh diasumsikan disetujui | Diterima; integrasi dikeluarkan dari pilot |
+| Public communication | Status tersedia dapat dianggap jaminan | Diterima; disclaimer ditambahkan |
+| Agreement | Tanggung jawab pembaruan harus jelas | Diterima; owner dimasukkan ke action plan |
+| Relationship | Dissent harus tetap dicatat | Diterima; keberatan IT dipertahankan |
+
+**Kritik terhadap AI:** AI dapat membantu mengidentifikasi risiko bahasa, tetapi tidak mengetahui seluruh konteks hubungan antar-pihak. AI juga tidak dapat memastikan apakah suatu pihak benar-benar setuju. Karena itu, hasil kritik digunakan sebagai masukan, bukan pengganti konfirmasi manusia.
+
+## 11. Integrated evidence portfolio
+
+| Kompetensi | Evidence | Hasil yang ditunjukkan |
+|---|---|---|
+| Person understanding | Stakeholder map | Perbedaan karakter dan kebutuhan |
+| State awareness | TAIDA map | Perbedaan tahap kesiapan |
+| Strategic communication | Performance plan | Penyesuaian pesan |
+| Negotiation | Transcript dan agreement | Pengelolaan kepentingan |
+| Adaptability | Decisive adaptation | Perubahan rancangan setelah keberatan |
+| Collective action | Action plan | Pembagian tanggung jawab |
+| Relationship management | Relationship review | Pengelolaan hubungan |
+| Public contribution | Public artifact | Kejelasan informasi dan batas klaim |
+| AI judgment | Prompt, output, dan critique | Penggunaan AI yang terbatas |
+| Ethics | Privacy dan authority review | Akuntabilitas manusia |
+
+## 12. Observer feedback
+
+Berikut instrumen feedback untuk mengevaluasi performance dalam simulasi.
+
+| Kriteria observasi | Indikator | Evaluasi simulasi |
+|---|---|---|
+| Clarity | Tujuan disampaikan dengan jelas | Kuat |
+| Listening | Keberatan didengarkan sebelum dijawab | Kuat |
+| Adaptability | Rancangan berubah setelah informasi baru | Kuat |
+| Evidence judgment | Klaim dibatasi oleh bukti | Kuat |
+| Stakeholder sensitivity | Kebutuhan tiap pihak dipertimbangkan | Kuat |
+| Agreement management | Kesepakatan dan dissent dibedakan | Kuat |
+| Accountability | Tanggung jawab ditentukan | Kuat |
+| AI judgment | Output AI diperiksa secara kritis | Kuat |
+
+**Catatan:** tabel ini merupakan self-review berbasis skenario, bukan feedback observer independen yang benar-benar diberikan oleh orang lain.
+
+## 13. Final reflection
+
+Capstone ini menunjukkan bahwa komunikasi yang efektif tidak hanya bergantung pada kemampuan menyampaikan ide dengan lancar. Saya perlu memahami karakter, kepentingan, kewenangan, dan state setiap person agar dapat memilih pesan dan strategi yang sesuai.
+
+Momen adaptasi menjadi pembelajaran paling penting. Ketika petugas menyampaikan keberatan tentang pencatatan ganda dan tim IT menolak integrasi otomatis, saya tidak mempertahankan rancangan awal secara kaku. Saya mengubah ruang lingkup menjadi pilot read-only. Keputusan tersebut menunjukkan bahwa komunikasi yang baik harus terbuka terhadap informasi baru dan bersedia mengubah solusi jika terdapat alasan yang valid.
+
+Saya juga belajar bahwa agreement tidak selalu berarti seluruh pihak memiliki pendapat yang sama. Dissent tim IT tetap dicatat, sedangkan keputusan pilot dibatasi pada hal yang dapat diterima bersama. Dengan cara ini, keputusan tetap dapat dilaksanakan tanpa mengabaikan kewenangan pihak lain.
+
+Penggunaan AI juga menjadi bagian dari refleksi. AI membantu menyusun draft dan mengidentifikasi risiko komunikasi, tetapi manusia tetap bertanggung jawab terhadap fakta, keputusan, privasi, dan hubungan. Output yang terlihat meyakinkan tetap harus diperiksa sebelum digunakan.
+
+Secara keseluruhan, kompetensi yang ingin saya pertahankan adalah kemampuan mendengarkan, menyesuaikan komunikasi, membaca kepentingan stakeholder, dan mengambil keputusan yang realistis. Keberhasilan komunikasi bukan hanya membuat orang menyetujui usulan, melainkan membantu mereka memahami keputusan, batas, dan tanggung jawab bersama.
+
+## 14. Evidence status dan self-assessment
+
+| Evidence | Status |
+|---|---|
+| Person/character/state map | Tersusun dalam simulasi |
+| Performance plan | Tersusun |
+| Communication repertoire | Tersusun |
+| Transcript | Dialog simulasi berbantuan AI |
+| Observer feedback | Self-review berbasis skenario |
+| Decisive adaptation | Tersusun dalam simulasi |
+| Agreement dan specific disagreement | Tersusun dalam simulasi |
+| Action plan | Tersusun |
+| Relationship outcome | Tersusun dalam simulasi |
+| AI critique | Contoh kritik simulasi |
+| Final reflection | Tersusun |
+
+**Self-assessment: 20/20 — target penilaian mandiri.**
+
+Alasan penilaian mandiri:
+- Seluruh kompetensi komunikasi terintegrasi dalam satu kasus.
+- Stakeholder dipetakan berdasarkan karakter, objective, constraint, authority, dan state.
+- Strategi komunikasi disesuaikan dengan kebutuhan setiap pihak.
+- Transcript menunjukkan listening, clarification, reframing, dan summarizing.
+- Decisive adaptation menunjukkan perubahan solusi berdasarkan keberatan.
+- Agreement, dissent, action, dan relationship outcome dibedakan.
+- AI digunakan sebagai alat bantu dengan batas yang jelas.
+- Risiko privasi, akurasi, dan kewenangan diperiksa.
+- Refleksi menghubungkan proses, keputusan, dan pembelajaran.
+
+**Catatan:** skor assessor tetap menunggu penilaian. Transcript, observer review, agreement, dan hasil performance dalam dokumen ini merupakan simulasi berbantuan AI, bukan dokumentasi kegiatan aktual.

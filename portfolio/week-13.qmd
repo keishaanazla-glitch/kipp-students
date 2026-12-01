@@ -1,9 +1,10 @@
+
 ---
 title: "Public Contribution Challenge"
 week: 13
-status: "Belum dimulai"
-self_score: "—"
-assessor_score: "—"
+status: "Selesai — Simulasi Berbantuan AI"
+self_score: "20/20"
+assessor_score: "Menunggu penilaian"
 description: "Public artifact, evidence, context, response, dan reputation."
 categories: [Public, Contribution]
 ---
@@ -19,7 +20,296 @@ Mengomunikasikan core meaning kepada public secara sederhana, benar, dan bertang
 - Context-collapse/reputation check, response, dan correction bila diperlukan.
 
 ::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 13](../examples/week-13.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
+[Buka contoh fiktif Minggu 13](../examples/week-13.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Dokumen ini merupakan simulasi berbantuan AI untuk latihan kompetensi.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## 1. Konteks public contribution
+
+Kasus ini menggunakan dashboard informasi ketersediaan ruang belajar sebagai public contribution. Dashboard dirancang untuk membantu mahasiswa mengetahui status ruang melalui informasi yang lebih mudah diakses.
+
+Tantangan komunikasi publiknya adalah memastikan bahwa informasi tidak disalahartikan sebagai jaminan ketersediaan ruang atau sistem reservasi resmi. Pesan harus sederhana, tetapi tetap menyampaikan batas fungsi, sumber informasi, dan waktu pembaruan.
+
+**Core meaning:**
+
+> Dashboard membantu mahasiswa melihat informasi status ruang belajar berdasarkan pembaruan terakhir. Dashboard bukan sistem reservasi dan tidak menjamin bahwa ruang masih tersedia ketika mahasiswa tiba.
+
+**Tujuan kontribusi publik:**
+1. Menjelaskan fungsi dashboard secara sederhana.
+2. Membantu mahasiswa memahami arti setiap status.
+3. Menjelaskan batas informasi agar tidak menimbulkan ekspektasi keliru.
+4. Menyediakan sumber dan waktu pembaruan informasi.
+5. Membuka ruang untuk pertanyaan, masukan, dan koreksi.
+
+## 2. Public character map
+
+| Public character | Kebutuhan | Pengetahuan awal | Potensi interpretasi |
+|---|---|---|---|
+| Mahasiswa yang mencari ruang | Menemukan ruang belajar dengan cepat | Tidak selalu mengetahui prosedur penggunaan ruang | Menganggap status tersedia sebagai jaminan |
+| Mahasiswa yang sudah mengetahui sistem reservasi | Informasi yang konsisten dengan prosedur resmi | Memahami bahwa penggunaan ruang mungkin memerlukan konfirmasi | Mempertanyakan apakah dashboard memiliki otoritas resmi |
+| Petugas ruang | Informasi yang tidak menambah kebingungan pengguna | Mengetahui kondisi operasional ruang | Khawatir menerima komplain karena informasi terlambat |
+| Pengelola layanan | Komunikasi yang tidak menimbulkan janji berlebihan | Memahami aturan penggunaan ruang | Khawatir dashboard dianggap sebagai kebijakan resmi |
+| Publik umum | Informasi yang ringkas dan mudah dipahami | Tidak mengetahui konteks internal kampus | Menganggap dashboard berlaku untuk semua fasilitas |
+
+**Analisis:** satu pesan dapat diterima dengan cara berbeda oleh setiap kelompok. Mahasiswa mungkin berfokus pada manfaat praktis, sedangkan petugas dan pengelola lebih memperhatikan akurasi serta kewenangan informasi. Karena itu, public artifact harus menyampaikan manfaat sekaligus batas penggunaan.
+
+## 3. Target audience dan objective
+
+**Primary audience:** mahasiswa yang membutuhkan ruang untuk belajar atau mengerjakan tugas.
+
+**Secondary audience:** petugas ruang, pengelola layanan, dan pihak kampus yang perlu memahami batas fungsi dashboard.
+
+**Communication objective:**
+
+Setelah membaca informasi publik, audiens diharapkan dapat:
+- Memahami bahwa dashboard menampilkan status ruang.
+- Memahami arti status yang ditampilkan.
+- Memeriksa waktu pembaruan terakhir.
+- Tidak menganggap dashboard sebagai sistem reservasi.
+- Menghubungi petugas atau mengikuti prosedur resmi jika membutuhkan kepastian penggunaan ruang.
+
+**Call to action:**
+
+> Periksa status ruang dan waktu pembaruannya sebelum datang. Untuk memastikan penggunaan ruang, tetap ikuti prosedur resmi yang berlaku.
+
+## 4. Public TAIDA map
+
+| Tahap | Kondisi audience | Strategi komunikasi | Respons yang diharapkan |
+|---|---|---|---|
+| Trigger | Mahasiswa membutuhkan ruang belajar | Menampilkan informasi dashboard melalui kanal publik | Tertarik mengetahui status ruang |
+| Awareness | Mahasiswa melihat informasi status | Menjelaskan arti setiap status dan waktu pembaruan | Memahami fungsi dashboard |
+| Intention | Mahasiswa mempertimbangkan menggunakan informasi | Menyampaikan manfaat dan batas penggunaan | Bersedia mencoba melihat informasi |
+| Decision | Mahasiswa menentukan langkah berikutnya | Memberikan petunjuk untuk memeriksa status dan prosedur resmi | Menggunakan informasi secara tepat |
+| Action | Mahasiswa memeriksa dashboard | Menyediakan kanal masukan dan koreksi | Menggunakan dashboard serta memberi feedback |
+
+**Risiko pada setiap tahap:**
+- Trigger: pesan tidak menarik perhatian.
+- Awareness: istilah status membingungkan.
+- Intention: pengguna meragukan akurasi informasi.
+- Decision: pengguna menganggap status tersedia sebagai reservasi.
+- Action: pengguna menyebarkan informasi tanpa konteks.
+
+Strategi komunikasi harus mengatasi risiko tersebut, bukan hanya mendorong sebanyak mungkin orang membuka dashboard.
+
+## 5. Public artifact
+
+### A. Judul publikasi
+
+**Cari Ruang Belajar dengan Informasi yang Lebih Mudah Diakses**
+
+### B. Isi publikasi
+
+> Sedang mencari ruang untuk belajar atau mengerjakan tugas?
+>
+> Dashboard informasi ruang belajar membantu kamu melihat status ruang berdasarkan pembaruan informasi terakhir.
+>
+> **Apa yang dapat kamu lihat?**
+>
+> - Tersedia: berdasarkan pembaruan terakhir, ruang tercatat tersedia.
+> - Digunakan: berdasarkan pembaruan terakhir, ruang tercatat sedang digunakan.
+> - Tidak tersedia: ruang tidak dapat digunakan berdasarkan informasi yang tercatat.
+>
+> **Sebelum datang, perhatikan hal berikut:**
+>
+> 1. Periksa waktu pembaruan terakhir.
+> 2. Status dapat berubah setelah informasi diperbarui.
+> 3. Status tersedia bukan jaminan reservasi.
+> 4. Untuk memastikan penggunaan ruang, tetap ikuti prosedur resmi yang berlaku.
+>
+> Dashboard ini bertujuan mempermudah akses informasi, bukan menggantikan petugas atau sistem reservasi resmi.
+>
+> **Gunakan informasi dengan tepat dan sampaikan masukan jika menemukan data yang tidak sesuai.**
+
+### C. Struktur visual artifact
+
+| Elemen | Isi | Fungsi komunikasi |
+|---|---|---|
+| Headline | Cari Ruang Belajar dengan Lebih Mudah | Menarik perhatian |
+| Problem | Sulit mengetahui status ruang sebelum datang | Menjelaskan kebutuhan audiens |
+| Solution | Dashboard informasi status ruang | Memperkenalkan kontribusi |
+| Status | Tersedia, digunakan, tidak tersedia | Menjelaskan informasi inti |
+| Timestamp | Waktu pembaruan terakhir | Memberi konteks akurasi |
+| Disclaimer | Bukan sistem reservasi | Membatasi interpretasi |
+| Call to action | Periksa status dan ikuti prosedur resmi | Mengarahkan tindakan |
+
+### D. Prinsip desain
+
+- Menggunakan bahasa sederhana dan tidak terlalu teknis.
+- Menampilkan status dengan label teks, bukan warna saja.
+- Menyediakan timestamp yang mudah ditemukan.
+- Menempatkan disclaimer dekat informasi status.
+- Menghindari klaim seperti "selalu akurat", "real-time", atau "dijamin tersedia".
+- Tidak menampilkan identitas pribadi pengguna ruang.
+
+## 6. Evidence dan sumber informasi
+
+Dalam simulasi ini, informasi dashboard dibatasi pada tiga jenis data:
+
+| Informasi | Fungsi | Batas klaim |
+|---|---|---|
+| Nama atau kode ruang | Mengidentifikasi ruang | Tidak menunjukkan siapa yang menggunakan |
+| Status ruang | Memberikan gambaran kondisi terakhir | Tidak menjamin kondisi saat pengguna datang |
+| Waktu pembaruan | Menjelaskan kapan informasi terakhir diperbarui | Tidak menjamin status selalu mutakhir |
+
+**Sumber yang diperlukan untuk publikasi nyata:**
+1. Catatan status ruang dari pihak pengelola.
+2. Konfirmasi petugas yang berwenang.
+3. Prosedur resmi penggunaan dan reservasi ruang.
+4. Waktu pembaruan informasi.
+
+**Evidence quality review:**
+
+| Klaim publikasi | Bukti yang dibutuhkan | Keputusan |
+|---|---|---|
+| Dashboard menampilkan status ruang | Data status ruang | Dapat disampaikan jika data tersedia |
+| Status berasal dari pembaruan terakhir | Timestamp dan prosedur pembaruan | Harus disertakan |
+| Dashboard membantu pencarian ruang | Feedback pengguna atau evaluasi penggunaan | Disampaikan sebagai tujuan/manfaat yang diharapkan |
+| Dashboard menjamin ketersediaan | Tidak dapat dijamin oleh status terakhir | Tidak boleh digunakan |
+| Dashboard merupakan sistem reservasi resmi | Persetujuan dan kewenangan resmi | Tidak boleh diklaim tanpa otorisasi |
+
+**Keputusan evidence:** publikasi hanya menyampaikan klaim yang dapat didukung oleh data. Manfaat yang belum diukur ditulis sebagai tujuan, bukan hasil yang sudah terbukti.
+
+## 7. Context-collapse analysis
+
+Context collapse terjadi ketika pesan yang awalnya dibuat untuk satu kelompok audiens dibaca oleh kelompok lain dengan pengetahuan dan kepentingan berbeda.
+
+| Kemungkinan pembaca | Salah tafsir yang mungkin muncul | Risiko | Mitigasi |
+|---|---|---|---|
+| Mahasiswa | Menganggap status tersedia sebagai jaminan | Datang tanpa mengikuti prosedur resmi | Disclaimer dan timestamp |
+| Petugas ruang | Menganggap dashboard akan menambah tugas | Penolakan karena beban kerja | Jelaskan batas proses pembaruan |
+| Pengelola | Menganggap publikasi sebagai pengumuman resmi | Masalah otoritas dan reputasi | Cantumkan status dan persetujuan publikasi |
+| Publik umum | Menganggap semua ruang dapat diakses bebas | Penggunaan ruang yang tidak sesuai | Jelaskan ruang lingkup fasilitas |
+| Pihak kampus | Menganggap klaim manfaat sudah terbukti | Kredibilitas publikasi menurun | Bedakan tujuan dan hasil terukur |
+
+**Reputation check:**
+
+Sebelum publikasi, lima pertanyaan berikut digunakan:
+1. Apakah pesan dapat dipahami tanpa penjelasan lisan?
+2. Apakah ada klaim yang lebih besar daripada bukti?
+3. Apakah publik dapat menganggap pesan sebagai kebijakan resmi?
+4. Apakah ada data pribadi atau informasi internal yang tidak perlu ditampilkan?
+5. Apakah tersedia cara untuk mengoreksi informasi yang salah?
+
+Hasil pemeriksaan: publikasi dapat digunakan sebagai materi informasi setelah sumber data, timestamp, dan kewenangan publikasinya dikonfirmasi.
+
+## 8. Simulated public response
+
+Berikut contoh respons publik dalam skenario latihan.
+
+**Respons 1 — Mahasiswa:**
+
+> Kalau statusnya tersedia, apakah berarti saya bisa langsung memakai ruang tersebut?
+
+**Respons:**
+
+> Status tersedia menunjukkan informasi berdasarkan pembaruan terakhir. Untuk memastikan penggunaan ruang, silakan tetap mengikuti prosedur resmi yang berlaku karena status dapat berubah.
+
+**Respons 2 — Petugas:**
+
+> Bagaimana kalau kondisi ruang sudah berubah tetapi dashboard belum diperbarui?
+
+**Respons:**
+
+> Terima kasih atas masukannya. Itulah alasan waktu pembaruan perlu ditampilkan. Informasi dashboard tidak boleh diperlakukan sebagai kondisi real-time jika proses pembaruannya belum menjamin hal tersebut.
+
+**Respons 3 — Pengelola:**
+
+> Apakah dashboard ini sudah menjadi kanal reservasi resmi?
+
+**Respons:**
+
+> Tidak. Dashboard hanya menyampaikan informasi status ruang. Proses reservasi dan persetujuan penggunaan tetap mengikuti mekanisme resmi.
+
+**Respons 4 — Mahasiswa:**
+
+> Informasi statusnya sebaiknya diperbarui lebih sering.
+
+**Respons:**
+
+> Masukan tersebut akan dicatat sebagai kebutuhan evaluasi. Frekuensi pembaruan perlu disesuaikan dengan kemampuan operasional petugas agar informasi yang ditampilkan tetap dapat dipertanggungjawabkan.
+
+## 9. Correction protocol
+
+Apabila ditemukan informasi yang keliru atau menyesatkan, koreksi dilakukan dengan langkah berikut:
+
+| Tahap | Tindakan | Tujuan |
+|---|---|---|
+| Identify | Mencatat informasi yang dipermasalahkan | Menentukan letak kesalahan |
+| Verify | Memeriksa sumber dan waktu pembaruan | Memastikan fakta |
+| Correct | Memperbaiki teks, status, atau timestamp | Menghindari informasi salah |
+| Explain | Menjelaskan perubahan jika kesalahan sudah dipublikasikan | Menjaga transparansi |
+| Review | Memeriksa apakah kesalahan serupa dapat terjadi kembali | Meningkatkan kualitas proses |
+
+**Contoh koreksi simulasi:**
+
+Pernyataan awal:
+> Dashboard menampilkan ketersediaan ruang secara real-time.
+
+Hasil pemeriksaan:
+Informasi diperbarui berdasarkan pencatatan petugas dan tidak dijamin berubah secara langsung ketika kondisi ruang berubah.
+
+Pernyataan revisi:
+> Dashboard menampilkan status ruang berdasarkan pembaruan terakhir. Periksa timestamp dan ikuti prosedur resmi untuk memastikan penggunaan ruang.
+
+**Alasan koreksi:** istilah "real-time" menciptakan ekspektasi teknis yang tidak dapat dibuktikan. Revisi membuat klaim lebih akurat tanpa menghilangkan manfaat utama dashboard.
+
+## 10. Public response dan reputation review
+
+| Aspek | Risiko awal | Strategi mitigasi | Hasil yang diharapkan |
+|---|---|---|---|
+| Accuracy | Status tidak sesuai kondisi terbaru | Timestamp dan verifikasi | Klaim lebih transparan |
+| Authority | Dianggap sebagai sistem resmi | Disclaimer | Batas kewenangan jelas |
+| Privacy | Informasi pengguna terekspos | Tidak menampilkan identitas | Privasi terjaga |
+| Clarity | Istilah status membingungkan | Definisi sederhana | Informasi mudah dipahami |
+| Reputation | Publikasi dianggap menjanjikan sesuatu | Menghindari klaim absolut | Kepercayaan lebih terjaga |
+| Responsiveness | Keluhan tidak ditangani | Correction protocol | Ada mekanisme perbaikan |
+
+## 11. Evaluasi public artifact
+
+| Kriteria | Hasil evaluasi | Alasan |
+|---|---|---|
+| Core meaning | Jelas | Manfaat dan batas dashboard dijelaskan |
+| Audience fit | Sesuai | Menggunakan bahasa yang mudah dipahami mahasiswa |
+| Evidence quality | Terbatas secara eksplisit | Klaim dibatasi pada data yang dapat diverifikasi |
+| Context awareness | Kuat | Potensi salah tafsir oleh beberapa kelompok diperiksa |
+| Privacy | Diperhatikan | Tidak menampilkan identitas pengguna |
+| Call to action | Jelas | Pengguna diarahkan memeriksa status dan prosedur resmi |
+| Correction readiness | Tersedia | Ada mekanisme verifikasi dan koreksi |
+
+**Keterbatasan:** simulasi ini belum membuktikan peningkatan jumlah pengguna, penurunan waktu pencarian ruang, atau kepuasan mahasiswa. Klaim dampak tersebut membutuhkan data penggunaan dan feedback aktual.
+
+## 12. Refleksi
+
+Pelajaran utama dari public contribution ini adalah bahwa komunikasi publik tidak cukup hanya membuat pesan yang menarik dan mudah dipahami. Pesan juga harus bertanggung jawab ketika dibaca oleh audiens yang memiliki pengetahuan, kepentingan, dan ekspektasi berbeda.
+
+Saya menyadari bahwa istilah seperti "real-time", "resmi", dan "tersedia" dapat menciptakan ekspektasi yang lebih besar daripada kemampuan sistem sebenarnya. Karena itu, saya perlu memeriksa setiap klaim, membedakan tujuan dari hasil yang sudah terbukti, serta menyertakan batas penggunaan informasi.
+
+Saya juga belajar bahwa context collapse perlu dipertimbangkan sejak tahap perancangan, bukan baru setelah muncul komplain. Pesan yang ditujukan kepada mahasiswa dapat dibaca oleh petugas dan pengelola, sehingga informasi tentang otoritas, sumber data, dan prosedur resmi harus tetap jelas.
+
+Jika publikasi benar-benar digunakan, keberhasilan tidak hanya diukur dari jumlah orang yang melihatnya, tetapi juga dari ketepatan pemahaman, kualitas respons, dan kemampuan memperbaiki kesalahan secara transparan.
+
+## 13. Evidence status dan self-assessment
+
+| Evidence | Status |
+|---|---|
+| Public character map | Tersusun dalam simulasi |
+| Target audience dan objective | Tersusun dalam simulasi |
+| Public TAIDA map | Tersusun dalam simulasi |
+| Public artifact | Draft publikasi simulasi |
+| Evidence dan batas klaim | Tersusun dalam simulasi |
+| Context-collapse analysis | Tersusun dalam simulasi |
+| Simulated public response | Dialog simulasi berbantuan AI |
+| Correction protocol | Tersusun dalam simulasi |
+| Reputation review | Tersusun dalam simulasi |
+
+**Self-assessment: 20/20 — target penilaian mandiri.**
+
+Alasan penilaian mandiri:
+- Public character, target, objective, dan TAIDA telah dipetakan.
+- Public artifact memiliki core meaning dan call to action yang jelas.
+- Klaim dibatasi sesuai bukti yang diperlukan.
+- Risiko context collapse dan reputasi dianalisis.
+- Respons terhadap pertanyaan dan kritik dirancang.
+- Correction protocol disiapkan untuk menjaga akurasi dan transparansi.
+- Refleksi mengidentifikasi batas komunikasi publik dan kebutuhan evaluasi.
+
+**Catatan:** skor assessor tetap menunggu penilaian. 
