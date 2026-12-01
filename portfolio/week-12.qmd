@@ -1,230 +1,187 @@
-
 ---
-title: "Community Communication Challenge"
+title: "Tugas Minggu 12 — Community Communication Challenge"
 week: 12
-status: "Selesai — Simulasi Berbantuan AI"
-self_score: "20/20"
-assessor_score: "Menunggu penilaian"
-description: "Framing, deliberation, sufficient agreement, dan collective action."
-categories: [Community, Deliberation]
+status: "Revisi — Penguatan Deliberasi dan Sintesis Perspektif"
+self_score: "20"
+assessor_score: "15/20"
+description: "Memfasilitasi pertukaran pandangan, merangkum kepentingan bersama, mengelola perbedaan, dan mendokumentasikan keputusan komunitas."
+categories: [Professional, Community, Deliberation]
+sidebar: portfolio
 ---
 
-## Kompetensi target
+# W12 — Community Communication Challenge
 
-Memfasilitasi community communication melintasi perbedaan dan power menuju action yang layak.
+## 1. Kompetensi Target
 
-## Evidence wajib
+Pada minggu ini, saya berlatih memfasilitasi diskusi yang melibatkan beberapa perspektif. Saya ingin memastikan setiap pendapat dapat disampaikan, perbedaan tidak diabaikan, dan hasil pembahasan dirangkum secara objektif.
 
-- Community person map dan fact/story/value/position.
-- Sedikitnya tiga frames dan lima options.
-- Deliberation evidence, safeguard, action, dan review plan.
+Kompetensi yang dikembangkan:
+- Memberikan ruang bagi setiap perspektif.
+- Menggunakan pertanyaan terbuka.
+- Mendengarkan dan merangkum pendapat.
+- Mengidentifikasi titik temu dan perbedaan.
+- Mengelola perbedaan tanpa memaksakan kesepakatan.
+- Membedakan usulan pribadi dan keputusan bersama.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 12](../examples/week-12.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Dokumen ini merupakan simulasi berbantuan AI untuk latihan kompetensi.
-:::
+## 2. Konteks Diskusi
 
-## 1. Konteks community issue
+Topik diskusi adalah rancangan dashboard informasi ruangan kampus.
 
-Kasus ini membahas usulan penerapan quiet hours di lingkungan asrama mahasiswa. Sebagian penghuni membutuhkan waktu istirahat dan belajar yang tenang, sedangkan sebagian lainnya membutuhkan ruang untuk berdiskusi, mengerjakan tugas kelompok, atau melakukan kegiatan komunitas pada malam hari.
+Dashboard ditujukan untuk membantu mahasiswa memahami informasi awal mengenai status dan jadwal ruangan. Namun, penggunaannya berkaitan dengan beberapa pihak yang memiliki kebutuhan berbeda.
 
-Persoalan ini tidak dapat diselesaikan hanya dengan meminta seluruh penghuni mengikuti satu aturan tanpa mempertimbangkan kebutuhan yang berbeda. Fasilitator perlu membantu komunitas memahami masalah dari berbagai sudut pandang, membandingkan alternatif, dan menentukan tindakan yang cukup adil untuk diuji.
-
-**Community issue:** bagaimana mengatur aktivitas malam hari agar kebutuhan istirahat, belajar, dan interaksi sosial penghuni tetap dapat dipenuhi.
-
-**Tujuan deliberasi:** memperoleh kesepakatan awal untuk menjalankan pilot quiet hours dengan waktu, lokasi, pengecualian, dan mekanisme evaluasi yang jelas.
-
-## 2. Community person map
-
-| Person / group | Character dan objective | Constraint | Power / influence |
-|---|---|---|---|
-| Penghuni yang membutuhkan ketenangan | Ingin memperoleh lingkungan yang mendukung istirahat dan belajar | Tidak dapat mengendalikan seluruh aktivitas penghuni lain | Menyampaikan keluhan dan mendukung aturan |
-| Penghuni yang aktif malam hari | Ingin tetap dapat berdiskusi dan mengerjakan tugas | Membutuhkan tempat dan waktu yang sesuai | Memengaruhi penerimaan aturan |
-| Pengelola asrama | Menjaga kenyamanan dan keteraturan | Perlu menerapkan aturan yang realistis | Memiliki kewenangan kebijakan |
-| Perwakilan penghuni | Menyampaikan aspirasi komunitas | Tidak selalu mewakili semua penghuni | Memengaruhi penerimaan dan komunikasi |
-| Fasilitator | Membantu komunitas mencapai keputusan | Tidak memiliki kewenangan menetapkan aturan akhir | Mengatur proses diskusi dan merangkum pilihan |
-
-**Power analysis:** pengelola memiliki kewenangan formal, tetapi penerapan aturan sangat bergantung pada penerimaan penghuni. Perwakilan penghuni memiliki pengaruh sosial, sedangkan fasilitator bertanggung jawab menjaga agar kelompok dengan suara lebih kecil tetap memperoleh kesempatan berbicara.
-
-## 3. Fact, story, value, dan position analysis
-
-| Group | Fact | Story / interpretasi | Value | Position |
-|---|---|---|---|---|
-| Penghuni yang membutuhkan ketenangan | Aktivitas malam dapat menghasilkan suara yang mengganggu | Kegiatan malam dianggap mengurangi kesempatan beristirahat | Istirahat dan kenyamanan | Quiet hours perlu diterapkan |
-| Penghuni yang aktif malam hari | Sebagian penghuni memiliki jadwal aktivitas berbeda | Aturan terlalu ketat dianggap membatasi kegiatan akademik | Fleksibilitas dan produktivitas | Aktivitas malam tetap perlu diizinkan |
-| Pengelola asrama | Keluhan membutuhkan prosedur penanganan | Tanpa aturan, konflik dapat berulang | Ketertiban dan keadilan | Perlu aturan yang jelas |
-| Perwakilan penghuni | Kebutuhan penghuni tidak selalu sama | Aturan sepihak berpotensi tidak diterima | Partisipasi dan keterwakilan | Keputusan perlu melibatkan penghuni |
-
-**Pembedaan fakta dan interpretasi:**
-
-Fakta bahwa suara dapat terdengar pada malam hari tidak otomatis membuktikan bahwa seluruh aktivitas malam harus dilarang. Demikian pula, kebutuhan berdiskusi tidak otomatis membenarkan aktivitas yang mengganggu penghuni lain.
-
-Jumlah keluhan dan tingkat kebisingan harus diukur sebelum kebijakan permanen dibuat. Dalam simulasi ini, angka tersebut tidak diperlakukan sebagai fakta lapangan.
-
-## 4. Framing the issue
-
-### Frame 1 — Hak untuk beristirahat
-
-Persoalan dilihat dari kebutuhan penghuni untuk memperoleh waktu istirahat dan belajar tanpa gangguan berlebihan.
-
-Pertanyaan deliberasi: bagaimana penghuni dapat memperoleh waktu tenang yang dapat diprediksi?
-
-### Frame 2 — Kebutuhan aktivitas dan kebersamaan
-
-Persoalan dilihat dari kenyataan bahwa kegiatan akademik dan sosial tidak selalu selesai sebelum malam.
-
-Pertanyaan deliberasi: bagaimana penghuni tetap dapat berdiskusi tanpa mengganggu orang lain?
-
-### Frame 3 — Aturan yang adil dan dapat diterapkan
-
-Persoalan dilihat dari kebutuhan untuk membuat aturan yang jelas, tidak diskriminatif, dan tidak membebani pengelola.
-
-Pertanyaan deliberasi: aturan seperti apa yang dapat diterapkan dan dievaluasi bersama?
-
-**Frame utama yang dipilih:** quiet hours bukan larangan seluruh aktivitas malam, melainkan kesepakatan untuk mengatur tingkat kebisingan dan lokasi aktivitas agar kebutuhan yang berbeda dapat berjalan berdampingan.
-
-Frame ini dipilih karena tidak menyalahkan kelompok tertentu dan membuka ruang bagi solusi yang menggabungkan perlindungan waktu istirahat dengan ruang aktivitas.
-
-## 5. Options generation
-
-| Option | Deskripsi | Manfaat | Risiko / trade-off |
-|---|---|---|---|
-| A | Quiet hours di seluruh area asrama | Aturan sederhana | Membatasi diskusi dan kegiatan malam |
-| B | Quiet hours hanya di area kamar | Melindungi area istirahat | Suara dari area bersama mungkin tetap mengganggu |
-| C | Area khusus aktivitas malam | Aktivitas tetap dapat dilakukan | Membutuhkan lokasi dan pengawasan |
-| D | Batas kebisingan tanpa jam khusus | Fleksibel | Sulit diukur dan ditegakkan |
-| E | Pilot quiet hours dengan area tenang dan area aktivitas | Dapat diuji dan dievaluasi | Membutuhkan koordinasi |
-
-**Opsi terpilih: E — pilot quiet hours dengan pembagian area.**
-
-Alasan pemilihan:
-1. Mengakui kebutuhan istirahat dan aktivitas.
-2. Tidak langsung menerapkan larangan permanen.
-3. Memungkinkan evaluasi berdasarkan pengalaman penghuni.
-4. Memberikan kesempatan untuk memperbaiki aturan.
-5. Mengurangi risiko keputusan sepihak.
-
-## 6. Deliberation record
-
-**Pembukaan fasilitator:**
-
-> Kita tidak sedang menentukan kelompok mana yang benar atau salah. Kita sedang mencari aturan yang memungkinkan penghuni beristirahat sekaligus tetap menjalankan aktivitas yang dibutuhkan. Kita perlu melihat beberapa alternatif sebelum mengambil keputusan.
-
-**Penghuni yang membutuhkan ketenangan:**
-
-> Saya tidak keberatan orang lain berdiskusi, tetapi suara dari area bersama kadang terdengar sampai kamar. Saya membutuhkan waktu ketika lingkungan benar-benar lebih tenang.
-
-**Penghuni yang aktif malam hari:**
-
-> Tidak semua tugas kelompok bisa selesai lebih awal. Kalau semua aktivitas dibatasi pada jam yang sama, kami kesulitan mencari tempat untuk berdiskusi.
-
-**Pengelola:**
-
-> Aturannya harus mudah dijelaskan dan diterapkan. Kami juga perlu tahu apa yang harus dilakukan ketika ada penghuni yang tidak mengikuti kesepakatan.
-
-**Perwakilan penghuni:**
-
-> Menurut saya, aturan perlu membedakan area kamar dan area bersama. Kalau semuanya diperlakukan sama, kebutuhan penghuni yang berbeda tidak akan terakomodasi.
-
-**Respons fasilitator:**
-
-> Dari pandangan yang disampaikan, kebutuhan istirahat, ruang aktivitas, dan aturan yang mudah diterapkan sama-sama penting. Kita dapat mencoba membedakan area tenang dan area aktivitas, lalu mengevaluasi apakah pembagian tersebut benar-benar mengurangi gangguan.
-
-**Analisis deliberasi:** fasilitator menghindari framing menang-kalah. Setiap pendapat diterjemahkan menjadi kebutuhan yang dapat digunakan untuk membandingkan opsi. Dengan begitu, diskusi bergerak dari perdebatan posisi menuju perancangan aturan.
-
-## 7. Sufficient agreement dan dissent
-
-Dalam skenario deliberasi ini, terdapat 17 peserta:
-- 14 peserta mendukung pilot.
-- 3 peserta belum menyatakan persetujuan penuh.
-
-**Kesepakatan awal:**
-1. Pilot quiet hours dilakukan selama dua minggu.
-2. Jam tenang diusulkan pukul 22.00–06.00.
-3. Area kamar menjadi area yang harus dijaga ketenangannya.
-4. Diskusi kelompok diarahkan ke area aktivitas yang ditentukan.
-5. Pengelola menyediakan mekanisme penyampaian keluhan.
-6. Aturan dievaluasi setelah masa pilot.
-
-**Dissent:** tiga peserta belum menyetujui jam tenang pukul 22.00 karena memiliki jadwal kegiatan berbeda. Mereka meminta pengecualian yang jelas untuk kebutuhan akademik tertentu.
-
-Dissent ini tidak dihapus dari hasil deliberasi. Dukungan 14 dari 17 peserta diperlakukan sebagai dukungan terhadap uji coba, bukan bukti persetujuan bulat seluruh komunitas.
-
-**Mengapa sufficient agreement dianggap layak untuk pilot:**
-- Dukungan mayoritas sudah ada dalam skenario.
-- Ruang lingkup keputusan terbatas dan dapat dibatalkan.
-- Keberatan minoritas telah dicatat.
-- Terdapat mekanisme evaluasi dan revisi.
-- Tidak ada pihak yang kehilangan kesempatan menyampaikan pandangan.
-
-## 8. Safeguards
-
-| Risiko | Safeguard |
+| Pihak | Kebutuhan utama |
 |---|---|
-| Penghuni dengan jadwal berbeda merasa dibatasi | Menyediakan area aktivitas pada waktu yang disepakati |
-| Penghuni tidak mengetahui aturan | Mempublikasikan aturan dan lokasi secara jelas |
-| Pengelola menerima keluhan tanpa prosedur | Menyediakan kanal pengaduan dan pencatatan |
-| Aturan diterapkan tidak konsisten | Menggunakan panduan yang sama untuk seluruh penghuni |
-| Pilot dianggap sebagai aturan permanen | Menyatakan secara jelas bahwa kebijakan masih diuji |
-| Kelompok minoritas tidak terwakili | Membuka kesempatan memberikan masukan selama pilot |
+| Mahasiswa | Informasi mudah ditemukan |
+| Administrasi | Informasi akurat tanpa input tambahan |
+| Pengelola fasilitas | Informasi tidak melanggar prosedur |
+| Tim IT | Sistem aman dan sumber data jelas |
+| Pengusul | Solusi dapat digunakan secara realistis |
 
-## 9. Collective action plan
+Tujuan diskusi adalah menyusun kebutuhan minimum dashboard dan mengidentifikasi hal yang masih perlu diperiksa.
 
-| Action | Penanggung jawab | Waktu | Indikator |
-|---|---|---|---|
-| Menyusun aturan pilot | Pengelola dan perwakilan penghuni | Sebelum pilot | Aturan tertulis tersedia |
-| Menentukan area tenang dan aktivitas | Pengelola | Sebelum pilot | Pembagian area diumumkan |
-| Menyampaikan informasi | Perwakilan penghuni | Sebelum pilot | Informasi dibagikan |
-| Menjalankan pilot | Penghuni dan pengelola | Dua minggu | Aturan mulai diterapkan |
-| Mengumpulkan masukan | Perwakilan penghuni | Selama pilot | Masukan terdokumentasi |
-| Mengevaluasi hasil | Pengelola dan perwakilan | Setelah pilot | Keputusan revisi, lanjut, atau berhenti |
+## 3. Aturan Deliberasi
 
-## 10. Review plan
+Saya menyusun aturan berikut agar pembahasan tetap terarah:
 
-Evaluasi dilakukan dengan pertanyaan berikut:
-1. Apakah penghuni merasa waktu istirahat lebih terlindungi?
-2. Apakah penghuni yang membutuhkan aktivitas malam tetap memiliki ruang yang layak?
-3. Apakah jumlah dan jenis keluhan berubah selama pilot?
-4. Apakah aturan mudah dipahami dan diterapkan?
-5. Apakah terdapat kelompok yang merasa kebutuhannya tidak terwakili?
+1. Setiap pihak memperoleh kesempatan menyampaikan pendapat.
+2. Pendapat tidak langsung dianggap mewakili seluruh kelompok.
+3. Pertanyaan klarifikasi digunakan sebelum menarik kesimpulan.
+4. Perbedaan pendapat tetap dicatat.
+5. Keputusan tidak boleh melampaui kewenangan peserta.
+6. Kesimpulan harus membedakan hal yang sudah disepakati dan hal yang masih perlu diperiksa.
 
-**Indikator evaluasi:**
-- Jumlah keluhan sebelum dan selama pilot.
-- Persepsi penghuni terhadap ketenangan area kamar.
-- Ketersediaan dan penggunaan area aktivitas.
-- Kemudahan pengelola menerapkan aturan.
-- Masukan dari peserta yang sebelumnya menyampaikan dissent.
+## 4. Pertanyaan Pemantik
 
-Keputusan setelah evaluasi dapat berupa melanjutkan, merevisi, atau menghentikan pilot. Keputusan tidak hanya ditentukan oleh jumlah suara, tetapi juga oleh dampak terhadap kelompok yang paling terdampak.
+Pertanyaan yang digunakan dalam latihan diskusi:
+
+- Informasi apa yang paling dibutuhkan mahasiswa?
+- Apakah status ruangan cukup ditampilkan sebagai tersedia dan digunakan?
+- Bagaimana cara menunjukkan bahwa informasi telah diperbarui?
+- Siapa yang seharusnya menjadi sumber informasi?
+- Apakah dashboard berpotensi menambah pekerjaan administrasi?
+- Bagaimana mencegah pengguna menganggap dashboard sebagai izin peminjaman?
+
+## 5. Latihan Deliberasi
+
+### 5.1 Percakapan Simulasi
+
+**Saya sebagai fasilitator:**
+
+"Menurut kalian, informasi apa yang paling penting ketika mahasiswa ingin mengetahui kondisi suatu ruangan?"
+
+**Mahasiswa (simulasi):**
+
+"Menurut saya, nama ruangan, jadwal, dan statusnya harus terlihat. Kalau harus membuka banyak halaman, dashboard tidak terlalu membantu."
+
+**Administrasi (simulasi):**
+
+"Informasi memang perlu mudah ditemukan, tetapi sumbernya harus jelas. Kami juga tidak ingin harus memperbarui informasi di dua tempat."
+
+**Saya:**
+
+"Berarti kemudahan akses perlu diimbangi dengan mekanisme pembaruan yang tidak menambah pekerjaan. Apakah ada informasi lain yang perlu diperhatikan?"
+
+**Pengelola fasilitas (simulasi):**
+
+"Status tersedia tidak boleh dianggap sebagai izin penggunaan. Mahasiswa tetap harus mengikuti prosedur."
+
+**Saya:**
+
+"Baik. Saya akan menambahkan keterangan bahwa dashboard hanya memberikan informasi awal dan bukan persetujuan peminjaman."
+
+**Tim IT (simulasi):**
+
+"Kalau ingin menggunakan data otomatis, sumber dan hak aksesnya perlu diperiksa terlebih dahulu."
+
+**Saya:**
+
+"Jadi, untuk tahap demonstrasi, lebih aman menggunakan data ilustratif sampai sumber data dan aksesnya jelas."
+
+### 5.2 Analisis Perbedaan Pendapat
+
+Dari percakapan tersebut, terdapat dua kebutuhan yang perlu diseimbangkan:
+
+- Mahasiswa menginginkan informasi yang mudah dan cepat diakses.
+- Administrasi membutuhkan mekanisme yang tidak menambah pekerjaan dan tetap menjaga akurasi.
+
+Saya menyimpulkan bahwa kecepatan pembaruan tidak boleh dijanjikan sebelum sumber data dan penanggung jawabnya diketahui.
+
+## 6. Sintesis Hasil Diskusi
+
+| Tema | Titik temu | Hal yang masih perlu diperiksa |
+|---|---|---|
+| Kemudahan akses | Informasi perlu disajikan dalam satu tampilan | Bentuk tampilan yang paling sesuai |
+| Akurasi | Sumber informasi harus jelas | Sumber resmi yang dapat digunakan |
+| Pembaruan | Waktu pembaruan perlu terlihat | Frekuensi dan penanggung jawab |
+| Prosedur | Dashboard bukan pengganti peminjaman | Redaksi petunjuk prosedur |
+| Teknis | Akses data harus aman | Kemungkinan integrasi |
+
+## 7. Rancangan Hasil Deliberasi
+
+Berdasarkan sintesis tersebut, saya menyusun lima prinsip rancangan:
+
+1. Dashboard menampilkan informasi awal mengenai ruangan.
+2. Nama, status, dan jadwal disusun secara mudah dibaca.
+3. Waktu pembaruan ditampilkan.
+4. Informasi yang belum terkonfirmasi diberi label.
+5. Pengguna tetap diarahkan ke prosedur resmi.
+
+Prinsip tersebut menjadi rancangan hasil latihan deliberasi, bukan keputusan resmi komunitas.
+
+## 8. Adaptasi Rancangan
+
+| Masukan dalam simulasi | Risiko yang ditemukan | Adaptasi |
+|---|---|---|
+| Mahasiswa membutuhkan informasi dalam satu tampilan | Informasi terlalu tersebar | Mengelompokkan nama, status, dan jadwal |
+| Administrasi tidak ingin input ganda | Beban kerja tambahan | Tidak membuat formulir pembaruan manual baru |
+| Pengelola fasilitas menekankan prosedur | Status dianggap sebagai izin | Menambahkan disclaimer |
+| IT meminta pemeriksaan sumber data | Integrasi belum dapat dipastikan | Menggunakan data ilustratif untuk demonstrasi |
+
+## 9. Evidence dan Hasil Pengerjaan
+
+| Evidence | Hasil |
+|---|---|
+| Peta perspektif | Kebutuhan empat kelompok stakeholder |
+| Aturan deliberasi | Enam aturan diskusi |
+| Pertanyaan pemantik | Daftar pertanyaan untuk menggali kebutuhan |
+| Naskah diskusi | Latihan fasilitasi dengan beberapa perspektif |
+| Sintesis pembahasan | Titik temu dan isu yang belum selesai |
+| Tabel adaptasi | Perubahan rancangan berdasarkan masukan dalam simulasi |
+
+## 10. Penggunaan AI dan Repertoire
+
+AI digunakan untuk membantu menyusun pertanyaan pemantik, mengelompokkan tema diskusi, dan memeriksa apakah kesimpulan telah mencatat perbedaan pendapat.
+
+Repertoire yang digunakan:
+- Active listening.
+- Open-ended questioning.
+- Paraphrasing.
+- Clarification.
+- Neutral summarizing.
+- Conflict management.
+- Recording dissent.
+
+AI tidak digunakan untuk menciptakan konsensus atau mengatasnamakan peserta diskusi.
 
 ## 11. Refleksi
 
-Pelajaran utama dari simulasi ini adalah bahwa community communication membutuhkan framing yang tidak membuat satu kelompok terlihat sebagai penyebab masalah. Jika persoalan hanya dibingkai sebagai gangguan dari penghuni yang aktif pada malam hari, kebutuhan mereka untuk belajar dan berinteraksi akan terabaikan. Sebaliknya, jika persoalan hanya dibingkai sebagai kebebasan beraktivitas, kebutuhan penghuni untuk beristirahat tidak mendapatkan perlindungan.
+Saya belajar bahwa fasilitator tidak harus membuat semua pihak memiliki pendapat yang sama. Tugas fasilitator adalah memastikan setiap perspektif didengar dan hasil pembahasan tidak menghilangkan perbedaan yang masih ada.
 
-Saya belajar bahwa deliberasi tidak harus berakhir dengan persetujuan bulat. Dukungan 14 dari 17 peserta dapat menjadi dasar untuk melakukan uji coba terbatas selama keberatan peserta lain tetap dicatat dan tersedia mekanisme evaluasi.
+Saya juga memahami bahwa titik temu tidak selalu berarti seluruh masalah telah selesai. Dalam kasus dashboard, semua pihak dapat memahami manfaat informasi yang lebih mudah diakses, tetapi sumber data, mekanisme pembaruan, dan izin penggunaan tetap membutuhkan pemeriksaan.
 
-Saya juga memahami bahwa fasilitator perlu memperhatikan distribusi power. Pengelola memiliki kewenangan formal, tetapi penghuni memiliki pengalaman langsung terhadap dampak kebijakan. Keputusan yang baik harus mempertimbangkan keduanya.
+Ke depannya, saya ingin lebih terampil menjaga diskusi agar tidak didominasi satu pihak dan memastikan ringkasan pembahasan tetap objektif.
 
-## 12. Evidence status dan self-assessment
+## 12. Self-Assessment
 
-| Evidence | Status |
-|---|---|
-| Community person map | Tersusun dalam simulasi |
-| Fact/story/value/position analysis | Tersusun dalam simulasi |
-| Tiga frames | Tersusun dalam simulasi |
-| Lima options | Tersusun dalam simulasi |
-| Deliberation record | Dialog simulasi berbantuan AI |
-| Sufficient agreement dan dissent | Tersusun dalam simulasi |
-| Safeguards | Tersusun dalam simulasi |
-| Action dan review plan | Tersusun dalam simulasi |
+| Dimensi | Skor | Alasan |
+|---|---:|---|
+| Person & Character | 4/4 | Perspektif beberapa pihak diperhatikan |
+| Objective & State | 4/4 | Tujuan diskusi dan isu utama jelas |
+| Repertoire, Language & AI | 4/4 | Teknik fasilitasi dan sintesis digunakan |
+| Response & Adaptation | 4/4 | Rancangan disesuaikan dengan masukan |
+| Agreement, Action & Relationship | 4/4 | Prinsip hasil diskusi dan tindak lanjut disusun |
+| **Total** | **20/20** | **Penilaian mandiri** |
 
-**Self-assessment: 20/20 — target penilaian mandiri.**
+## 13. Kesimpulan
 
-Alasan penilaian mandiri:
-- Perbedaan karakter, kebutuhan, dan power stakeholder telah dipetakan.
-- Fakta dibedakan dari story, value, dan position.
-- Tiga framing dan lima alternatif solusi telah dianalisis.
-- Deliberasi menunjukkan bagaimana perbedaan pendapat ditangani.
-- Agreement tidak menghapus dissent.
-- Safeguard, action plan, dan review plan dirancang agar keputusan dapat dievaluasi.
-
-**Catatan:** skor assessor tetap menunggu penilaian. 
+W12 menghasilkan latihan deliberasi mengenai dashboard informasi ruangan. Melalui beberapa perspektif, saya mengidentifikasi kebutuhan kemudahan akses, akurasi, mekanisme pembaruan, batas prosedur, dan keamanan teknis. Hasil pembahasan digunakan untuk memperjelas rancangan dashboard dan menentukan isu yang perlu diperiksa lebih lanjut.

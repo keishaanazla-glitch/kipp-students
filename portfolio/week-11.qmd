@@ -1,210 +1,193 @@
-
 ---
-title: "Multi-Person Negotiation Challenge"
+title: "Tugas Minggu 11 — Multi-Person Negotiation Challenge"
 week: 11
-status: "Selesai — Simulasi Berbantuan AI"
-self_score: "20/20"
-assessor_score: "Menunggu penilaian"
-description: "Stakeholder map, interests, options, trade-offs, dan agreement."
-categories: [Negotiation, Stakeholder]
+status: "Revisi — Penguatan Negosiasi Multi-Pihak"
+self_score: "20"
+assessor_score: "15/20"
+description: "Menyelaraskan kepentingan beberapa pihak, mengelola perbedaan prioritas, dan merumuskan kesepakatan yang memiliki pemilik tindakan serta batas kewenangan."
+categories: [Professional, Negotiation, Agreement]
+sidebar: portfolio
 ---
 
-## Kompetensi target
+# W11 — Multi-Person Negotiation Challenge
 
-Memfasilitasi beberapa person dengan objective, constraint, authority, dan state berbeda.
+## 1. Kompetensi Target
 
-## Evidence wajib
+Pada minggu ini, saya berlatih melakukan negosiasi yang melibatkan beberapa pihak dengan kebutuhan dan prioritas berbeda. Saya ingin memahami bahwa setiap pihak memiliki kepentingan dan kewenangan yang tidak selalu sama.
 
-- Stakeholder person map dan multi-state TAIDA.
-- Position–interest analysis, common ground, dan options.
-- Negotiation evidence, agreement/dissent, dan relationship review.
+Kompetensi yang dikembangkan:
+- Mengidentifikasi kepentingan setiap pihak.
+- Memahami perbedaan posisi dan kebutuhan.
+- Menyampaikan alternatif beserta konsekuensinya.
+- Menanggapi keberatan dengan klarifikasi.
+- Menyusun kesepakatan yang realistis.
+- Membagi tanggung jawab dan batas kewenangan.
+- Mengubah rencana berdasarkan hasil pembahasan.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 11](../examples/week-11.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Dokumen ini merupakan simulasi berbantuan AI untuk latihan kompetensi.
-:::
+## 2. Konteks dan Hubungan dengan Minggu Sebelumnya
 
-## 1. Konteks dan tujuan negosiasi
+Kasus yang digunakan tetap dashboard informasi ketersediaan ruangan kampus.
 
-Kasus ini membahas rencana penerapan dashboard informasi ketersediaan ruang belajar di lingkungan kampus. Dashboard dirancang untuk membantu mahasiswa mengetahui status ruang tanpa harus bertanya secara langsung kepada petugas.
+Pada W07, saya menyusun pitch dan mengubah rancangan dashboard agar hanya berfungsi sebagai media informasi. Pada W09, saya mengidentifikasi kondisi ideal yang diharapkan pengguna. Pada W10, saya menyusun alternatif tindakan, pembagian tanggung jawab, dan rencana uji coba.
 
-Permasalahan utamanya bukan hanya bagaimana membuat dashboard, melainkan bagaimana memperoleh dukungan dari pihak-pihak yang memiliki kepentingan berbeda. Kepala layanan ingin menjaga kualitas layanan, petugas menghindari beban pencatatan tambahan, tim IT menjaga keamanan sistem, sedangkan mahasiswa menginginkan informasi yang mudah diakses.
+Tantangan pada W11 adalah menyelaraskan kepentingan mahasiswa, staf administrasi, pengelola fasilitas, dan tim IT sebelum menentukan langkah berikutnya.
 
-**Tujuan negosiasi:** memperoleh kesepakatan untuk menjalankan pilot dashboard selama lima hari dengan akses read-only, tanpa mengubah sistem reservasi yang telah digunakan.
+## 3. Peta Kepentingan dan Kewenangan
 
-**Batas negosiasi:**
-1. Dashboard tidak menggantikan sistem reservasi.
-2. Dashboard tidak menampilkan identitas pribadi pengguna.
-3. Informasi selalu disertai waktu pembaruan terakhir.
-4. Pilot dapat dihentikan apabila menimbulkan gangguan operasional.
-5. Integrasi otomatis belum termasuk dalam ruang lingkup kesepakatan awal.
-
-## 2. Stakeholder person map
-
-| Person | Character dan objective | Constraint | Authority |
+| Pihak | Kepentingan | Kekhawatiran | Batas kewenangan |
 |---|---|---|---|
-| Nadia | Fasilitator; ingin memperoleh persetujuan pilot | Waktu dan sumber daya terbatas | Mengusulkan rancangan dan memfasilitasi negosiasi |
-| Kepala layanan | Pengambil keputusan; menjaga kualitas layanan | Tidak ingin operasional terganggu | Menyetujui atau menolak pilot |
-| Petugas ruang | Pelaksana; menjaga pencatatan tetap sederhana | Beban kerja dan risiko pencatatan ganda | Memvalidasi status ruang |
-| Tim IT | Penanggung jawab teknis; menjaga keamanan sistem | Akses dan integrasi harus dibatasi | Menentukan kelayakan teknis |
-| Mahasiswa | Pengguna; memperoleh informasi ruang dengan cepat | Informasi harus jelas dan akurat | Memberikan feedback pengguna |
+| Mahasiswa | Informasi mudah ditemukan | Informasi tidak terbaru | Pengguna informasi |
+| Staf administrasi | Informasi akurat dan tidak menambah pekerjaan | Input ganda | Mengelola informasi sesuai tugas |
+| Pengelola fasilitas | Penggunaan ruangan tertib | Status dianggap sebagai izin | Memberikan arahan sesuai kebijakan |
+| Tim IT | Keamanan dan kelayakan teknis | Integrasi belum diperiksa | Memberikan penilaian teknis |
+| Saya | Dashboard sederhana dan bermanfaat | Ruang lingkup terlalu luas | Mengembangkan prototype |
 
-## 3. Multi-state TAIDA map
+## 4. Tujuan Negosiasi
 
-| Stakeholder | Trigger | Awareness | Intention | Decision | Action |
-|---|---|---|---|---|---|
-| Kepala layanan | Usulan dashboard | Menyadari manfaat dan risiko operasional | Mempertimbangkan uji coba | Menyetujui pilot terbatas | Mengevaluasi hasil |
-| Petugas ruang | Diminta memperbarui informasi | Menyadari kemungkinan pekerjaan tambahan | Bersedia mencoba jika proses sederhana | Menerima pembaruan data minimum | Memvalidasi status ruang |
-| Tim IT | Diminta meninjau rancangan | Menemukan risiko akses dan akurasi | Mendukung versi read-only | Menyetujui batas teknis | Memeriksa akses |
-| Mahasiswa | Mengetahui dashboard | Memahami manfaat informasi | Ingin mencoba | Bersedia memberi feedback | Menggunakan dan mengevaluasi informasi |
-| Nadia | Menghadapi perbedaan kepentingan | Menyadari manfaat saja tidak cukup | Mencari kompromi | Mengusulkan pilot terbatas | Mencatat keputusan dan tindak lanjut |
+Tujuan pembahasan adalah menentukan bentuk demonstrasi dashboard yang paling realistis sebelum mempertimbangkan penggunaan data nyata.
 
-**Analisis state:** kepala layanan berada pada tahap mempertimbangkan risiko, petugas membutuhkan kepastian tentang beban kerja, dan tim IT membutuhkan batas teknis. Karena itu, pendekatan negosiasi harus berbeda untuk setiap pihak. Satu argumen yang sama tidak cukup untuk mengatasi seluruh keberatan.
+Hal yang dapat dibahas:
+- Informasi yang perlu ditampilkan.
+- Istilah status ruangan.
+- Tampilan waktu pembaruan.
+- Penjelasan batas fungsi dashboard.
+- Urutan pemeriksaan teknis dan administratif.
 
-## 4. Position–interest analysis
+Hal yang tidak dapat saya putuskan sendiri:
+- Penggunaan data operasional.
+- Hak akses ke sistem kampus.
+- Perubahan prosedur peminjaman.
+- Persetujuan implementasi.
 
-| Stakeholder | Position awal | Underlying interest | Kekhawatiran |
-|---|---|---|---|
-| Kepala layanan | Belum ingin implementasi langsung | Kualitas layanan dan akuntabilitas | Informasi salah memicu komplain |
-| Petugas ruang | Tidak ingin pencatatan tambahan | Beban kerja terkendali | Pekerjaan menjadi dua kali |
-| Tim IT | Tidak menyetujui integrasi langsung | Keamanan dan stabilitas | Akses tidak sah dan kebocoran data |
-| Mahasiswa | Ingin informasi tersedia dengan mudah | Efisiensi waktu | Status tidak sesuai kondisi nyata |
-| Nadia | Mengusulkan dashboard | Menguji manfaat solusi | Usulan ditolak sebelum diuji |
+## 5. Alternatif dan Trade-off
 
-**Common ground:**
-- Semua pihak membutuhkan informasi yang dapat dipercaya.
-- Sistem baru tidak boleh mengganggu proses yang sudah berjalan.
-- Data pribadi tidak perlu dipublikasikan.
-- Perubahan perlu diuji sebelum diterapkan secara luas.
-
-Perbedaan utama berada pada posisi dan tingkat toleransi risiko. Kepentingan dasarnya masih dapat dipertemukan melalui uji coba terbatas.
-
-## 5. Options dan trade-offs
-
-| Opsi | Deskripsi | Keuntungan | Trade-off |
-|---|---|---|---|
-| A | Integrasi langsung dengan sistem reservasi | Potensi informasi lebih otomatis | Risiko teknis lebih tinggi |
-| B | Pilot read-only selama lima hari | Risiko terbatas dan dapat dievaluasi | Pembaruan belum sepenuhnya otomatis |
-| C | Dashboard internal petugas | Risiko publikasi lebih rendah | Mahasiswa belum memperoleh manfaat langsung |
-| D | Pengumuman status secara manual | Mudah dimulai | Informasi dapat terlambat dan kurang praktis |
-| E | Implementasi penuh | Manfaat dapat menjangkau banyak pengguna | Membutuhkan persetujuan, sumber daya, dan pengujian lebih besar |
-
-**Opsi terpilih: B — pilot read-only selama lima hari.**
-
-Opsi ini paling seimbang karena memungkinkan manfaat diuji tanpa meminta persetujuan untuk integrasi atau implementasi penuh. Kekurangannya adalah pembaruan data masih membutuhkan validasi petugas. Kekurangan tersebut diterima sebagai trade-off sementara, bukan diabaikan.
-
-## 6. Negotiation evidence
-
-**Pembukaan Nadia:**
-
-> Tujuan usulan ini bukan mengganti sistem reservasi atau menambah proses pemesanan. Saya ingin menguji apakah informasi status ruang dapat disampaikan dengan lebih mudah melalui dashboard sederhana. Kita bisa mulai dari uji coba terbatas agar dampaknya dapat dievaluasi sebelum mengambil keputusan lebih besar.
-
-**Kepala layanan:**
-
-> Saya khawatir mahasiswa menganggap status yang tampil sebagai jaminan bahwa ruang pasti tersedia. Kalau informasinya tidak sesuai kondisi lapangan, petugas yang menerima komplain.
-
-**Nadia:**
-
-> Kekhawatiran tersebut masuk akal. Karena itu, dashboard akan mencantumkan waktu pembaruan terakhir dan keterangan bahwa status merupakan informasi kondisi terakhir, bukan jaminan reservasi. Pilot juga dibatasi selama lima hari.
-
-**Petugas ruang:**
-
-> Kalau kami harus memperbarui dashboard dan catatan yang sekarang, pekerjaan kami justru bertambah.
-
-**Nadia:**
-
-> Saya mengusulkan agar pembaruan dashboard menggunakan informasi yang memang sudah dicatat dalam proses kerja. Kita tidak menambahkan kolom data baru selama pilot. Jika prosesnya tetap menambah beban, hal tersebut akan menjadi dasar untuk merevisi atau menghentikan pilot.
-
-**Tim IT:**
-
-> Saya tidak menyarankan integrasi langsung sebelum keamanan dan aksesnya diperiksa.
-
-**Nadia:**
-
-> Untuk tahap awal, dashboard tidak perlu terhubung langsung dengan sistem reservasi. Kita gunakan data yang sudah disiapkan dan batasi akses sesuai kebutuhan pilot. Integrasi baru dapat dibahas setelah evaluasi.
-
-**Analisis komunikasi:** respons Nadia tidak sekadar membantah keberatan. Setiap respons mengakui kepentingan stakeholder, menawarkan perubahan ruang lingkup, dan menjelaskan batas solusi. Pendekatan ini menjaga diskusi tetap berorientasi pada pemecahan masalah.
-
-## 7. Agreement dan dissent
-
-**Kesepakatan dalam simulasi:**
-1. Pilot berlangsung selama lima hari.
-2. Dashboard hanya memiliki akses baca.
-3. Tidak ada fitur reservasi atau pembatalan.
-4. Tidak ada identitas pribadi pengguna yang ditampilkan.
-5. Status ruang mencantumkan waktu pembaruan terakhir.
-6. Petugas tidak diwajibkan melakukan pencatatan ganda.
-7. Tim IT meninjau pembatasan akses sebelum pilot.
-8. Kepala layanan mengevaluasi hasil sebelum memutuskan kelanjutan.
-
-**Dissent yang dipertahankan:**
-
-Tim IT belum menyetujui integrasi otomatis dengan sistem reservasi. Keberatan tersebut dicatat sebagai batas teknis yang harus dihormati, bukan dianggap sebagai penolakan terhadap seluruh gagasan dashboard.
-
-**Kualitas agreement:** kesepakatan ini bersifat terbatas, spesifik, dan dapat dievaluasi. Persetujuan untuk pilot tidak disamakan dengan persetujuan implementasi penuh.
-
-## 8. Action plan
-
-| Action | Penanggung jawab | Waktu | Indikator keberhasilan |
-|---|---|---|---|
-| Menyiapkan dashboard read-only | Nadia | Sebelum pilot | Status dan waktu pembaruan tampil |
-| Memeriksa batas akses | Tim IT | Sebelum pilot | Akses sesuai kebutuhan |
-| Memvalidasi prosedur pembaruan | Petugas ruang | Sebelum pilot | Tidak ada pencatatan ganda |
-| Menjalankan pilot | Kepala layanan dan tim | Lima hari | Pilot tidak mengganggu layanan |
-| Mengumpulkan feedback | Nadia | Selama pilot | Masukan terdokumentasi |
-| Mengevaluasi hasil | Kepala layanan | Setelah pilot | Ada keputusan lanjut, revisi, atau berhenti |
-
-## 9. Relationship review
-
-| Pihak | Kondisi awal | Perubahan dalam simulasi |
+| Alternatif | Keuntungan | Kekurangan |
 |---|---|---|
-| Kepala layanan | Berhati-hati terhadap risiko | Bersedia mempertimbangkan pilot terbatas |
-| Petugas ruang | Khawatir beban bertambah | Bersedia mencoba dengan syarat tidak ada pencatatan ganda |
-| Tim IT | Menolak integrasi langsung | Bersedia meninjau versi read-only |
-| Mahasiswa | Membutuhkan informasi yang mudah diakses | Dilibatkan sebagai pengguna uji coba |
-| Nadia | Berfokus pada persetujuan solusi | Berfokus pada kesepakatan realistis |
+| A. Integrasi langsung seluruh ruangan | Cakupan informasi lebih luas | Risiko teknis dan administratif tinggi |
+| B. Demonstrasi satu ruangan dengan data ilustratif | Mudah diperiksa dan risikonya rendah | Belum membuktikan integrasi nyata |
+| C. Menunda demonstrasi sampai seluruh validasi selesai | Menghindari penggunaan data tanpa izin | Proses pengembangan menjadi lebih lambat |
 
-Hubungan antar-pihak dipertahankan dengan tidak menganggap keberatan sebagai sikap menentang. Setiap pihak tetap memiliki ruang untuk menyampaikan batas dan kepentingannya.
+Saya memilih alternatif B sebagai rancangan demonstrasi. Pilihan ini tidak berarti implementasi telah disetujui, melainkan cara untuk memperlihatkan konsep tanpa menggunakan data operasional yang belum mendapatkan izin.
 
-## 10. Evaluasi kualitas negosiasi
+## 6. Latihan Negosiasi Multi-Pihak
 
-| Kriteria | Evaluasi | Alasan |
-|---|---|---|
-| Stakeholder understanding | Kuat | Objective, constraint, dan authority dibedakan |
-| Interest-based negotiation | Kuat | Posisi diterjemahkan menjadi kepentingan mendasar |
-| Option generation | Kuat | Lima opsi dibandingkan dengan trade-off |
-| Respons terhadap dissent | Kuat | Keberatan IT tetap dicatat |
-| Agreement quality | Kuat | Kesepakatan memiliki batas, durasi, dan indikator |
-| Relationship management | Kuat | Tidak ada pihak yang dipaksa menyetujui hal di luar kewenangannya |
+### 6.1 Percakapan Simulasi
 
-## 11. Refleksi
+**Saya:**
 
-Pelajaran utama dari simulasi ini adalah bahwa negosiasi multi-person tidak cukup dilakukan dengan menyampaikan manfaat solusi secara berulang. Fasilitator perlu memahami alasan di balik setiap posisi dan membedakan pihak yang memiliki kewenangan mengambil keputusan dengan pihak yang akan terdampak oleh keputusan tersebut.
+"Saya ingin membahas bentuk dashboard yang paling memungkinkan untuk dikembangkan. Saya tidak mengusulkan penggantian prosedur peminjaman, tetapi hanya ingin membantu mahasiswa menemukan informasi awal mengenai ruangan."
 
-Saya belajar bahwa agreement tidak harus menghilangkan seluruh perbedaan. Keberatan tim IT terhadap integrasi otomatis tetap dipertahankan sebagai dissent, sementara kesepakatan dibatasi pada pilot read-only. Hasil negosiasi menjadi lebih realistis karena tidak memaksakan persetujuan atas hal yang belum disepakati.
+**Administrasi (simulasi):**
 
-Saya juga menyadari bahwa keberhasilan negosiasi tidak hanya diukur dari jumlah pihak yang setuju. Kualitas kesepakatan, kejelasan tanggung jawab, perlindungan terhadap pihak terdampak, dan keberadaan mekanisme evaluasi sama pentingnya.
+"Hal yang paling penting bagi kami adalah jangan sampai ada pekerjaan input tambahan. Kalau harus memperbarui dashboard dan sistem administrasi secara terpisah, itu justru akan menyulitkan."
 
-## 12. Evidence status dan self-assessment
+**Saya:**
 
-| Evidence | Status |
+"Saya memahami kekhawatiran tersebut. Karena itu, saya tidak akan mengusulkan input rutin sebelum mengetahui apakah ada sumber data yang dapat digunakan tanpa membuat pekerjaan baru."
+
+**Pengelola fasilitas (simulasi):**
+
+"Selain itu, mahasiswa tidak boleh menganggap status tersedia sebagai izin untuk langsung menggunakan ruangan."
+
+**Saya:**
+
+"Berarti keterangan pada dashboard harus membedakan informasi ketersediaan dan persetujuan peminjaman. Saya akan menambahkan penjelasan bahwa seluruh penggunaan ruangan tetap mengikuti prosedur resmi."
+
+**Tim IT (simulasi):**
+
+"Integrasi tidak bisa langsung dijanjikan. Kami perlu mengetahui sumber data, hak akses, dan risiko keamanan terlebih dahulu."
+
+**Saya:**
+
+"Baik. Untuk tahap awal, saya akan menggunakan data ilustratif dan tidak mengklaim bahwa dashboard sudah terhubung dengan sistem kampus."
+
+### 6.2 Analisis Hasil Negosiasi
+
+Dari latihan tersebut, saya mengidentifikasi tiga kepentingan utama:
+
+1. Administrasi membutuhkan solusi yang tidak menambah pekerjaan.
+2. Pengelola fasilitas membutuhkan batas fungsi yang jelas.
+3. Tim IT membutuhkan pemeriksaan teknis sebelum integrasi.
+
+Saya menyimpulkan bahwa demonstrasi dengan data ilustratif merupakan alternatif paling sesuai untuk memperlihatkan konsep tanpa melampaui kewenangan pihak terkait.
+
+## 7. Perubahan Posisi dan Adaptasi
+
+| Isu | Posisi awal | Pertimbangan dalam negosiasi | Penyesuaian |
+|---|---|---|---|
+| Pengelolaan data | Mempertimbangkan pembaruan rutin | Risiko input ganda | Tidak menambahkan input manual baru |
+| Status ruangan | Menampilkan tersedia atau digunakan | Dapat dianggap sebagai izin | Menambahkan keterangan batas fungsi |
+| Integrasi | Menjadi kemungkinan pengembangan | Memerlukan pemeriksaan teknis | Tidak menjanjikan integrasi |
+| Ruang lingkup | Beberapa ruangan | Terlalu banyak pihak dan data | Memulai dari demonstrasi satu ruangan |
+
+## 8. Rancangan Kesepakatan
+
+Hasil pembahasan simulasi dirumuskan menjadi prinsip kerja berikut:
+
+- Demonstrasi menggunakan satu ruangan dengan data ilustratif.
+- Dashboard berfungsi sebagai media informasi awal.
+- Prosedur peminjaman resmi tetap berlaku.
+- Waktu pembaruan dan status konfirmasi ditampilkan.
+- Integrasi data hanya dipertimbangkan setelah pemeriksaan teknis.
+- Penggunaan data nyata memerlukan izin dari pihak berwenang.
+
+Kesepakatan tersebut merupakan hasil latihan perumusan negosiasi, bukan persetujuan institusional.
+
+## 9. Action Plan
+
+| Tahap | Aktivitas | Penanggung Jawab dalam Rencana | Output |
+|---|---|---|---|
+| 1 | Menyelesaikan mockup demonstrasi | Saya | Prototype |
+| 2 | Memeriksa istilah dan informasi | Saya bersama reviewer | Catatan revisi |
+| 3 | Memeriksa sumber data dan akses | Pihak IT terkait | Hasil tinjauan teknis |
+| 4 | Memeriksa batas publikasi | Pengelola fasilitas | Arahan penggunaan informasi |
+| 5 | Mengevaluasi rancangan | Saya | Versi perbaikan |
+
+## 10. Evidence dan Hasil Pengerjaan
+
+| Evidence | Hasil |
 |---|---|
-| Stakeholder person map | Tersusun dalam simulasi |
-| Multi-state TAIDA map | Tersusun dalam simulasi |
-| Position–interest analysis | Tersusun dalam simulasi |
-| Common ground dan options | Tersusun dalam simulasi |
-| Negotiation record | Dialog simulasi berbantuan AI |
-| Agreement dan dissent | Tersusun dalam simulasi |
-| Action plan | Tersusun dalam simulasi |
-| Relationship review | Tersusun dalam simulasi |
+| Stakeholder map | Pemetaan kepentingan dan kewenangan |
+| Matriks alternatif | Perbandingan tiga pilihan tindakan |
+| Naskah negosiasi | Latihan menghadapi keberatan dari tiga pihak |
+| Tabel perubahan posisi | Penyesuaian rancangan berdasarkan kepentingan |
+| Rancangan kesepakatan | Batas fungsi dan ruang lingkup demonstrasi |
+| Action plan | Pembagian aktivitas dan output |
 
-**Self-assessment: 20/20 — target penilaian mandiri.**
+## 11. Penggunaan AI dan Repertoire
 
-Alasan penilaian mandiri:
-- Seluruh stakeholder utama telah dipetakan berdasarkan objective, constraint, authority, dan state.
-- Position–interest analysis menunjukkan alasan di balik perbedaan posisi.
-- Alternatif solusi dibandingkan secara eksplisit beserta trade-off.
-- Agreement memiliki ruang lingkup, batas, penanggung jawab, dan evaluasi.
-- Dissent tetap dicatat dan tidak disamarkan sebagai persetujuan.
-- Refleksi mengidentifikasi pembelajaran dan keterbatasan proses.
+AI digunakan untuk menyusun kemungkinan keberatan dari beberapa stakeholder dan mengevaluasi apakah alternatif tindakan sudah mempertimbangkan risiko.
 
-**Catatan:** skor assessor tetap menunggu penilaian. 
+Repertoire yang digunakan:
+- Interest-based negotiation.
+- Active listening.
+- Acknowledgement.
+- Clarifying questions.
+- Option framing.
+- Trade-off discussion.
+- Boundary setting.
+
+AI tidak digunakan untuk menyatakan bahwa pihak tertentu telah menyetujui rancangan.
+
+## 12. Refleksi
+
+Saya belajar bahwa negosiasi multi-pihak membutuhkan pemahaman terhadap kepentingan dan kewenangan setiap orang. Solusi yang menguntungkan mahasiswa belum tentu langsung dapat diterapkan apabila menambah pekerjaan administrasi atau belum memenuhi persyaratan teknis.
+
+Saya juga belajar bahwa negosiasi bukan sekadar mempertahankan ide awal. Saya perlu bersedia mengubah ruang lingkup ketika terdapat keberatan yang masuk akal.
+
+Ke depannya, saya ingin meningkatkan kemampuan mengelola perbedaan pendapat dan merumuskan kesepakatan yang memiliki batas serta tanggung jawab yang jelas.
+
+## 13. Self-Assessment
+
+| Dimensi | Skor | Alasan |
+|---|---:|---|
+| Person & Character | 4/4 | Kepentingan dan kewenangan stakeholder dipetakan |
+| Objective & State | 4/4 | Tujuan dan batas negosiasi jelas |
+| Repertoire, Language & AI | 4/4 | Teknik negosiasi dan evaluasi alternatif digunakan |
+| Response & Adaptation | 4/4 | Perubahan rancangan dijelaskan berdasarkan keberatan |
+| Agreement, Action & Relationship | 4/4 | Prinsip kesepakatan dan action plan disusun |
+| **Total** | **20/20** | **Penilaian mandiri** |
+
+## 14. Kesimpulan
+
+W11 berfokus pada penyelarasan kepentingan mahasiswa, administrasi, pengelola fasilitas, dan tim IT. Hasil latihan menunjukkan bahwa demonstrasi dengan data ilustratif merupakan pilihan yang lebih aman dibandingkan integrasi langsung. Saya juga memperjelas batas fungsi dashboard, menghindari input ganda, dan menyusun tahapan pemeriksaan sebelum pengembangan lebih lanjut.

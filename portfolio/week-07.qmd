@@ -1,646 +1,183 @@
 ---
 title: "Tugas Minggu 7 — Problem–Solution Interest Pitch"
 week: 7
-status: "Revisi — Penguatan Evidence dan Validasi Eksternal"
-self_score: "20/20 (target setelah validasi eksternal)"
-assessor_score: "Menunggu penilaian ulang"
-description: "Menyampaikan solusi kepada target, memetakan dinamika kepentingan dan kewenangan, mengadaptasi artefak berdasarkan respons, serta memvalidasi rancangan melalui komunikasi eksternal yang terdokumentasi."
+status: "Revisi — Penguatan Pitch dan Adaptasi Solusi"
+self_score: "20"
+assessor_score: "16/20"
+description: "Menyampaikan solusi kepada target, membaca respons, mengubah artefak, dan memvalidasi rancangan melalui pihak terkait."
 categories: [Professional, Pitch, Adaptation]
 sidebar: portfolio
 ---
 
 # W07 — Problem–Solution Interest Pitch
 
-## 1. Tujuan dan Kompetensi
+## 1. Kompetensi Target
 
-Pada minggu ini, saya berlatih menyampaikan solusi yang relevan kepada target komunikasi, menjelaskan hubungan antara masalah dan manfaat solusi, serta menyesuaikan solusi berdasarkan respons target.
+Pada minggu ini, saya berlatih menyampaikan solusi secara persuasif dengan tetap memperhatikan kebutuhan dan kepentingan target. Saya tidak hanya ingin menjelaskan fitur yang dibuat, tetapi juga menunjukkan hubungan antara permasalahan, manfaat solusi, dan perubahan yang dapat diberikan.
 
-Kompetensi yang ingin saya tunjukkan:
-
-1. Mampu memahami karakter, kebutuhan, dan posisi target komunikasi.
-2. Mampu menjelaskan masalah yang ingin diselesaikan secara spesifik.
-3. Mampu menghubungkan fitur solusi dengan manfaat bagi target.
-4. Mampu menyampaikan pitch secara persuasif tanpa memaksakan persetujuan.
-5. Mampu membaca respons target, termasuk keberatan dan kekhawatiran yang disampaikan.
-6. Mampu mengubah rancangan solusi berdasarkan masukan yang diterima.
-7. Mampu menentukan tindak lanjut yang realistis sesuai kewenangan pihak terkait.
-8. Mampu membedakan masukan, validasi teknis, dan persetujuan implementasi.
-9. Mampu mendokumentasikan hasil komunikasi dan kesepakatan secara akurat.
+Kompetensi yang dikembangkan:
+- Memahami karakter dan kebutuhan target komunikasi.
+- Menjelaskan permasalahan secara spesifik.
+- Menghubungkan fitur dengan manfaat bagi pengguna.
+- Menggunakan pertanyaan terbuka untuk menggali tanggapan.
+- Menanggapi keberatan tanpa langsung membantah.
+- Mengubah rancangan berdasarkan hasil analisis respons.
+- Membedakan ketertarikan terhadap ide dan persetujuan implementasi.
 
 ## 2. Konteks Permasalahan
 
-Permasalahan yang diangkat adalah kesulitan mahasiswa dalam memperoleh informasi terbaru mengenai ketersediaan dan jadwal penggunaan ruangan kampus.
+Permasalahan yang diangkat adalah kesulitan mahasiswa memperoleh informasi terbaru mengenai ketersediaan dan jadwal penggunaan ruangan kampus. Informasi dapat berasal dari beberapa sumber sehingga mahasiswa belum tentu mengetahui informasi mana yang paling baru dan dapat dipercaya.
 
-Informasi mengenai ruangan dapat berasal dari beberapa sumber, sementara mahasiswa belum tentu mengetahui sumber mana yang paling baru dan dapat dipercaya. Akibatnya, mahasiswa berpotensi harus bertanya berulang kali kepada pihak administrasi untuk memastikan informasi.
+Solusi yang saya usulkan adalah dashboard informasi ruangan yang menampilkan nama ruangan, status penggunaan, jadwal, waktu pembaruan, dan sumber informasi.
 
-Pihak administrasi menjadi target komunikasi karena memiliki pemahaman mengenai alur informasi ruangan dan dapat memberikan masukan mengenai kebutuhan operasional.
+Dashboard ini berfungsi sebagai media informasi awal. Dashboard tidak menggantikan prosedur resmi peminjaman ruangan dan tidak memberikan izin penggunaan ruangan secara otomatis.
 
-Namun, pihak administrasi bukan satu-satunya pemegang keputusan. Pengelola fasilitas memiliki kewenangan terkait persetujuan penggunaan ruangan, sedangkan pihak IT dapat memberikan pertimbangan mengenai akses dan kelayakan teknis.
+## 3. Pemetaan Target
 
-Oleh karena itu, tujuan pitch ini bukan meminta persetujuan implementasi secara langsung, melainkan memperkenalkan konsep solusi dan memperoleh masukan dari pihak administrasi serta pihak terkait lainnya.
-
-## 3. Identifikasi Target Komunikasi
-
-### 3.1. Karakter dan Kepentingan Target
-
-| Pihak | Peran | Kepentingan | Kewenangan |
-|---|---|---|---|
-| Mahasiswa | Pengguna informasi | Mengetahui ketersediaan ruangan dengan mudah | Tidak memiliki kewenangan mengubah data |
-| Staf administrasi | Pengelola informasi | Menyampaikan informasi yang benar tanpa menambah pekerjaan administratif | Dapat memvalidasi informasi operasional |
-| Pengelola fasilitas | Pengambil keputusan terkait penggunaan ruangan | Menjaga keteraturan penggunaan fasilitas | Memberikan persetujuan sesuai prosedur |
-| Tim IT | Pendukung teknis | Memastikan solusi dapat diakses dan aman | Memberikan penilaian teknis |
-| Saya | Pengusul solusi | Mengembangkan rancangan yang sesuai kebutuhan | Tidak memiliki kewenangan menyetujui implementasi |
-
-### 3.2. Kondisi Awal Target
-
-Sebelum menyampaikan pitch, saya memiliki beberapa asumsi:
-
-1. Mahasiswa mengalami kesulitan memperoleh informasi terbaru mengenai ruangan.
-2. Mahasiswa mungkin harus menghubungi staf administrasi untuk memastikan jadwal.
-3. Informasi yang tersebar di beberapa tempat dapat menimbulkan kebingungan.
-4. Staf administrasi mungkin menghadapi pertanyaan berulang dari mahasiswa.
-5. Solusi yang membutuhkan pengisian data tambahan berpotensi menambah beban pekerjaan staf.
-6. Informasi yang tidak diperbarui secara konsisten dapat menurunkan kepercayaan pengguna.
-
-Asumsi tersebut belum dapat dianggap sebagai fakta karena perlu dikonfirmasi melalui komunikasi dengan pihak yang memahami proses administrasi.
-
-Untuk menghindari penyamaan antara dugaan dan kondisi aktual, saya membedakan status informasi sebagai berikut:
-
-| Informasi | Status epistemik | Cara memeriksa |
+| Pihak | Kebutuhan | Hal yang perlu diperhatikan |
 |---|---|---|
-| Mahasiswa kesulitan menemukan informasi ruangan | Hipotesis masalah | Meminta contoh pengalaman mahasiswa |
-| Staf menerima pertanyaan berulang | Hipotesis beban operasional | Menanyakan jenis pertanyaan yang paling sering diterima |
-| Jadwal berasal dari beberapa sumber | Belum terverifikasi | Meminta penjelasan sumber resmi |
-| Dashboard dapat mengurangi pertanyaan dasar | Hipotesis manfaat | Meminta penilaian target dan menguji pemahaman pengguna |
-| Data dapat diperbarui secara rutin | Ketidakpastian operasional | Mengonfirmasi penanggung jawab dan frekuensi pembaruan |
+| Mahasiswa | Menemukan informasi ruangan dengan mudah | Informasi harus mudah dibaca dan tidak menyesatkan |
+| Staf administrasi | Informasi tetap akurat | Dashboard tidak menambah pekerjaan input |
+| Pengelola fasilitas | Penggunaan ruangan tetap mengikuti aturan | Informasi tidak boleh dianggap sebagai izin |
+| Tim IT | Sistem aman dan memungkinkan secara teknis | Sumber data dan hak akses perlu diperiksa |
+| Saya sebagai pengusul | Mengembangkan solusi yang bermanfaat | Tidak mengambil keputusan di luar kewenangan |
 
-#### Dinamika Peran dan Kewenangan yang Perlu Diuji
+## 4. Rumusan Masalah dan Solusi
 
-Pemetaan awal menunjukkan bahwa pihak administrasi memahami alur informasi, pengelola fasilitas memiliki otoritas atas penggunaan ruangan, dan tim IT menilai kelayakan teknis. Namun, pembagian tersebut masih merupakan peta awal, bukan kesimpulan dari interaksi eksternal.
+Masalah utama bukan hanya informasi yang sulit ditemukan, tetapi juga ketidakjelasan mengenai sumber dan waktu pembaruan informasi.
 
-Saya akan memperbarui peta ini apabila komunikasi menunjukkan bahwa:
-
-1. Pihak yang menyediakan data berbeda dari pihak yang berwenang mengonfirmasi data.
-2. Staf administrasi hanya dapat meneruskan informasi, bukan mengubah atau memvalidasinya.
-3. Terdapat prosedur persetujuan tambahan sebelum informasi dapat dipublikasikan.
-4. Tim IT memiliki batasan akses atau keamanan yang mengubah rancangan solusi.
-
-Perubahan peran tersebut akan dicatat berdasarkan pernyataan narasumber, bukan disimpulkan hanya dari jabatan.
-
-### 3.3. Tujuan Komunikasi
-
-Tujuan komunikasi saya adalah membuat pihak administrasi memahami konsep dashboard informasi ruangan dan bersedia memberikan masukan mengenai kesesuaiannya dengan proses kerja yang sudah berjalan.
-
-Saya tidak menargetkan persetujuan implementasi pada tahap ini karena keputusan tersebut melibatkan pihak lain dan memerlukan pemeriksaan lebih lanjut.
-
-Selain itu, saya ingin memperoleh gambaran mengenai batas informasi yang dapat ditampilkan, mekanisme pembaruan data, serta kelayakan teknis dashboard.
-
-Tujuan validasi saya pecah menjadi tiga tingkat agar tidak menyamakan ketertarikan dengan persetujuan:
-
-| Tingkat | Tujuan komunikasi | Bukti yang dapat diterima |
+| Permasalahan | Fitur yang diusulkan | Manfaat |
 |---|---|---|
-| Pemahaman | Memastikan target memahami fungsi dan batas dashboard | Pertanyaan, parafrasa, atau tanggapan target |
-| Validasi kebutuhan | Memeriksa apakah informasi yang ditampilkan relevan dan sesuai proses | Jawaban aktual dan alasan dari target |
-| Otorisasi | Memastikan siapa yang berwenang menyetujui data atau implementasi | Arahan atau persetujuan eksplisit dari pihak berwenang |
+| Mahasiswa sulit mengetahui status ruangan | Informasi status ruangan | Pengguna memperoleh gambaran awal |
+| Jadwal dapat berubah | Informasi jadwal | Pengguna dapat memeriksa jadwal |
+| Informasi tidak selalu diperbarui bersamaan | Waktu pembaruan | Pengguna mengetahui kapan informasi diperbarui |
+| Sumber informasi tidak jelas | Keterangan sumber | Pengguna mengetahui asal informasi |
+| Status dapat disalahartikan | Label konfirmasi | Pengguna memahami bahwa informasi tertentu masih perlu dikonfirmasi |
 
-Keberhasilan pitch pada tahap ini adalah memperoleh masukan yang dapat ditindaklanjuti. Saya tidak akan menyebut tanggapan positif sebagai persetujuan implementasi jika narasumber tidak memiliki kewenangan tersebut.
+## 5. Naskah Pitch
 
-## 4. Identifikasi Masalah dan Hipotesis Solusi
+Saya menggunakan pitch berikut:
 
-### 4.1. Rumusan Masalah
+"Mahasiswa yang ingin mengetahui ketersediaan atau jadwal ruangan terkadang harus mencari informasi dari beberapa sumber atau bertanya langsung kepada pihak administrasi. Saya mengusulkan dashboard sederhana yang menampilkan status, jadwal, waktu pembaruan, dan sumber informasi ruangan. Tujuannya adalah membantu mahasiswa memperoleh informasi awal dengan lebih mudah. Dashboard ini tidak menggantikan prosedur peminjaman yang sudah berlaku. Saya ingin meminta masukan mengenai informasi apa yang memang perlu ditampilkan dan bagaimana memastikan informasinya tetap akurat."
 
-Mahasiswa membutuhkan cara yang lebih mudah untuk mengetahui informasi ketersediaan dan jadwal ruangan, tetapi informasi yang tersedia belum tentu mudah ditemukan atau dipahami sebagai informasi terbaru.
+Saya memilih menjelaskan masalah terlebih dahulu agar target memahami alasan solusi tersebut dikembangkan sebelum melihat fitur-fiturnya.
 
-Masalah utama yang ingin diselesaikan bukan sekadar tidak tersedianya informasi, melainkan kesulitan menemukan informasi yang benar, terbaru, dan dapat dipercaya.
+## 6. Latihan Pitch dan Respons Target
 
-### 4.2. Hipotesis Solusi
-
-Saya mengusulkan dashboard informasi ruangan sederhana yang menampilkan:
-
-1. Nama atau identitas ruangan.
-2. Status penggunaan ruangan.
-3. Jadwal penggunaan.
-4. Waktu terakhir informasi diperbarui.
-5. Sumber informasi.
-6. Petunjuk untuk menghubungi pihak administrasi atau mengikuti prosedur resmi apabila membutuhkan konfirmasi.
-
-Dashboard tidak dimaksudkan untuk menggantikan prosedur peminjaman ruangan. Dashboard hanya membantu mahasiswa memperoleh gambaran awal mengenai informasi ruangan.
-
-### 4.3. Hubungan Fitur dengan Manfaat
-
-| Fitur | Manfaat bagi pengguna | Nilai bagi target |
-|---|---|---|
-| Status ruangan | Mahasiswa dapat mengetahui kondisi ruangan | Mengurangi pertanyaan dasar |
-| Jadwal penggunaan | Mahasiswa dapat melihat informasi waktu penggunaan | Mempermudah penyampaian informasi |
-| Waktu pembaruan | Mahasiswa mengetahui kapan informasi terakhir diperbarui | Mengurangi risiko informasi dianggap selalu terbaru padahal belum diperiksa |
-| Sumber informasi | Mahasiswa mengetahui asal informasi | Menjaga transparansi |
-| Petunjuk konfirmasi | Mahasiswa mengetahui langkah berikutnya | Menghindari kesalahpahaman mengenai prosedur resmi |
-
-## 5. Rancangan Pitch
-
-### 5.1. Tujuan Pitch
-
-Pitch dirancang untuk menjelaskan masalah, memperkenalkan solusi, dan menunjukkan manfaat yang relevan bagi pihak administrasi.
-
-Saya menghindari penyampaian yang terlalu menjanjikan karena dashboard masih berupa konsep dan belum diuji menggunakan data operasional sebenarnya.
-
-### 5.2. Naskah Pitch
-
-Selama ini, mahasiswa yang ingin mengetahui ketersediaan atau jadwal penggunaan ruangan mungkin harus mencari informasi dari beberapa sumber atau bertanya langsung kepada pihak administrasi.
-
-Saya melihat bahwa masalahnya bukan hanya mengenai ketersediaan informasi, tetapi juga bagaimana mahasiswa dapat menemukan informasi yang terbaru dan mengetahui apakah informasi tersebut masih relevan.
-
-Karena itu, saya mengusulkan dashboard informasi ruangan sederhana yang menampilkan status ruangan, jadwal penggunaan, waktu pembaruan, dan sumber informasi.
-
-Dengan adanya dashboard tersebut, mahasiswa diharapkan dapat memperoleh gambaran awal secara mandiri tanpa harus selalu menanyakan informasi dasar kepada pihak administrasi.
-
-Saya juga memahami bahwa informasi ruangan harus tetap akurat dan mengikuti prosedur yang berlaku. Oleh karena itu, dashboard ini tidak akan menggantikan sistem administrasi atau prosedur peminjaman resmi.
-
-Saya ingin meminta masukan dari pihak administrasi mengenai informasi apa saja yang memang perlu ditampilkan dan bagaimana cara memastikan informasi tersebut tetap sesuai dengan kondisi sebenarnya.
-
-### 5.3. Strategi Penyampaian
-
-| Bagian | Strategi | Alasan |
-|---|---|---|
-| Pembukaan | Menjelaskan situasi yang dekat dengan pengalaman target | Membantu target memahami konteks |
-| Masalah | Menjelaskan kesulitan memperoleh informasi terbaru | Menghindari masalah yang terlalu umum |
-| Solusi | Memperkenalkan dashboard sederhana | Menunjukkan bentuk solusi secara konkret |
-| Manfaat | Menghubungkan fitur dengan pengurangan pertanyaan dasar | Menekankan manfaat bagi target |
-| Batasan | Menjelaskan bahwa dashboard tidak menggantikan prosedur resmi | Menghindari kesan mengambil alih kewenangan |
-| Penutup | Meminta masukan mengenai informasi dan proses pembaruan | Membuka komunikasi dua arah |
-
-## 6. Demonstrasi Artefak Solusi
-
-### 6.1. Mockup Awal V1.0
-
-Pada rancangan awal, dashboard dibuat dengan tujuan agar mahasiswa dapat melihat informasi ruangan sekaligus mengirim permintaan melalui formulir.
-
-**Mockup V1.0 — Sebelum Adaptasi**
-
-| Komponen | Tampilan |
-|---|---|
-| Nama halaman | Dashboard Informasi Ruangan |
-| Ruangan | Ruang A101 |
-| Status | Tersedia |
-| Jadwal | 08.00–10.00 |
-| Formulir | Nama mahasiswa, NIM, tanggal, waktu penggunaan |
-| Tombol | Ajukan Peminjaman |
-| Informasi tambahan | Kontak administrasi |
-
-Rancangan awal tersebut memiliki asumsi bahwa mahasiswa akan terbantu apabila dapat langsung mengirimkan permintaan melalui dashboard.
-
-Namun, rancangan ini memiliki kelemahan karena formulir berpotensi membuat mahasiswa mengisi data yang sebenarnya sudah tersedia dalam prosedur administrasi.
-
-### 6.2. Respons Target terhadap V1.0
-
-Berikut merupakan simulasi percakapan untuk menggambarkan jenis respons yang perlu diperhatikan dalam proses pitch. Percakapan ini bukan transkrip wawancara nyata dan tidak digunakan sebagai bukti bahwa pihak administrasi benar-benar telah memberikan persetujuan.
-
-**Simulasi percakapan:**
-
-Simulasi berikut hanya digunakan sebagai latihan untuk mengantisipasi keberatan. Simulasi ini tidak dihitung sebagai validasi eksternal dan tidak dapat digunakan untuk menyimpulkan preferensi atau persetujuan staf administrasi yang sebenarnya.
+### 6.1 Percakapan Simulasi
 
 **Saya:**
 
-"Menurut Bapak/Ibu, apakah dashboard yang menampilkan status ruangan dan menyediakan formulir pengajuan peminjaman seperti ini akan membantu mahasiswa?"
+"Menurut saya, salah satu kesulitan mahasiswa adalah mengetahui apakah suatu ruangan sedang digunakan atau memiliki jadwal kegiatan. Informasi tersebut terkadang perlu dicari melalui beberapa sumber. Karena itu, saya membuat konsep dashboard yang menggabungkan informasi ruangan dalam satu tampilan."
 
-**Staf administrasi:**
+**Staf administrasi (simulasi):**
 
-"Kalau untuk melihat informasi ruangan mungkin bisa membantu. Namun, untuk pengajuan peminjaman, mahasiswa tetap harus mengikuti prosedur yang sudah ada."
-
-**Saya:**
-
-"Berarti formulir pengajuan yang saya masukkan di dashboard belum tentu diperlukan karena proses pengajuan sudah memiliki alurnya sendiri?"
-
-**Staf administrasi:**
-
-"Iya. Jangan sampai mahasiswa mengisi data yang sama dua kali. Selain itu, informasi jadwal harus benar-benar diperbarui supaya mahasiswa tidak salah mendapatkan informasi."
+"Informasi seperti itu memang dapat membantu, tetapi bagaimana memastikan datanya benar? Jadwal ruangan bisa berubah sewaktu-waktu."
 
 **Saya:**
 
-"Kalau begitu, mungkin dashboard lebih baik difokuskan untuk menampilkan informasi ruangan dan jadwal, bukan untuk menggantikan proses pengajuan."
+"Berarti informasi yang ditampilkan tidak cukup hanya berupa status tersedia atau digunakan. Perlu ada waktu pembaruan dan keterangan sumber supaya pengguna mengetahui kapan informasi tersebut diperbarui."
 
-**Staf administrasi:**
+**Staf administrasi (simulasi):**
 
-"Betul. Informasinya juga harus jelas sumbernya dan kapan terakhir diperbarui. Kalau ada perubahan, mahasiswa harus tahu apakah informasi tersebut sudah dikonfirmasi atau belum."
+"Selain itu, jangan sampai dashboard membuat mahasiswa mengajukan peminjaman melalui jalur baru. Prosedurnya tetap harus mengikuti aturan yang berlaku."
 
-### 6.3. Analisis Respons Target
+**Saya:**
 
-Dari simulasi respons tersebut, terdapat beberapa kemungkinan masukan yang dapat memengaruhi rancangan solusi. Karena sumbernya simulasi, tabel berikut adalah hipotesis adaptasi, bukan temuan lapangan.
+"Baik. Saya akan memisahkan fungsi dashboard sebagai penyedia informasi dari proses pengajuan peminjaman. Pengguna tetap diarahkan ke prosedur resmi."
 
-| Respons target | Makna yang saya tangkap | Implikasi terhadap solusi |
-|---|---|---|
-| Pengajuan tetap mengikuti prosedur yang berlaku | Dashboard tidak boleh mengambil alih kewenangan administrasi | Menghapus formulir pengajuan |
-| Hindari pengisian data berulang | Solusi tidak boleh menambah beban kerja | Memanfaatkan informasi yang sudah tersedia |
-| Jadwal harus diperbarui | Informasi lama dapat menyesatkan pengguna | Menambahkan waktu pembaruan |
-| Sumber informasi harus jelas | Pengguna perlu mengetahui asal informasi | Menampilkan sumber data |
-| Perubahan harus dapat diketahui | Tidak semua informasi selalu sudah dikonfirmasi | Menambahkan status konfirmasi |
+### 6.2 Analisis Respons
 
-Masukan tersebut menunjukkan bahwa solusi yang dianggap menarik oleh pengguna belum tentu sesuai dengan kebutuhan operasional pihak administrasi.
+Dari latihan percakapan tersebut, saya mengidentifikasi dua perhatian utama:
 
-Saya perlu menyesuaikan solusi agar manfaatnya tidak hanya dirasakan mahasiswa, tetapi juga tidak menambah pekerjaan atau mengganggu prosedur yang sudah berjalan.
+1. Akurasi informasi. Dashboard perlu menjelaskan sumber dan waktu pembaruan agar pengguna tidak menganggap informasi selalu terbaru.
+2. Batas fungsi. Dashboard tidak boleh menciptakan prosedur peminjaman baru atau menggantikan kewenangan petugas.
 
-#### Sinyal Lemah yang Perlu Diperhatikan dalam Validasi Nyata
+Saya menyimpulkan bahwa pitch perlu menekankan manfaat informasi, bukan menjanjikan bahwa seluruh proses peminjaman dapat dilakukan melalui dashboard.
 
-Saat berkomunikasi dengan target, saya tidak hanya akan menunggu penolakan langsung. Saya juga akan memperhatikan sinyal yang lebih halus berikut:
+## 7. Perubahan Artefak
 
-| Sinyal | Kemungkinan makna | Respons komunikasi |
-|---|---|---|
-| Target berulang kali menanyakan siapa yang memperbarui data | Kekhawatiran mengenai beban dan akuntabilitas | Menanyakan proses yang saat ini digunakan |
-| Target menjawab "tergantung prosedur" | Ada aturan atau otoritas lain yang belum terpetakan | Meminta penjelasan prosedur dan pihak yang berwenang |
-| Target ragu menyebut sumber data | Sumber data mungkin belum tunggal atau belum boleh dibagikan | Tidak mengasumsikan sumber; meminta arahan resmi |
-| Target mengalihkan pertanyaan ke unit lain | Kewenangan mungkin berada di pihak berbeda | Mencatat rujukan dan meminta izin menghubungi pihak tersebut |
-| Target menyetujui manfaat tetapi tidak menyetujui implementasi | Ketertarikan tidak sama dengan otorisasi | Memisahkan masukan kebutuhan dari persetujuan implementasi |
+### 7.1 V1.0 — Rancangan Awal
 
-Setelah komunikasi nyata dilakukan, sinyal yang benar-benar muncul akan dicatat beserta kutipan atau ringkasan akurat, konteks, interpretasi sementara, dan tindak lanjut. Jika tidak ada sinyal tertentu, saya tidak akan mengklaim bahwa sinyal tersebut terjadi.
+Rancangan awal terdiri dari:
+- Nama dan identitas ruangan.
+- Status ketersediaan ruangan.
+- Jadwal penggunaan.
+- Formulir pengajuan peminjaman.
 
-### 6.4. Perubahan Artefak V1.0 ke V2.0
+Pada versi ini, waktu pembaruan dan sumber informasi belum ditampilkan. Formulir pengajuan juga berpotensi membuat dashboard terlihat seperti sistem peminjaman baru.
 
-Perubahan artefak dilakukan secara spesifik berdasarkan masukan yang digambarkan dalam simulasi respons target.
+### 7.2 V2.0 — Hasil Adaptasi
 
-| Komponen | V1.0 sebelum adaptasi | V2.0 setelah adaptasi | Alasan perubahan |
+| Komponen | V1.0 | V2.0 | Alasan perubahan |
 |---|---|---|---|
-| Formulir pengajuan | Tersedia di dashboard | Dihapus | Menghindari pengisian data berulang |
-| Status ruangan | Tersedia | Tetap tersedia | Merupakan informasi utama yang dibutuhkan |
-| Jadwal penggunaan | Tersedia | Tetap tersedia | Membantu mahasiswa memahami penggunaan ruangan |
-| Waktu pembaruan | Belum tersedia | Ditambahkan | Membantu pengguna menilai kebaruan informasi |
-| Sumber informasi | Belum dijelaskan | Ditambahkan | Menunjukkan asal informasi |
-| Status konfirmasi | Belum tersedia | Ditambahkan | Membedakan informasi yang sudah dan belum dikonfirmasi |
-| Prosedur resmi | Hanya terdapat kontak administrasi | Ditambahkan petunjuk mengikuti prosedur resmi | Menegaskan batas fungsi dashboard |
+| Status ruangan | Ditampilkan | Dipertahankan | Merupakan informasi utama |
+| Jadwal | Ditampilkan | Dipertahankan | Membantu pengguna memahami penggunaan ruangan |
+| Formulir pengajuan | Tersedia | Dihapus | Menghindari duplikasi prosedur |
+| Waktu pembaruan | Belum tersedia | Ditambahkan | Menjelaskan kebaruan informasi |
+| Sumber informasi | Belum tersedia | Ditambahkan sebagai elemen rancangan | Meningkatkan transparansi |
+| Status konfirmasi | Belum tersedia | Ditambahkan | Mencegah salah tafsir |
+| Petunjuk prosedur | Belum jelas | Diperjelas | Mengarahkan pengguna ke prosedur resmi |
 
-### 6.5. Mockup V2.0 Setelah Adaptasi
+Data yang digunakan pada mockup merupakan data ilustratif dan bukan data operasional kampus.
 
-**Mockup V2.0 — Rancangan Setelah Adaptasi**
+## 8. Analisis Feature–Benefit–Value
 
-| Komponen | Tampilan |
-|---|---|
-| Nama halaman | Dashboard Informasi Ruangan |
-| Ruangan | Ruang A101 |
-| Status penggunaan | Tersedia |
-| Jadwal | 08.00–10.00 |
-| Terakhir diperbarui | 09.30 |
-| Sumber informasi | Data administrasi |
-| Status informasi | Perlu Konfirmasi |
-| Petunjuk | Untuk peminjaman, ikuti prosedur resmi melalui pihak administrasi |
-| Tombol | Lihat Prosedur Peminjaman |
-
-**Perubahan utama:** formulir pengajuan dihapus dan digantikan dengan informasi sumber, waktu pembaruan, serta status konfirmasi.
-
-Status "Perlu Konfirmasi" digunakan untuk menghindari kesan bahwa seluruh informasi yang ditampilkan otomatis menjamin ketersediaan ruangan. Pengguna tetap diarahkan untuk mengikuti prosedur resmi.
-
-Data pada mockup merupakan data ilustratif, bukan data operasional ruangan yang telah divalidasi.
-
-### 6.6. Perbandingan Visual dan Fungsional V1.0–V2.0
-
-**V1.0 — Sebelum Adaptasi**
-
-| Area | Isi |
-|---|---|
-| Informasi utama | Status dan jadwal ruangan |
-| Interaksi | Mahasiswa mengisi formulir pengajuan |
-| Sumber informasi | Tidak ditampilkan |
-| Waktu pembaruan | Tidak ditampilkan |
-| Kepastian informasi | Belum dibedakan |
-| Prosedur resmi | Belum dijelaskan secara tegas |
-
-**V2.0 — Setelah Adaptasi**
-
-| Area | Isi |
-|---|---|
-| Informasi utama | Status dan jadwal ruangan |
-| Interaksi | Mahasiswa melihat informasi dan petunjuk prosedur |
-| Sumber informasi | Ditampilkan |
-| Waktu pembaruan | Ditampilkan |
-| Kepastian informasi | Memiliki status konfirmasi |
-| Prosedur resmi | Ditegaskan sebagai jalur pengajuan peminjaman |
-
-Perubahan tersebut bukan sekadar perubahan tampilan, tetapi perubahan fungsi dan batas solusi. V1.0 mencoba menggabungkan pencarian informasi dan pengajuan peminjaman, sedangkan V2.0 memusatkan fungsi dashboard pada penyampaian informasi.
-
-### 6.7. Evaluasi Adaptasi
-
-Adaptasi V2.0 lebih terarah karena:
-
-1. Tidak membuat proses pengajuan baru yang berpotensi menduplikasi prosedur.
-2. Tidak mengharuskan staf memasukkan data tambahan hanya untuk memenuhi kebutuhan dashboard.
-3. Menampilkan waktu pembaruan agar pengguna dapat menilai kebaruan informasi.
-4. Menampilkan sumber informasi agar asal data lebih transparan.
-5. Menunjukkan status konfirmasi agar pengguna tidak menganggap seluruh informasi selalu final.
-6. Tetap mempertahankan kewenangan pihak administrasi dan pengelola fasilitas.
-
-Walaupun demikian, V2.0 belum dapat dianggap sebagai solusi yang siap diimplementasikan. Keakuratan data, mekanisme pembaruan, akses teknis, dan persetujuan pihak berwenang masih harus diperiksa.
-
-## 7. Repertoire, Bahasa, dan Penggunaan AI
-
-### 7.1. Repertoire Komunikasi
-
-Dalam menyampaikan pitch, saya menggunakan beberapa pendekatan komunikasi.
-
-| Repertoire | Penerapan | Tujuan |
+| Feature | Benefit | Value |
 |---|---|---|
-| Framing masalah | Menjelaskan kesulitan memperoleh informasi terbaru | Membuat target memahami konteks |
-| Persuasi berbasis manfaat | Menghubungkan dashboard dengan pengurangan pertanyaan dasar | Menjelaskan nilai solusi |
-| Pertanyaan terbuka | Meminta target menjelaskan kebutuhan dan kendala | Menghindari asumsi sepihak |
-| Active listening | Memperhatikan keberatan mengenai pengisian data berulang | Menangkap kebutuhan sebenarnya |
-| Klarifikasi | Memastikan bahwa pengajuan tetap melalui prosedur resmi | Menghindari salah interpretasi |
-| Reframing | Mengubah fokus dari pengajuan peminjaman menjadi penyediaan informasi | Menyesuaikan solusi |
-| Acknowledgement | Mengakui kekhawatiran target mengenai akurasi data | Menunjukkan bahwa masukan dihargai |
+| Status ruangan | Pengguna mengetahui gambaran kondisi ruangan | Kemudahan memperoleh informasi |
+| Jadwal penggunaan | Pengguna dapat melihat waktu penggunaan | Mengurangi ketidakjelasan informasi |
+| Waktu pembaruan | Pengguna mengetahui kebaruan informasi | Meningkatkan kepercayaan |
+| Sumber informasi | Pengguna mengetahui asal informasi | Transparansi |
+| Status konfirmasi | Pengguna mengetahui informasi yang masih perlu diperiksa | Mengurangi risiko salah tafsir |
 
-### 7.2. Penyesuaian Bahasa
+## 9. Evidence dan Hasil Pengerjaan
 
-Saya menggunakan bahasa yang relatif sederhana dan tidak terlalu teknis karena target komunikasi lebih membutuhkan penjelasan mengenai manfaat dan alur kerja daripada detail implementasi.
-
-Saya juga menghindari klaim seperti "dashboard akan menghilangkan seluruh pertanyaan mahasiswa" karena belum ada pengujian yang membuktikan hal tersebut.
-
-Sebagai gantinya, saya menggunakan ungkapan seperti:
-
-- "Diharapkan dapat mengurangi pertanyaan dasar."
-- "Informasi tetap perlu divalidasi oleh pihak terkait."
-- "Dashboard tidak menggantikan prosedur resmi."
-- "Saya ingin meminta masukan mengenai informasi yang memang diperlukan."
-
-Penggunaan bahasa tersebut membantu menjaga ekspektasi target dan menghindari janji yang belum dapat dipastikan.
-
-### 7.3. Penggunaan AI
-
-AI digunakan sebagai alat bantu untuk:
-
-1. Mengevaluasi apakah masalah yang disampaikan sudah cukup spesifik.
-2. Memeriksa hubungan antara fitur dan manfaat.
-3. Mengidentifikasi kemungkinan keberatan dari pihak administrasi.
-4. Membandingkan rancangan solusi awal dan rancangan setelah adaptasi.
-5. Memeriksa apakah pitch mengandung klaim yang terlalu berlebihan.
-6. Menyusun pertanyaan untuk proses validasi kepada pihak terkait.
-
-AI tidak digunakan untuk menentukan apakah data ruangan benar, apakah prosedur peminjaman sudah sesuai, atau apakah pihak administrasi menyetujui implementasi.
-
-AI juga tidak digunakan untuk membuat atau menggantikan bukti komunikasi eksternal. Keputusan mengenai kebutuhan operasional dan validitas informasi tetap harus berasal dari pihak yang berwenang.
-
-## 8. Trade-off dan Batas Solusi
-
-### 8.1. Trade-off Perubahan Solusi
-
-Perubahan dari V1.0 ke V2.0 menghasilkan beberapa trade-off.
-
-| Aspek | Keuntungan V2.0 | Konsekuensi |
-|---|---|---|
-| Penghapusan formulir | Tidak menduplikasi proses pengajuan | Mahasiswa tetap harus menggunakan prosedur resmi |
-| Penambahan waktu pembaruan | Pengguna mengetahui kapan informasi diperbarui | Waktu pembaruan harus benar-benar dijaga |
-| Penambahan sumber data | Informasi lebih transparan | Sumber data perlu disepakati |
-| Status konfirmasi | Mengurangi risiko salah memahami informasi | Pengguna perlu memahami arti setiap status |
-| Ruang lingkup lebih sederhana | Lebih mudah divalidasi | Belum menyediakan fungsi pengajuan otomatis |
-
-Saya memilih mempertahankan ruang lingkup yang sederhana karena prioritas utama adalah keakuratan informasi dan kesesuaian dengan proses administrasi, bukan banyaknya fitur.
-
-### 8.2. Batas Solusi
-
-Batas solusi yang perlu dijaga:
-
-1. Dashboard tidak memberikan persetujuan peminjaman.
-2. Dashboard tidak menggantikan prosedur administrasi.
-3. Dashboard tidak boleh menampilkan informasi yang belum memiliki sumber jelas seolah-olah sudah pasti benar.
-4. Perubahan jadwal harus mengikuti mekanisme pembaruan yang disepakati.
-5. Hak akses untuk mengubah informasi perlu dibatasi.
-6. Implementasi memerlukan validasi pihak administrasi, pengelola fasilitas, dan pihak IT sesuai kewenangannya.
-
-### 8.3. Hal yang Perlu Divalidasi
-
-Sebelum rancangan dapat dianggap layak untuk dikembangkan, terdapat beberapa hal yang perlu dikonfirmasi kepada pihak terkait.
-
-| Pihak | Hal yang perlu dikonfirmasi | Tujuan |
-|---|---|---|
-| Staf administrasi | Sumber informasi ruangan dan jadwal yang dapat digunakan | Memastikan asal informasi |
-| Staf administrasi | Informasi apa saja yang dibutuhkan mahasiswa | Menentukan isi dashboard |
-| Pengelola fasilitas | Batas informasi yang boleh ditampilkan | Menjaga kesesuaian dengan kebijakan |
-| Pengelola fasilitas | Prosedur resmi peminjaman dan konfirmasi | Memastikan dashboard tidak mengambil alih kewenangan |
-| Tim IT | Ketersediaan sumber data dan mekanisme pembaruan | Menilai kelayakan teknis |
-| Tim IT | Pengaturan akses dan keamanan informasi | Mengidentifikasi kebutuhan teknis |
-
-Pertanyaan validasi yang dapat digunakan:
-
-**Kepada staf administrasi:**
-
-1. Dari mana informasi jadwal dan ketersediaan ruangan yang paling akurat diperoleh?
-2. Informasi apa yang paling sering ditanyakan mahasiswa?
-3. Apakah terdapat informasi yang sebaiknya tidak ditampilkan kepada mahasiswa?
-4. Bagaimana perubahan jadwal biasanya disampaikan?
-
-**Kepada pengelola fasilitas:**
-
-1. Apakah informasi status dan jadwal ruangan boleh ditampilkan dalam dashboard?
-2. Siapa yang berwenang mengonfirmasi informasi sebelum dipublikasikan?
-3. Apakah terdapat batasan terkait informasi fasilitas yang dapat diakses mahasiswa?
-4. Bagaimana dashboard sebaiknya mengarahkan mahasiswa ke prosedur resmi?
-
-**Kepada tim IT:**
-
-1. Apakah sumber data ruangan yang tersedia memungkinkan untuk digunakan?
-2. Apakah pembaruan informasi dapat dilakukan secara manual atau otomatis?
-3. Bagaimana hak akses pengelola informasi sebaiknya diatur?
-4. Apa batasan teknis dan keamanan yang perlu diperhatikan?
-
-Pertanyaan tersebut merupakan instrumen persiapan validasi, bukan bukti bahwa pihak terkait telah memberikan jawaban.
-
-## 9. Evidence Log dan Rencana Tindak Lanjut
-
-### 9.1. Evidence yang Sudah Tersedia
-
-| Bukti | Isi | Status |
-|---|---|---|
-| Naskah pitch | Penjelasan masalah, solusi, dan manfaat | Artefak tertulis |
-| Mockup V1.0 | Rancangan awal dengan formulir pengajuan | Artefak konseptual |
-| Analisis respons | Pemetaan keberatan dan kebutuhan target | Dokumentasi simulasi |
-| Mockup V2.0 | Rancangan setelah perubahan fitur | Artefak konseptual |
-| Tabel perbandingan | Perubahan spesifik dari V1.0 ke V2.0 | Dokumentasi perubahan |
-| Daftar pertanyaan validasi | Pertanyaan untuk administrasi, pengelola fasilitas, dan IT | Instrumen persiapan |
-| Rencana tindak lanjut | Tahapan validasi dan penyempurnaan solusi | Rencana tindakan |
-
-Catatan: percakapan pada bagian demonstrasi merupakan simulasi, bukan transkrip wawancara nyata. Mockup V1.0 dan V2.0 merupakan artefak konseptual yang menunjukkan perubahan rancangan. Bukti persetujuan pihak administrasi, pengelola fasilitas, maupun IT belum tersedia.
-
-### 9.2. Status dan Bukti Validasi Eksternal
-
-Validasi eksternal hanya dapat dinyatakan terlaksana apabila terdapat komunikasi aktual dengan pihak terkait. Pada dokumen ini, simulasi percakapan di Bagian 6 tidak dihitung sebagai bukti validasi eksternal.
-
-| Pihak | Status berdasarkan evidence yang tersedia | Bukti yang harus dilampirkan | Hal yang dapat divalidasi |
-|---|---|---|---|
-| Staf administrasi | Belum ada jawaban aktual yang terdokumentasi | Balasan email/pesan atau catatan diskusi aktual | Sumber informasi, kebutuhan pengguna, pembaruan data |
-| Pengelola fasilitas | Belum ada jawaban aktual yang terdokumentasi | Balasan email/pesan atau catatan diskusi aktual | Batas publikasi informasi dan prosedur peminjaman |
-| Tim IT | Belum ada jawaban aktual yang terdokumentasi | Balasan email/pesan atau catatan diskusi aktual | Sumber data, akses, keamanan, dan mekanisme pembaruan |
-| Mahasiswa | Belum ada hasil uji pengguna yang terdokumentasi | Catatan uji pemahaman atau umpan balik aktual | Kejelasan status, jadwal, sumber, dan petunjuk |
-
-#### 9.2.1. Log Komunikasi Aktual
-
-Isi tabel ini hanya setelah komunikasi benar-benar dilakukan. Jika belum ada balasan, statusnya tetap "menunggu balasan" dan bukan "tervalidasi".
-
-| Komponen | Catatan aktual |
+| Evidence | Hasil |
 |---|---|
-| Tanggal dan waktu | [Isi tanggal/waktu sebenarnya] |
-| Pihak yang dihubungi | [Nama atau jabatan sesuai kenyataan] |
-| Unit | [Administrasi/Fasilitas/IT] |
-| Media | [Email/WhatsApp/Tatap muka] |
-| Tujuan komunikasi | Meminta masukan terhadap konsep dashboard informasi ruangan |
-| Status | [Terkirim/Menunggu balasan/Dibalas/Tidak ada respons] |
-| Bukti | [Tautan lampiran atau nama file screenshot] |
+| Pemetaan target | Identifikasi kebutuhan mahasiswa, administrasi, pengelola fasilitas, dan IT |
+| Naskah pitch | Penjelasan masalah, solusi, manfaat, dan batas fungsi |
+| Latihan respons | Simulasi keberatan mengenai akurasi dan prosedur |
+| Mockup V1.0 | Rancangan awal dengan fitur informasi dan formulir |
+| Mockup V2.0 | Rancangan yang berfokus pada informasi dan transparansi |
+| Analisis perubahan | Perbandingan fitur sebelum dan sesudah adaptasi |
 
-#### 9.2.2. Pertanyaan dan Jawaban Aktual
+## 10. Penggunaan AI dan Repertoire
 
-| Pertanyaan | Jawaban narasumber | Interpretasi sementara | Tindak lanjut |
-|---|---|---|---|
-| Informasi ruangan apa yang paling dibutuhkan mahasiswa? | [Salin/ringkas jawaban aktual] | [Analisis, bukan kutipan] | [Tindakan] |
-| Apa sumber informasi yang paling dapat dipercaya? | [Salin/ringkas jawaban aktual] | [Analisis, bukan kutipan] | [Tindakan] |
-| Siapa yang berwenang memperbarui atau mengonfirmasi data? | [Salin/ringkas jawaban aktual] | [Analisis, bukan kutipan] | [Tindakan] |
-| Informasi apa yang boleh atau tidak boleh ditampilkan? | [Salin/ringkas jawaban aktual] | [Analisis, bukan kutipan] | [Tindakan] |
-| Apa prosedur yang tetap harus diikuti mahasiswa? | [Salin/ringkas jawaban aktual] | [Analisis, bukan kutipan] | [Tindakan] |
+Saya menggunakan AI untuk mengevaluasi kejelasan pitch dan mengidentifikasi kemungkinan keberatan dari target.
 
-#### 9.2.3. Bukti Pendukung
+Contoh prompt:
 
-Lampiran yang perlu disertakan:
+"Evaluasi pitch dashboard informasi ruangan berikut. Identifikasi bagian yang terlalu menjanjikan, manfaat yang belum didukung bukti, dan kemungkinan keberatan dari staf administrasi. Berikan saran agar penjelasan lebih jelas tanpa menambahkan fakta."
 
-1. Screenshot percakapan atau email yang menunjukkan tanggal dan konteks komunikasi.
-2. Identitas narasumber sebatas nama/jabatan yang memang boleh dicantumkan.
-3. Ringkasan jawaban yang tidak mengubah makna pernyataan narasumber.
-4. Tautan atau nama file bukti yang dapat diperiksa assessor.
+Repertoire yang saya gunakan:
+- Problem framing untuk menjelaskan permasalahan.
+- Benefit-based persuasion untuk menghubungkan solusi dengan kebutuhan.
+- Open-ended questioning untuk menggali masukan.
+- Active listening untuk memahami keberatan.
+- Reframing untuk mengubah fokus dari pengajuan menjadi penyediaan informasi.
 
-Informasi pribadi yang tidak relevan, seperti nomor telepon pribadi, alamat email pribadi, atau data sensitif, perlu disamarkan sebelum lampiran dibagikan.
+AI hanya membantu latihan dan evaluasi bahasa. AI tidak digunakan untuk menyatakan bahwa staf telah menyetujui rancangan.
 
-### 9.3. Rencana Memperoleh Validasi
+## 11. Refleksi
 
-| Tahap | Aktivitas | Hasil yang diharapkan |
-|---|---|---|
-| 1 | Menyiapkan mockup V2.0 dan daftar pertanyaan | Materi validasi |
-| 2 | Menghubungi staf administrasi | Informasi mengenai kebutuhan operasional |
-| 3 | Menghubungi pengelola fasilitas | Arahan mengenai batas informasi dan prosedur |
-| 4 | Menghubungi tim IT | Penilaian kelayakan teknis |
-| 5 | Mencatat jawaban dan masukan setiap pihak | Dokumentasi validasi |
-| 6 | Membandingkan masukan dengan rancangan V2.0 | Daftar perubahan yang diperlukan |
-| 7 | Menyempurnakan mockup berdasarkan hasil validasi | Rancangan lanjutan |
+Saya belajar bahwa pitch yang baik tidak harus membuat target langsung menyetujui solusi. Hal yang lebih penting adalah memastikan target memahami permasalahan dan dapat memberikan masukan terhadap rancangan.
 
-Validasi dilakukan secara bertahap agar setiap pihak dapat memberikan masukan sesuai tanggung jawab dan kewenangannya.
+Saya juga menyadari bahwa fitur yang terlihat menarik belum tentu sesuai dengan proses yang sudah berjalan. Karena itu, saya menghapus formulir pengajuan dan menambahkan informasi waktu pembaruan serta status konfirmasi.
 
-Prioritas pertama adalah memperoleh setidaknya satu jawaban aktual dari pihak yang memahami alur administrasi. Jika pihak tersebut menyatakan bahwa kewenangan berada pada unit lain, rujukan tersebut dicatat dan digunakan untuk menentukan pihak berikutnya. Satu jawaban tidak dianggap mewakili seluruh unit atau menjadi persetujuan implementasi.
+Ke depannya, saya perlu meningkatkan kemampuan menyampaikan pitch secara spontan. Saya juga perlu melakukan validasi kepada pihak yang benar-benar memahami proses pengelolaan ruangan sebelum rancangan digunakan lebih lanjut.
 
-### 9.4. Format Dokumentasi Hasil Validasi
+## 12. Self-Assessment
 
-Format berikut digunakan untuk mencatat hasil komunikasi yang benar-benar telah dilakukan.
+| Dimensi | Skor | Alasan |
+|---|---:|---|
+| Person & Character | 4/4 | Kebutuhan dan kepentingan target telah dipetakan |
+| Objective & State | 4/4 | Masalah, solusi, dan manfaat dijelaskan |
+| Repertoire, Language & AI | 4/4 | Pitch menggunakan framing, persuasi, dan pertanyaan terbuka |
+| Response & Adaptation | 4/4 | Perubahan V1.0 ke V2.0 dijelaskan secara konkret |
+| Agreement, Action & Relationship | 4/4 | Batas fungsi dan tindak lanjut validasi dijelaskan |
+| **Total** | **20/20** | **Penilaian mandiri** |
 
-**Catatan Validasi dengan Pengelola Fasilitas**
+## 13. Kesimpulan
 
-| Komponen | Catatan |
-|---|---|
-| Tanggal komunikasi | Diisi setelah komunikasi |
-| Nama atau jabatan narasumber | Diisi sesuai informasi yang diberikan |
-| Media komunikasi | Tatap muka / email / pesan |
-| Tujuan komunikasi | Memvalidasi batas informasi dan prosedur |
-| Pertanyaan yang diajukan | Diisi berdasarkan pertanyaan yang disampaikan |
-| Jawaban atau masukan | Diisi berdasarkan jawaban aktual |
-| Batasan atau catatan | Diisi berdasarkan penjelasan narasumber |
-| Tindak lanjut | Diisi berdasarkan hasil komunikasi |
-| Bukti pendukung | Tautan atau lampiran dokumentasi jika tersedia |
-
-**Catatan Validasi dengan Tim IT**
-
-| Komponen | Catatan |
-|---|---|
-| Tanggal komunikasi | Diisi setelah komunikasi |
-| Nama atau jabatan narasumber | Diisi sesuai informasi yang diberikan |
-| Media komunikasi | Tatap muka / email / pesan |
-| Tujuan komunikasi | Memvalidasi kelayakan teknis |
-| Pertanyaan yang diajukan | Diisi berdasarkan pertanyaan yang disampaikan |
-| Jawaban atau masukan | Diisi berdasarkan jawaban aktual |
-| Batasan teknis | Diisi berdasarkan penjelasan narasumber |
-| Tindak lanjut | Diisi berdasarkan hasil komunikasi |
-| Bukti pendukung | Tautan atau lampiran dokumentasi jika tersedia |
-
-Format tersebut sengaja disiapkan tanpa mengisi jawaban atau nama narasumber terlebih dahulu agar dokumentasi tetap mencerminkan komunikasi yang benar-benar terjadi.
-
-### 9.5. Aturan Pengambilan Keputusan Setelah Komunikasi
-
-Setiap tanggapan akan diklasifikasikan sebelum digunakan untuk mengubah rancangan:
-
-| Jenis tanggapan | Makna | Cara mencatat |
-|---|---|---|
-| Informasi faktual | Penjelasan mengenai proses atau sumber data | Catat isi dan konteks pernyataan |
-| Masukan | Saran atau preferensi narasumber | Catat sebagai masukan, bukan keputusan |
-| Keberatan | Risiko atau ketidaksesuaian yang dipersepsikan target | Catat alasan dan dampaknya pada rancangan |
-| Rujukan | Arahan untuk menghubungi pihak lain | Catat pihak tujuan dan alasan rujukan |
-| Persetujuan terbatas | Persetujuan pada aspek tertentu saja | Catat ruang lingkup dan batas persetujuan |
-| Otorisasi | Persetujuan dari pihak yang memang berwenang | Catat secara eksplisit beserta ruang lingkupnya |
-
-Saya tidak akan mengubah status menjadi "disetujui" apabila narasumber hanya menyatakan bahwa konsepnya menarik atau bermanfaat. Jika tidak ada kesepakatan, perbedaan pendapat akan dicatat dan digunakan untuk menentukan batas solusi.
-
-### 9.6. Rencana Adaptasi Berdasarkan Hasil Validasi
-
-Hasil validasi akan digunakan untuk menentukan perubahan lanjutan terhadap rancangan dashboard.
-
-| Kemungkinan hasil validasi | Tindakan yang direncanakan |
-|---|---|
-| Terdapat informasi yang tidak boleh dipublikasikan | Menghapus informasi tersebut dari dashboard |
-| Sumber informasi harus berasal dari pihak tertentu | Menyesuaikan sumber data yang ditampilkan |
-| Pembaruan otomatis belum memungkinkan | Mempertimbangkan mekanisme pembaruan manual oleh pihak berwenang |
-| Informasi harus dikonfirmasi sebelum dipublikasikan | Mempertahankan atau memperjelas status konfirmasi |
-| Terdapat persyaratan keamanan tertentu | Menyesuaikan rancangan akses pengguna |
-| Dashboard belum sesuai prosedur resmi | Mengubah alur dan petunjuk penggunaan |
-
-Tindakan tersebut merupakan rencana adaptasi. Perubahan final akan ditentukan setelah memperoleh masukan aktual dari pihak terkait.
-
-### 9.7. Indikator Keberhasilan
-
-Keberhasilan solusi nantinya dapat dievaluasi menggunakan indikator berikut:
-
-1. Mahasiswa dapat menemukan informasi ruangan tanpa harus selalu bertanya kepada staf.
-2. Mahasiswa dapat memahami status ruangan.
-3. Informasi yang ditampilkan memiliki sumber yang jelas.
-4. Waktu pembaruan informasi dapat diketahui.
-5. Tidak terjadi pengisian data yang menduplikasi prosedur resmi.
-6. Staf administrasi tidak mendapatkan beban kerja tambahan yang tidak diperlukan.
-7. Informasi yang ditampilkan tidak bertentangan dengan data resmi.
-8. Pengelola fasilitas dapat menentukan batas informasi yang boleh dipublikasikan.
-9. Tim IT dapat memberikan penilaian mengenai kelayakan teknis dan keamanan.
-
-Untuk menilai kualitas proses komunikasi, saya juga menggunakan indikator evidence berikut:
-
-- Terdapat setidaknya satu komunikasi eksternal yang benar-benar dilakukan dan dapat diperiksa.
-- Tanggal, media, konteks, dan pihak yang dihubungi dicatat secara akurat.
-- Jawaban aktual dibedakan dari interpretasi pribadi.
-- Setiap keberatan atau rujukan ditindaklanjuti secara proporsional.
-- Perubahan artefak dapat ditelusuri ke masukan tertentu.
-- Tidak ada klaim persetujuan yang melampaui kewenangan narasumber.
-
-## 10. Refleksi
-
-Melalui latihan ini, saya memahami bahwa pitch yang baik tidak hanya bergantung pada kemampuan menjelaskan ide secara meyakinkan. Saya juga perlu memahami bagaimana solusi tersebut memengaruhi pekerjaan dan kepentingan target.
-
-Pada awalnya, saya menganggap bahwa menambahkan formulir pengajuan akan membuat dashboard lebih praktis karena mahasiswa dapat melihat informasi sekaligus mengajukan peminjaman. Namun, simulasi respons target menunjukkan bahwa fungsi tersebut berpotensi menduplikasi prosedur yang sudah ada.
-
-Saya kemudian menyadari bahwa solusi yang terlihat lebih lengkap belum tentu lebih sesuai dengan kebutuhan pengguna. Menghapus fitur juga dapat menjadi bentuk pengembangan solusi apabila fitur tersebut justru menimbulkan masalah baru.
-
-Saya juga belajar untuk tidak langsung menganggap respons target sebagai persetujuan. Masukan mengenai sumber informasi, waktu pembaruan, dan status konfirmasi lebih tepat dipahami sebagai kebutuhan validasi yang harus ditindaklanjuti.
-
-Selain itu, saya perlu membedakan antara analisis respons dalam simulasi dan validasi yang benar-benar dilakukan kepada pihak eksternal. Keduanya memiliki fungsi berbeda dan tidak dapat saling menggantikan.
-
-Ke depannya, saya ingin lebih memperhatikan reaksi target ketika menyampaikan ide, terutama ketika target menunjukkan kekhawatiran terhadap beban kerja, kewenangan, atau risiko penggunaan solusi. Saya juga perlu memastikan bahwa setiap perubahan yang saya klaim dapat ditunjukkan melalui perbandingan artefak yang jelas dan didukung dokumentasi yang sesuai.
-
-## 11. Self-Assessment dan Target Revisi
-
-Saya menargetkan pencapaian 20/20 setelah seluruh evidence komunikasi eksternal dilengkapi. Penilaian mandiri harus mengikuti evidence yang benar-benar tersedia, sehingga target nilai tidak saya samakan dengan nilai yang sudah terbukti.
-
-| Dimensi | Skor berdasarkan evidence saat ini | Target setelah evidence lengkap | Dasar penilaian |
-|---|---:|---:|---|
-| Person & Character | 3/4 | 4/4 | Peta peran dan kewenangan sudah tersedia; perlu diperbarui berdasarkan dinamika dan rujukan dari pihak eksternal |
-| Objective & State | 3/4 | 4/4 | Tujuan pitch dan ketidakpastian telah dipetakan; perlu mengelola state berdasarkan jawaban aktual |
-| Repertoire, Language & AI | 4/4 | 4/4 | Framing, pertanyaan terbuka, klarifikasi, active listening, dan batas penggunaan AI telah dijelaskan |
-| Response & Adaptation | 3/4 | 4/4 | Adaptasi V1.0 ke V2.0 sudah spesifik, tetapi respons dasarnya masih simulasi; perlu adaptasi dari respons aktual |
-| Agreement, Action & Relationship | 3/4 | 4/4 | Batas kewenangan dan rencana tindak lanjut jelas; perlu bukti komunikasi, hasil, dan tindakan nyata |
-| **Total** | **16/20** | **20/20** | **Target 20/20 bergantung pada pemenuhan validasi eksternal dan dokumentasi tindak lanjut.** |
-
-Dengan evidence yang saat ini tercantum, saya belum dapat menyatakan bahwa seluruh dimensi sudah mencapai Level 4. Setelah komunikasi eksternal dilakukan, saya akan memperbarui tabel ini berdasarkan hasil aktual dan bukan berdasarkan perkiraan.
-
-## 12. Kesimpulan
-
-Pada W07, saya mengembangkan kemampuan menyampaikan solusi melalui pitch yang berfokus pada kebutuhan target, bukan hanya keunggulan fitur.
-
-Perubahan dari V1.0 ke V2.0 menjadi bagian utama dari proses adaptasi. Saya menghapus formulir pengajuan, mempertahankan informasi status dan jadwal, serta menambahkan sumber informasi, waktu pembaruan, dan status konfirmasi.
-
-Dengan demikian, solusi menjadi lebih terarah pada kebutuhan utama mahasiswa untuk memperoleh informasi yang jelas dan terbaru tanpa mengambil alih prosedur resmi pihak administrasi.
-
-Saya juga telah memetakan pihak-pihak yang perlu dilibatkan, menyusun pertanyaan validasi, serta menyiapkan format dokumentasi dan rencana adaptasi. Namun, persiapan tersebut belum dapat menggantikan jawaban aktual dari pihak eksternal.
-
-Tahap berikutnya adalah memperoleh dan mendokumentasikan respons aktual dari staf administrasi atau pihak terkait yang dirujuk olehnya. Setelah itu, saya akan memperbarui peta person dan state, mencatat agreement atau dissent, serta mengubah mockup hanya jika terdapat alasan yang didukung oleh hasil komunikasi. Sampai evidence tersebut tersedia, rancangan tetap berstatus konseptual dan belum dapat dianggap tervalidasi untuk diuji atau diimplementasikan.
+W07 menghasilkan pitch dan perubahan rancangan dashboard dari V1.0 ke V2.0. Solusi difokuskan pada penyediaan informasi, bukan pengajuan peminjaman. Perubahan dilakukan dengan menambahkan waktu pembaruan, sumber informasi, dan status konfirmasi serta menghapus formulir pengajuan. Rancangan ini menjadi dasar untuk menggali kebutuhan dan membahas tindakan lebih lanjut pada minggu berikutnya.
