@@ -1,169 +1,212 @@
 ---
-title: "Ringkasan yang Rapi Belum Tentu Benar"
-subtitle: "Learning Path T02 AI for Literature Research dan Integrasi C-R01"
-author: "Keisha Nazla Ananta Putri (18225059) · Ketua Tim 04 · II2100 KIPP"
+title: "Terdengar Meyakinkan, Belum Tentu Benar"
+subtitle: "Learning Path T02 AI for Literature Research & Integrasi C-R01"
+author: "Keisha Nazla Ananta Putri · Ketua Tim 04 · II2100 KIPP"
 format:
   revealjs:
     slide-number: true
     theme: simple
+    transition: slide
+    width: 1280
+    height: 720
 lang: id
 ---
 
-## 3 dari 3 pernah dikecoh AI {.smaller}
+## Terdengar Meyakinkan, Belum Tentu Benar
 
-- Referensi tidak ditemukan, konsep tertukar, kutipan tidak sesuai sumber
-- Kesulitan: mencari, memahami, dan membandingkan paper
-- **Target:** sintesis minimal 5 paper dengan klaim yang dapat ditelusuri
+### Dari krisis verifikasi informasi menuju Learning Path T02
+
+**Keisha Nazla Ananta Putri**  
+Ketua Tim 04 · 18225059  
+II2100 KIPP · UAS
+
+::: {.notes}
+Selamat pagi/siang. Pada presentasi ini, saya akan menjelaskan satu masalah yang sering kita temui ketika menggunakan informasi dari internet maupun kecerdasan buatan: sesuatu dapat terdengar sangat meyakinkan, tetapi belum tentu benar. Saya akan membahas masalah tersebut dari tiga lapis, yaitu masalah penting di masyarakat, masalah akademik yang kami temukan, dan kontribusi yang kami susun melalui Learning Path T02 AI for Literature Research.
+:::
+
+## Satu masalah, tiga lapis {.smaller}
+
+- **Penting:** informasi meyakinkan semakin mudah diproduksi dan disebarkan.
+- **Akademik:** mahasiswa belum memiliki prosedur verifikasi sumber yang runtut.
+- **Kontribusi:** Learning Path T02 mengajarkan pencarian, pembacaan, dan sintesis literatur secara kritis.
 
 ```{mermaid}
 flowchart LR
-  A["Kondisi awal: menggunakan ringkasan AI"] --> B["Masalah: verifikasi belum sistematis"]
-  B --> C["Target: sintesis literatur terverifikasi"]
+  A["Problem penting<br/>Krisis verifikasi"] --> B["Problem akademik<br/>Tugas literatur"]
+  B --> C["Problem kontribusi<br/>Learning Path T02"]
 ```
 
 ::: {.notes}
-Bayangkan kamu meminta AI mencarikan referensi, lalu dalam beberapa detik muncul daftar paper lengkap dengan penulis dan nomor halaman. Berapa banyak yang benar-benar ada? Kami mewawancarai tiga mahasiswa dari bidang STI dan IF. Ketiganya pernah menemukan keluaran AI yang tidak akurat. R1 menerima tiga judul paper yang tidak berhasil ditemukan di Google Scholar maupun IEEE Xplore. R2 menerima penjelasan teknis yang mencampurkan konsep dan referensi tidak valid. R3 menerima kutipan langsung beserta nomor halaman yang tidak ditemukan dalam PDF sumbernya.
+Bayangkan dua situasi. Pertama, kamu melihat video yang menyatakan bahwa TikTok membuat otak membusuk. Kedua, kamu meminta AI mencarikan referensi untuk tugas, kemudian AI memberikan daftar paper lengkap dengan nomor halaman. Keduanya terdengar meyakinkan. Namun, pertanyaan yang harus kita ajukan tetap sama: bagaimana kita tahu informasi tersebut benar?
 
-Yang menarik, ketiganya sudah melakukan pemeriksaan sendiri sehingga kesalahan tersebut akhirnya diketahui. Namun, pemeriksaan masih dilakukan secara spontan dan belum mengikuti prosedur yang runtut. Kesulitan mereka juga berbeda: ada yang kesulitan mencari paper, memahami isi paper, dan membandingkan beberapa penelitian. Karena itu, target Learning Path ini adalah membantu mahasiswa menyusun sintesis minimal lima paper dengan klaim utama yang dapat ditelusuri ke sumber asli.
+Presentasi ini membahas pertanyaan tersebut dalam tiga lapis. Pertama, masalah penting di masyarakat, yaitu semakin mudahnya informasi yang tampak meyakinkan diproduksi. Kedua, masalah akademik, yaitu kesulitan mahasiswa dalam memverifikasi dan menghubungkan berbagai sumber. Ketiga, kontribusi kami berupa Learning Path T02. Target pembelajarannya adalah agar pengguna mampu mencari, memeriksa, membaca, membandingkan, dan menyusun sintesis dari minimal lima paper dengan klaim yang dapat ditelusuri ke sumber aslinya.
 :::
 
-## AI cepat, tetapi kesalahannya bisa halus {.smaller}
+## Problem penting: brain rot dan sitasi palsu {.smaller}
 
-- AI membantu mempercepat tinjauan literatur, tetapi akurasinya bervariasi
-- P-R01: ditemukan ketidaksesuaian jumlah peserta 48 vs 45
-- P-R02: dua konstruk berbeda sempat disatukan
+- **Brain rot:** Oxford Word of the Year 2024.
+- **Kasus hukum:** pengacara dikenai sanksi karena mengutip putusan rekaan AI.
+- **Temuan penelitian:** sebagian sitasi yang dihasilkan GPT ternyata tidak nyata.
 
 ```{mermaid}
 flowchart TD
-  Q["Membutuhkan sintesis literatur"] --> X["AI tanpa verifikasi"]
-  Q --> Y["AI dengan alur verifikasi"]
-  X --> X2["Kesalahan berisiko masuk ke tugas"]
-  Y --> Y2["Klaim diperiksa terhadap sumber asli"]
+  K["Klaim viral"] --> J["Kesenjangan klaim dan bukti"]
+  S["Sitasi rekaan AI"] --> J
+  J --> V["Verifikasi menjadi kompetensi dasar"]
 ```
 
 ::: {.notes}
-Literatur yang kami gunakan dalam C-R01 menunjukkan bahwa AI memiliki peluang untuk mempercepat beberapa tahap tinjauan literatur, tetapi hasilnya tetap memiliki keterbatasan. Adel dan Alani membahas bahwa kemampuan ChatGPT dalam membantu sintesis literatur tidak selalu diikuti akurasi yang konsisten. Nguyen-Trung dan rekan juga membahas kemungkinan ketidakkonsistenan hasil dari penggunaan perangkat AI.
+Masalah ini tidak terbatas di lingkungan kampus. Pada 2024, Oxford memilih istilah brain rot sebagai Word of the Year. Istilah tersebut menggambarkan kekhawatiran terhadap dampak konsumsi konten digital yang dianggap tidak bermutu secara berlebihan. Penggunaannya meningkat sekitar 230 persen dari 2023 ke 2024, berdasarkan keterangan Oxford.
 
-Kami menemukan contoh serupa dalam pengujian artefak. Pada pengujian P-R01 oleh Tim 03, ditemukan ketidaksesuaian jumlah peserta: keluaran AI mengaitkan nilai korelasi tertentu dengan 48 peserta, sedangkan analisis EEG yang diperiksa menggunakan 45 peserta. Pada pengujian P-R02 oleh Tim 04, satu kalimat pada versi v0.2 menyatukan konstruk dari penelitian Xie dan Wang, padahal keduanya sudah dibedakan dalam matriks. Aturan bukti kemudian diperketat pada versi v0.3 dan diuji ulang.
+Di sisi lain, AI juga membuat informasi yang tampak ilmiah menjadi mudah diproduksi. Dalam perkara Mata v. Avianca pada 2023, dua pengacara menggunakan putusan pengadilan yang ternyata tidak ada dan dikarang oleh ChatGPT. Pengadilan kemudian menjatuhkan sanksi sebesar 5.000 dolar AS secara tanggung renteng kepada para responden, termasuk kedua pengacara dan firma hukumnya.
 
-Kesalahan seperti ini dapat terdengar meyakinkan. Karena itu, setiap klaim, angka, dan konstruk perlu dicocokkan dengan sumber aslinya.
+Penelitian Walters dan Wilder pada 2023 juga menemukan bahwa 55 persen sitasi yang dihasilkan GPT-3.5 dan 18 persen sitasi GPT-4 dalam eksperimen mereka merupakan sitasi rekaan. Artinya, masalahnya bukan sekadar apakah AI dapat menghasilkan jawaban yang lancar, tetapi apakah jawaban dan sumber yang diberikan benar-benar dapat diverifikasi. Karena itu, kemampuan memeriksa informasi menjadi kompetensi dasar.
 :::
 
-## Lima paper Kelompok 3: video pendek dan atensi {.smaller}
+## Problem akademik: 3 dari 3 responden pernah mengalami masalah {.smaller}
 
-**Kelompok A — Korpus penelitian substantif Tim 03**
-
-1. **Xie dkk. (2023):** kecanduan video pendek, kontrol atensi, dan prokrastinasi akademik.
-2. **Yan dkk. (2024):** penggunaan video pendek dan fungsi jaringan atensi berdasarkan EEG.
-3. **Luo dkk. (2025):** paparan video pendek dan kemampuan perpindahan tugas (*task switching*).
-4. **Qiu dkk. (2026):** ketergantungan video pendek dan kesalahan kognitif terkait atensi dalam studi longitudinal.
-5. **Wang dkk. (2026):** kecanduan video pendek dan kontrol atensi yang dirasakan mahasiswa.
-
-<text color="secondary" size="xs">Kelima paper menjadi objek analisis dan perbandingan dalam C-R01.</text>
-
-::: {.notes}
-Ini adalah lima paper substantif yang berasal dari Kelompok 3 atau Tim 03. Paper pertama, Xie dan rekan tahun 2023, membahas hubungan kecanduan video pendek dengan kontrol atensi dan prokrastinasi akademik. Paper kedua, Yan dan rekan tahun 2024, menggunakan EEG untuk melihat hubungan penggunaan video pendek dengan fungsi jaringan atensi.
-
-Paper ketiga, Luo dan rekan tahun 2025, menggunakan eksperimen untuk mengamati pengaruh paparan video pendek terhadap kemampuan perpindahan tugas. Paper keempat, Qiu dan rekan tahun 2026, menggunakan pendekatan longitudinal untuk melihat hubungan ketergantungan video pendek dengan kesalahan kognitif terkait atensi. Paper kelima, Wang dan rekan tahun 2026, membahas hubungan kecanduan video pendek dengan kontrol atensi yang dirasakan mahasiswa.
-
-Kelima penelitian ini tidak menggunakan metode dan indikator yang sama. Ada penelitian berbasis survei, korelasional, eksperimen, dan longitudinal. Perbedaan tersebut penting karena hasilnya tidak bisa langsung digabungkan menjadi satu kesimpulan sebab-akibat.
-:::
-
-## Lima paper Kelompok 4: AI untuk penelitian literatur {.smaller}
-
-**Kelompok B — Landasan metodologis Tim 04**
-
-1. **Bolaños dkk. (2024):** peluang dan tantangan AI dalam *literature review*.
-2. **Adel dan Alani (2025):** kemampuan generative AI dalam sintesis literatur dan risiko hallucination.
-3. **Asai dkk. (2026):** sintesis literatur ilmiah dengan *retrieval-augmented language models*.
-4. **Fabiano dkk. (2024):** optimalisasi proses systematic review menggunakan perangkat AI.
-5. **Nguyen-Trung dkk. (2024):** penggunaan ChatGPT dan perangkat AI untuk mempercepat *evidence review*.
-
-<text color="secondary" size="xs">Kelima paper menjadi landasan untuk mengevaluasi potensi dan keterbatasan AI.</text>
-
-::: {.notes}
-Kelompok 4 atau Tim 04 menyumbangkan lima paper metodologis. Berbeda dengan Kelompok 3 yang membahas video pendek dan atensi, paper Kelompok 4 membahas bagaimana AI dapat digunakan dalam penelitian literatur.
-
-Bolaños dan rekan membahas peluang serta tantangan AI dalam literature review. Adel dan Alani mengevaluasi kemampuan ChatGPT dalam sintesis literatur sekaligus risiko hallucination. Asai dan rekan membahas penggunaan retrieval-augmented language models untuk sintesis literatur ilmiah. Fabiano dan rekan membahas optimalisasi systematic review menggunakan perangkat AI. Sementara itu, Nguyen-Trung dan rekan membahas penerapan ChatGPT dan perangkat AI untuk mempercepat evidence review.
-
-Kedua kelompok paper memiliki fungsi yang berbeda. Kelompok 3 menyediakan objek penelitian yang dianalisis, sedangkan Kelompok 4 membantu menjelaskan bagaimana AI dapat digunakan dalam proses analisis tersebut dan mengapa hasilnya tetap perlu diverifikasi.
-:::
-
-## Sepuluh paper, satu alur PUDAL {.smaller}
-
-- 5 paper Tim 03: objek penelitian video pendek dan atensi
-- 5 paper Tim 04: metodologi penggunaan AI dalam penelitian literatur
-- 6 artefak: K-R01, K-R02, S-R01, S-R02, P-R01, P-R02
+- **R3 — Mencari:** AI memberikan judul paper yang tidak ditemukan.
+- **R2 — Memahami:** penjelasan AI mencampuradukkan konsep dan referensi.
+- **R1 — Membandingkan:** kesulitan menghubungkan argumen dari beberapa paper.
+- Ketiganya pernah menemukan keluaran AI yang tidak akurat setelah melakukan pengecekan.
 
 ```{mermaid}
 flowchart LR
-  P["Perceive: kenali masalah"] --> U["Understand: K-R01, K-R02"]
-  U --> D["Decide: AI dengan verifikasi"]
-  D --> A["Act: S-R01, P-R01, S-R02, P-R02"]
-  A --> L["Learn: periksa sumber dan revisi"]
-  L -->|"perbaiki proses"| U
+  C["Mencari<br/>R3"] --> M["Memahami<br/>R2"]
+  M --> B["Membandingkan<br/>R1"]
+  B --> P["Membutuhkan prosedur<br/>yang runtut"]
 ```
 
 ::: {.notes}
-Learning Path T02 mengintegrasikan enam artefak dari Tim 03 dan Tim 04 menjadi satu rute pembelajaran. K-R01 membantu memahami struktur paper dan pembacaan kritis, sedangkan K-R02 membantu penelusuran dan validasi sumber. S-R01 dan P-R01 membantu pengguna membaca satu paper dengan bantuan AI. S-R02 dan P-R02 membantu menyusun matriks, membandingkan temuan, dan menghasilkan sintesis lintas paper.
+Di lingkungan akademik, masalah tersebut muncul dalam bentuk yang lebih spesifik. Kami melakukan wawancara kebutuhan kepada tiga mahasiswa dari bidang STI dan IF. Ketiganya pernah menemukan keluaran AI yang tidak akurat.
 
-Seluruh alur dipraktikkan melalui C-R01. C-R01 menggabungkan sepuluh paper dalam dua kelompok. Lima paper Tim 03 menjadi objek analisis mengenai video pendek dan atensi mahasiswa. Lima paper Tim 04 menjadi landasan metodologis untuk memahami peluang dan keterbatasan AI dalam penelitian literatur.
+Responden pertama mengalami kesulitan membandingkan beberapa paper dan menghubungkan argumennya. AI pernah memberikan judul paper yang tidak dapat ditemukan melalui Google Scholar maupun IEEE Xplore. Responden kedua mengalami kesulitan memahami paper teknis karena penjelasan AI mencampuradukkan konsep dan memberikan referensi yang tidak valid. Responden ketiga mengalami kesulitan menemukan paper karena kata kunci sehari-hari tidak selalu sesuai dengan istilah akademik. AI juga pernah memberikan kutipan dan nomor halaman yang tidak ditemukan dalam PDF asli.
 
-Dengan demikian, pengguna bukan hanya belajar menganalisis suatu topik penelitian, tetapi juga belajar memeriksa alat yang digunakan untuk membantu analisis tersebut. Manusia tetap memeriksa dan mengambil keputusan, sementara AI membantu proses pencarian, pembacaan, dan pengorganisasian informasi.
+Temuan pentingnya adalah ketiga responden sebenarnya sudah melakukan pengecekan, sehingga mereka dapat menemukan kesalahan tersebut. Namun, pengecekan masih dilakukan secara spontan dan belum menjadi prosedur yang konsisten.
+
+Pengujian artefak kami juga memperlihatkan bahwa kesalahan AI dapat bersifat halus. Dalam pengujian P-R01, ditemukan keluaran AI yang mencampuradukkan jumlah peserta yang direkrut dengan jumlah peserta yang masuk ke analisis. Dalam pengujian P-R02, AI sempat menggabungkan dua konstruk dari studi yang berbeda seolah-olah merupakan satu temuan. Jadi, solusi yang dibutuhkan bukan sekadar nasihat untuk tidak percaya kepada AI, melainkan prosedur yang membantu pengguna memeriksa setiap klaim.
 :::
 
-## Bukti pengembangan, batasan, dan etika {.smaller}
+## Problem kontribusi: 7 artefak, 1 alur belajar {.smaller}
 
-- S-R02: diuji 2 mahasiswa dari Tim 05 dan Tim 09
-- P-R02: 6 pengujian AI pada 5 paper C-R01
-- P-R01 dan K-R01: memiliki dokumentasi pengujian tersendiri
-- Learning Path utuh: belum diuji sebagai satu alur
+- **K-R01 dan K-R02:** memahami struktur paper dan memvalidasi sumber.
+- **S-R01 dan P-R01:** membaca serta memeriksa isi paper dengan bantuan AI.
+- **S-R02 dan P-R02:** menyusun matriks, membandingkan, dan menyintesis literatur.
+- **C-R01:** mengintegrasikan seluruh proses melalui studi kasus sepuluh paper.
+
+```{mermaid}
+flowchart LR
+  P["Perceive<br/>Kenali risiko"] --> U["Understand<br/>K-R01, K-R02"]
+  U --> D["Decide<br/>Pilih strategi AI dan verifikasi"]
+  D --> A["Act<br/>S-R01, P-R01, S-R02, P-R02"]
+  A --> L["Learn<br/>Evaluasi dan revisi"]
+  L -->|"perbaikan"| U
+```
+
+::: {.notes}
+Kontribusi utama kami adalah Learning Path T02 yang menyusun tujuh artefak dari Tim 03 dan Tim 04 menjadi satu alur pembelajaran berdasarkan PUDAL.
+
+Tahap Perceive membantu pengguna mengenali risiko penggunaan AI dan kebutuhan verifikasi. Tahap Understand menggunakan K-R01 untuk memahami struktur dan pembacaan kritis paper, serta K-R02 untuk mempelajari strategi pencarian dan validasi sumber. Tahap Decide membantu pengguna menentukan cara menggunakan AI secara tepat dan kapan hasilnya harus diperiksa. Tahap Act dilakukan melalui S-R01, P-R01, S-R02, dan P-R02. Terakhir, tahap Learn mengajak pengguna mengevaluasi hasil, memeriksa kembali sumber, dan merevisi prosesnya.
+
+Seluruh proses tersebut diterapkan dalam C-R01 yang menggabungkan sepuluh paper menjadi dua kelompok. Kelompok A terdiri atas lima paper tentang video pendek dan atensi mahasiswa. Kelompok B terdiri atas lima paper tentang penggunaan AI dalam penelitian literatur.
+
+Kedua kelompok tersebut memiliki fungsi berbeda. Kelompok A menjadi kasus substantif untuk melatih pembacaan dan perbandingan temuan penelitian. Kelompok B menjadi landasan untuk memahami peluang, keterbatasan, dan risiko penggunaan AI dalam proses penelitian literatur.
+
+Sebagai ketua Tim 04, tantangan yang saya hadapi adalah mengintegrasikan pekerjaan dua tim tanpa membuat studi kasus yang terpisah-pisah. Tantangan lainnya adalah menjaga agar wawancara kebutuhan, pengujian keluaran AI, dan aktivitas latihan dibedakan secara jelas sehingga tidak ada bukti yang diklaim melebihi kegiatan yang benar-benar dilakukan.
+:::
+
+## Bukti pengembangan dan pengujian {.smaller}
+
+- **S-R02:** diuji kepada dua mahasiswa dari Tim 05 dan Tim 09, kemudian direvisi.
+- **P-R01:** menjalani pengujian dan evaluasi terhadap keluaran AI.
+- **P-R02:** enam pengujian AI pada lima paper C-R01.
+- **Batasan:** Learning Path secara utuh belum diuji oleh pengguna eksternal.
 
 ```{mermaid}
 flowchart TD
-  W["Wawancara kebutuhan R1–R3"] --> G["Dasar pengembangan"]
-  S["Uji pengguna S-R02"] --> G
-  P["Uji AI P-R02 dan evaluasi P-R01"] --> G
-  K["Uji pengguna K-R01"] --> G
-  G --> R["Revisi dan dokumentasi artefak"]
-  R --> L["Learning Path T02"]
+  A["Pengembangan artefak"] --> B["Pengujian per artefak"]
+  B --> C["Temuan dan evaluasi"]
+  C --> D["Revisi prompt dan instruksi"]
+  D --> E["Uji Learning Path secara utuh<br/>Tahap berikutnya"]
 ```
 
 ::: {.notes}
-Bagian ini membedakan jenis bukti agar tidak menyamakan wawancara, pengujian pengguna, dan pengujian AI. S-R02 telah diuji kepada dua mahasiswa dari Tim 05 dan Tim 09. Mereka memberikan masukan bahwa instruksi perlu meminta bagian limitations, membedakan knowledge void dan methodological gap, serta menambahkan contoh kalimat research gap. Materi kemudian direvisi berdasarkan masukan tersebut.
+Kami juga membedakan bukti pengembangan dan pengujian dari rencana pengujian berikutnya. S-R02 telah diuji kepada dua mahasiswa dari Tim 05 dan Tim 09. Dari pengujian tersebut, ditemukan bahwa kolom keterbatasan masih sering kosong karena instruksi awal hanya meminta pembacaan abstrak dan metode. Pengguna juga kesulitan membedakan jenis research gap. Berdasarkan temuan tersebut, instruksi diperbaiki dengan menambahkan permintaan untuk mengidentifikasi keterbatasan, membedakan jenis gap, dan memberikan contoh kalimat gap yang tepat maupun kurang tepat.
 
-P-R02 menjalani enam pengujian AI terpisah, yaitu tiga pengujian baseline dan tiga pengujian menggunakan P-R02 pada lima paper C-R01. P-R01 juga memiliki dokumentasi pengujian dan evaluasi independen oleh anggota Tim 03. K-R01 memiliki bukti pengujian kepada dua pengguna eksternal.
+P-R01 menjalani pengujian terhadap keluaran AI, termasuk pengujian mandiri dan evaluasi. P-R02 menjalani enam pengujian AI pada lima paper C-R01, yang digunakan untuk menemukan dan memperbaiki kesalahan dalam sintesis. K-R01 juga memiliki pengujian kepada dua pengguna berdasarkan catatan kontribusi pengembangannya.
 
-Namun, pengujian artefak secara terpisah tidak sama dengan pengujian Learning Path secara utuh. Wawancara R1 sampai R3 merupakan pengumpulan kebutuhan, bukan uji keberhasilan Learning Path. Karena itu, kami tidak menyatakan bahwa seluruh Learning Path sudah diuji oleh pengguna luar tim.
-
-Ada tiga batasan yang perlu diingat. Pertama, sepuluh paper merupakan bahan latihan, bukan tinjauan sistematis. Kedua, keluaran AI dapat berubah antarversi model. Ketiga, setiap sumber tetap perlu diperiksa. Identitas responden disamarkan, PDF berhak cipta tidak diunggah ke repositori, dan penggunaan AI dicatat pada dokumentasi artefak.
+Namun, kami belum melakukan pengujian Learning Path secara utuh oleh pengguna eksternal. Karena itu, kami tidak menyatakan bahwa seluruh alur sudah terbukti efektif. Pengujian menyeluruh tersebut masih menjadi tahap pengembangan berikutnya. Dengan menyampaikan batasan ini, kami ingin memastikan bahwa klaim keberhasilan artefak tetap sesuai dengan bukti yang tersedia.
 :::
 
-## Mulai dalam 30 menit {.smaller}
+## Aktivitas 30 menit: uji satu klaim sampai ke sumber {.smaller}
 
-- **5 menit:** tanya AI dan simpan jawaban awal
-- **10 menit:** validasi referensi melalui DOI
-- **10 menit:** baca paper dan cocokkan klaim
-- **5 menit:** catat satu kesalahan dan beri umpan balik
+**Pertanyaan latihan:** Apakah video pendek benar-benar menurunkan kemampuan atensi?
 
-**[Buka Learning Path T02](https://github.com/keishaanazla-glitch/kipp-triune-academic-commons/blob/tim-04/02-04-01-c-r01-integrasi/learning-paths/02-literature-research.qmd)**
+1. Minta AI menjelaskan klaim dan menyebutkan sumber.
+2. Periksa judul, penulis, DOI, dan identitas publikasi.
+3. Buka paper asli, bukan hanya ringkasan AI.
+4. Cocokkan metode, sampel, hasil, dan batasan penelitian.
+5. Catat satu temuan dan satu hal yang masih perlu diperiksa.
 
 ```{mermaid}
 flowchart LR
-  B["Buka Learning Path T02"] --> C["Tanya AI"]
-  C --> V["Validasi DOI"]
-  V --> P["Baca paper asli"]
-  P --> F["Catat temuan dan beri umpan balik"]
+  T["Tanya AI<br/>tentang video pendek"] --> V["Validasi DOI<br/>K-R02"]
+  V --> R["Baca paper asli<br/>K-R01 dan P-R01"]
+  R --> C["Bandingkan temuan<br/>S-R02 dan P-R02"]
+  C --> F["Catat hasil<br/>dan beri umpan balik"]
 ```
 
 ::: {.notes}
-Kalian bisa mencoba prinsip Learning Path ini dalam 30 menit. Lima menit pertama, tanyakan kepada AI apakah penggunaan video pendek berhubungan dengan atensi mahasiswa dan minta sumber ilmiahnya. Simpan jawaban awal tanpa mengubahnya.
+Sekarang kita masuk ke aktivitas singkat selama 30 menit. Pertanyaan yang akan digunakan adalah apakah video pendek benar-benar menurunkan kemampuan atensi.
 
-Sepuluh menit berikutnya, validasi sumber yang disebut AI menggunakan langkah K-R02. Buka DOI atau halaman penerbit, lalu cocokkan judul, penulis, dan tahun terbitnya.
+Pertama, mintalah AI menjelaskan klaim tersebut dan memberikan sumber penelitian. Kedua, jangan langsung menerima daftar referensinya. Periksa judul, nama penulis, DOI, dan identitas publikasinya. Ketiga, buka paper asli dan baca bagian abstrak, metode, hasil, serta keterbatasannya.
 
-Sepuluh menit berikutnya, buka salah satu paper Kelompok 3, misalnya Yan dan rekan, melalui DOI yang tersedia di C-R01. Periksa rancangan penelitian dan hasilnya. Bandingkan dengan jawaban AI. Apakah AI menyatakan hubungan sebab-akibat padahal rancangan penelitian tidak mendukung kesimpulan tersebut?
+Sebagai contoh, kita dapat menggunakan paper Yan dan rekan tentang penggunaan video pendek dan fungsi atensi. Perhatikan apakah penelitian tersebut benar-benar menunjukkan hubungan sebab-akibat atau hanya menemukan hubungan antara variabel tertentu. Jangan mengubah korelasi menjadi klaim kausal.
 
-Lima menit terakhir, catat satu kesalahan atau penyederhanaan yang ditemukan. Setelah itu, lanjutkan melalui Learning Path lengkap. Jika ada langkah yang membingungkan, sampaikan masukan melalui Issue pada repositori Triune agar dapat digunakan untuk perbaikan berikutnya.
+Selanjutnya, catat satu temuan yang berhasil diverifikasi dan satu hal yang masih perlu diperiksa. Jika AI memberikan informasi yang tidak sesuai dengan paper, catat bagian tersebut sebagai contoh kesalahan yang harus diperbaiki. Aktivitas ini memperlihatkan bagaimana tujuh artefak Learning Path dapat diterapkan dalam satu proses sederhana.
+:::
 
-Pesan penutup kami: AI boleh mempercepat proses penelitian literatur, tetapi tanggung jawab atas setiap klaim tetap berada pada manusia yang menggunakannya. Terima kasih.
+## Referensi utama {.smaller}
+
+**Masalah informasi dan sitasi AI**
+
+- Oxford Languages. (2024). *Word of the Year 2024: Brain rot*.
+- Mata v. Avianca, Inc., 678 F. Supp. 3d 443 (S.D.N.Y. 2023).
+- Walters, W. H., & Wilder, E. I. (2023). Fabrication and errors in the bibliographic citations generated by ChatGPT. *Scientific Reports, 13*, 14045. https://doi.org/10.1038/s41598-023-41032-5
+
+**Studi kasus C-R01 — Kelompok A**
+
+- Xie et al. (2023). *The effect of short-form video addiction on undergraduates' academic procrastination: A moderated mediation model*. https://doi.org/10.3389/fpsyg.2023.1298361
+- Yan et al. (2024). *Mobile phone short video use negatively impacts attention functions: An EEG study*. https://doi.org/10.3389/fnhum.2024.1383913
+- Luo et al. (2025). *Swiping disrupts switching: Preliminary evidence for reduced cue-based preparation following short-form video exposure*. https://doi.org/10.3390/bs15081070
+- Qiu et al. (2026). *Within-person associations between short-video dependence, attention-related cognitive errors, and academic burnout among Chinese female undergraduates: A three-wave RI-CLPM study*. https://doi.org/10.3390/bs16112195
+- Wang et al. (2026). *A self regulatory model of short form video addiction and perceived attention control among Chinese undergraduates*. https://doi.org/10.1007/s44202-026-00867-5
+
+**Studi kasus C-R01 — Kelompok B**
+
+- Bolaños et al. (2024). *Artificial intelligence for literature reviews: Opportunities and challenges*. https://doi.org/10.1007/s10462-024-10902-3
+- Adel, A., & Alani, N. (2025). *Can generative AI reliably synthesise literature? Exploring hallucination issues in ChatGPT*. https://doi.org/10.1007/s00146-025-02406-7
+- Asai et al. (2026). *Synthesizing scientific literature with retrieval-augmented language models*. https://doi.org/10.1038/s41586-025-10072-4
+- Fabiano et al. (2024). *How to optimize the systematic review process using AI tools*. https://doi.org/10.1002/jcv2.12234
+- Nguyen-Trung et al. (2024). *Applying ChatGPT and AI-powered tools to accelerate evidence reviews*. https://doi.org/10.1155/2024/8815424
+
+::: {.notes}
+Slide ini memuat referensi utama yang mendasari masalah dan studi kasus kami. Sepuluh paper C-R01 dibagi menjadi dua kelompok: lima paper mengenai video pendek dan atensi, serta lima paper mengenai penggunaan AI dalam penelitian literatur. Referensi mengenai brain rot dan sitasi AI digunakan untuk menjelaskan konteks masalah yang lebih luas. Daftar referensi lengkap dan artefak pembelajaran dapat ditelusuri melalui repositori proyek.
+:::
+
+## Penutup: AI mempercepat, manusia tetap memverifikasi
+
+### Jangan berhenti pada jawaban yang terdengar benar.
+
+- Periksa apakah sumbernya benar-benar ada.
+- Cocokkan klaim dengan isi paper asli.
+- Bedakan hasil penelitian, interpretasi, dan dugaan.
+- Pastikan setiap kesimpulan memiliki bukti yang dapat ditelusuri.
+
+**Terima kasih.**
+
+::: {.notes}
+Sebagai penutup, pesan utama dari proyek kami sederhana: AI boleh membantu mempercepat proses pencarian dan pembacaan literatur, tetapi tanggung jawab atas setiap klaim tetap berada di tangan penggunanya. Kita tidak cukup hanya mendapatkan jawaban yang terdengar benar. Kita harus mampu menunjukkan dari mana informasi tersebut berasal, apakah sesuai dengan sumber asli, dan sejauh mana kesimpulan tersebut didukung oleh penelitian.
+
+Melalui Learning Path T02, kami berharap proses verifikasi tidak lagi dilakukan secara spontan, melainkan menjadi kebiasaan yang sistematis dalam mengerjakan tugas akademik. Terima kasih.
 :::
