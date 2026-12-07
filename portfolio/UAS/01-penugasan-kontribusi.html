@@ -269,8 +269,16 @@ ul.task-list li input[type="checkbox"] {
 </nav>
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
-        
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Di halaman ini</h2>
+   
+  <ul>
+  <li><a href="#kebutuhan-pengguna-discovery" id="toc-kebutuhan-pengguna-discovery" class="nav-link active" data-scroll-target="#kebutuhan-pengguna-discovery">Kebutuhan pengguna (discovery)</a></li>
+  <li><a href="#penugasan-dan-status" id="toc-penugasan-dan-status" class="nav-link" data-scroll-target="#penugasan-dan-status">Penugasan dan status</a></li>
+  <li><a href="#bagian-yang-saya-kerjakan-keisha" id="toc-bagian-yang-saya-kerjakan-keisha" class="nav-link" data-scroll-target="#bagian-yang-saya-kerjakan-keisha">Bagian yang saya kerjakan (Keisha)</a></li>
+  </ul>
+</nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content" tabindex="-1">
@@ -295,19 +303,56 @@ ul.task-list li input[type="checkbox"] {
 
 
 <p><a href="../../portfolio/UAS/index.html">Indeks</a> · <a href="../../examples/UAS/01-penugasan-kontribusi.html">Contoh</a></p>
-<p><strong>Tim, tema, periode dan tautan repo resmi:</strong> [Isi].</p>
+<p><strong>Tim, tema, periode dan tautan repo resmi:</strong> Tim 04 (berkolaborasi dengan Tim 03), Tema 02 AI for Literature Research, UAS II2100 Desember 2026. Repo resmi: <a href="https://github.com/azral1962/kipp-triune-academic-commons">azral1962/kipp-triune-academic-commons</a>. Fork kerja Tim 04: <a href="https://github.com/keishaanazla-glitch/kipp-triune-academic-commons">keishaanazla-glitch/kipp-triune-academic-commons</a>.</p>
+<section id="kebutuhan-pengguna-discovery" class="level2">
+<h2 class="anchored" data-anchor-id="kebutuhan-pengguna-discovery">Kebutuhan pengguna (discovery)</h2>
+<p>Tim 04 mewawancarai tiga mahasiswa STI dan IF (kode R1–R3, identitas disamarkan). Ringkasan temuan:</p>
 <table class="caption-top table">
 <colgroup>
-<col style="width: 20%">
-<col style="width: 20%">
-<col style="width: 20%">
-<col style="width: 20%">
-<col style="width: 20%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
 </colgroup>
 <thead>
 <tr class="header">
+<th>Kode</th>
+<th>Kesulitan utama</th>
+<th>Pengalaman dengan AI</th>
+<th>Kebutuhan</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>R1 (STI)</td>
+<td>Membandingkan beberapa paper dan menyambungkan argumen</td>
+<td>Menerima tiga judul paper dari AI yang tidak ditemukan di Google Scholar maupun IEEE Xplore</td>
+<td>Matriks perbandingan dengan sitasi ke halaman atau paragraf asli</td>
+</tr>
+<tr class="even">
+<td>R2 (IF)</td>
+<td>Memahami paper teknis dan notasi matematis</td>
+<td>Penjelasan AI mencampurkan konsep dan menyertakan rujukan tidak valid</td>
+<td>Penanda mana isi paper dan mana interpretasi AI</td>
+</tr>
+<tr class="odd">
+<td>R3 (STI)</td>
+<td>Mencari paper: kata kunci awam berbeda dari istilah akademik; paywall</td>
+<td>Menerima kutipan beserta nomor halaman yang tidak ada di PDF sumber</td>
+<td>Rekomendasi kata kunci dan kerangka sintesis bertahap</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Pola utama:</strong> Ketiga responden pernah mengalami keluaran AI yang tidak akurat dan telah melakukan verifikasi secara spontan, tetapi belum memiliki prosedur yang runtut dari pencarian sampai sintesis. Temuan ini menjadi dasar penyusunan Learning Path T02 dan bagian kebutuhan pengguna dalam C-R01.</p>
+<p>Catatan mentah wawancara dan persetujuan responden disimpan di luar repositori publik untuk menjaga privasi.</p>
+</section>
+<section id="penugasan-dan-status" class="level2">
+<h2 class="anchored" data-anchor-id="penugasan-dan-status">Penugasan dan status</h2>
+<table class="caption-top table">
+<thead>
+<tr class="header">
 <th>ID artefak / alur belajar</th>
-<th>Kebutuhan pengguna dan bukti discovery</th>
+<th>Kebutuhan pengguna yang dijawab</th>
 <th>Penulis/peran tiap anggota</th>
 <th>Issue dan PR</th>
 <th>Status</th>
@@ -315,17 +360,57 @@ ul.task-list li input[type="checkbox"] {
 </thead>
 <tbody>
 <tr class="odd">
-<td>[Isi]</td>
-<td>[Ringkas temuan minimal 3 calon pengguna per tim]</td>
-<td>[Isi]</td>
-<td>[Tautkan]</td>
-<td>[Isi status dan kendala]</td>
+<td><strong>Learning Path T02</strong> (<code>learning-paths/02-literature-research.qmd</code>)</td>
+<td>Prosedur runtut dari pencarian sampai sintesis (R1–R3)</td>
+<td>Keisha (penyusun dan koordinator); Dhafin (kontributor penyusunan Learning Path dan integrasi C-R01); Kezia dan Tim 03 (mitra integrasi)</td>
+<td>Commit <a href="https://github.com/keishaanazla-glitch/kipp-triune-academic-commons/commit/5d7d7a3"><code>5d7d7a3</code></a>; branch <code>tim-04/learning-path-02</code> dan <code>tim-04/02-04-01-c-r01-integrasi</code></td>
+<td><strong>Sudah</strong> — Learning Path T02 telah disusun dan diintegrasikan dengan enam artefak pembelajaran.</td>
+</tr>
+<tr class="even">
+<td><strong>C-R01</strong> (<code>02.04.01</code>) Sintesis sepuluh paper</td>
+<td>Seluruh kebutuhan R1–R3, dipraktikkan pada kasus video pendek dan atensi</td>
+<td>Tim 03: Kezia (kerangka, matriks lima paper, dan uji P-R01), Putu, Ahmad, Erin. Tim 04: Keisha (wawancara R1–R3, integrasi lima paper metodologis dan artefak Tim 04), Dhafin (kontribusi integrasi C-R01 dan Learning Path T02)</td>
+<td>Commit Tim 03 <code>5fef9eb</code> dan <code>4152b0f</code>; commit Keisha <a href="https://github.com/keishaanazla-glitch/kipp-triune-academic-commons/commit/c971687"><code>c971687</code></a>; <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/14">PR C-R01 Tim 03 #14</a></td>
+<td><strong>Sudah</strong> — C-R01 telah disusun sebagai sintesis sepuluh paper yang menggabungkan bukti penelitian video pendek dan atensi dengan literatur metodologis penggunaan AI.</td>
+</tr>
+<tr class="odd">
+<td><strong>K-R02</strong> (<code>02.01.02</code>) Strategi penelusuran dan validasi sumber</td>
+<td>Kata kunci akademik dan validasi DOI (R3, R1)</td>
+<td>Naufal</td>
+<td>Commit <code>7251c39</code>, <code>3aac551</code>, <code>582417b</code>; branch <code>tim-04/02-01-02-k-r02-penelusuran-sumber</code></td>
+<td><strong>Sudah</strong> — modul strategi penelusuran dan validasi sumber telah disusun.</td>
+</tr>
+<tr class="even">
+<td><strong>S-R02</strong> (<code>02.02.02</code>) Matriks literatur dan research gap</td>
+<td>Membandingkan banyak paper (R1)</td>
+<td>Fathir</td>
+<td><a href="https://github.com/keishaanazla-glitch/kipp-triune-academic-commons/pull/1">PR #1 di fork Tim 04</a></td>
+<td><strong>Sudah</strong> — modul telah disusun, diuji kepada dua pengguna dari Tim 05 dan Tim 09, direvisi berdasarkan temuan, serta diterapkan pada lima paper C-R01.</td>
+</tr>
+<tr class="odd">
+<td><strong>P-R02</strong> (<code>02.03.02</code>) Literature Comparison and Synthesis</td>
+<td>Sintesis tanpa menyamaratakan konstruk (R1, R2)</td>
+<td>Tristan</td>
+<td>Commit <code>96e740a</code>; branch <code>tim-04/02-03-02-p-r02-sintesis</code></td>
+<td><strong>Sudah</strong> — modul telah dikembangkan hingga v0.3 dan menjalani enam pengujian AI terpisah pada lima paper C-R01.</td>
 </tr>
 </tbody>
 </table>
-<p>Cantumkan bagian yang Anda kerjakan dan tautkan perubahan yang dapat diperiksa. Status PR dan status review ditulis sesuai kenyataan.</p>
+</section>
+<section id="bagian-yang-saya-kerjakan-keisha" class="level2">
+<h2 class="anchored" data-anchor-id="bagian-yang-saya-kerjakan-keisha">Bagian yang saya kerjakan (Keisha)</h2>
+<ul>
+<li>Mengoordinasikan Tim 04 dan menyelaraskan topik dengan Tim 03, yaitu menggunakan kasus video pendek dan atensi yang telah diverifikasi Tim 03 alih-alih membuat kasus baru, sehingga tidak terjadi dua versi C-R01.</li>
+<li>Menyiapkan arahan kerja (<em>prompt file</em>) untuk K-R02, S-R02, dan P-R02 agar ketiga artefak menggunakan lima paper kasus dan menjawab kebutuhan yang diperoleh melalui wawancara.</li>
+<li>Menyediakan tiga wawancara kebutuhan pengguna R1–R3 yang menggantikan wawancara simulasi pada draf C-R01.</li>
+<li>Mengintegrasikan lima paper metodologis Tim 04 sebagai Kelompok B dalam C-R01, sehingga studi kasus akhir menggabungkan sepuluh paper dari Tim 03 dan Tim 04 (<a href="https://github.com/keishaanazla-glitch/kipp-triune-academic-commons/commit/c971687">commit <code>c971687</code></a>).</li>
+<li>Mengintegrasikan kebutuhan pengguna, status artefak Tim 04, dan hasil pekerjaan kedua tim ke dalam C-R01.</li>
+<li>Menyusun Learning Path T02 — AI for Literature Research yang menghubungkan K-R01, K-R02, S-R01, S-R02, P-R01, P-R02, dan C-R01 (<a href="https://github.com/keishaanazla-glitch/kipp-triune-academic-commons/commit/5d7d7a3">commit <code>5d7d7a3</code></a>).</li>
+<li>Menyusun <a href="paper.qmd">paper</a> dan <a href="slides.qmd">slides</a> yang menjelaskan artefak dan kontribusi yang saya kerjakan.</li>
+</ul>
 
 
+</section>
 
 <a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Kembali ke atas</a></main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
