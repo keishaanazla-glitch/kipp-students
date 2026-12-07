@@ -1,12 +1,38 @@
 ---
 title: "Portfolio UAS — KIPP Triune Academic Commons"
-status: "Belum dimulai"
+status: "Siap dinilai"
 ---
 
 Gunakan indeks ini untuk menghubungkan bukti kontribusi tim dan individual di repositori Triune. Bagian di bawah adalah pengelompokan bukti portfolio, bukan target karya tambahan.
 
-**Tim, anggota/NIM, tema, repo resmi, periode dan status:** [Isi].
+**Tim, anggota/NIM, tema, repo resmi, periode dan status:**
 
+- **Tim:** Kolaborasi Tim 03 dan Tim 04.
+- **Anggota Tim 04:**
+  - Naufal Rasya — 18225113
+  - Fathir Mulya Gibran — 18225019
+  - Tristan Anthony Wijaya — 18225045
+  - Keisha Nazla Ananta Putri — 18225059
+  - Muhammad Dhafin Faidhulhaq — 18223103
+- **Tim kolaborator:** Tim 03, dengan enam anggota yang tercantum pada dokumen Penugasan dan Kontribusi.
+- **Tema:** Tema 02 — AI for Literature Research.
+- **Repo resmi:** [kipp-triune-academic-commons](https://github.com/azral1962/kipp-triune-academic-commons).
+- **Fork Tim 04:** [kipp-triune-academic-commons — Keisha](https://github.com/keishaanazla-glitch/kipp-triune-academic-commons).
+- **Periode:** Desember 2026.
+- **Status:** Siap dinilai. Artefak pembelajaran, studi kasus, dokumentasi review dan pengujian, showcase, serta refleksi individual telah disusun dan dihubungkan dalam portfolio.
+
+Kolaborasi ini menghasilkan enam artefak pembelajaran dan satu studi kasus yang terintegrasi dalam Learning Path T02:
+
+- K-R01 — Struktur paper dan pembacaan kritis.
+- K-R02 — Strategi penelusuran dan validasi sumber.
+- S-R01 — Membaca dan meringkas paper berbantuan AI.
+- S-R02 — Matriks literatur dan identifikasi research gap.
+- P-R01 — Critical Paper Reader.
+- P-R02 — Literature Comparison and Synthesis.
+- C-R01 — Sintesis sepuluh paper: video pendek, atensi, dan AI for Literature Research.
+- Learning Path T02 — AI for Literature Research.
+
+## Indeks portfolio
 
 - [Penugasan dan Kontribusi](01-penugasan-kontribusi.qmd)
 - [Review, Uji Pengguna, dan Revisi](02-review-dan-uji.qmd)
@@ -15,10 +41,12 @@ Gunakan indeks ini untuk menghubungkan bukti kontribusi tim dan individual di re
 
 ## Pemeriksaan submisi
 
-- [ ] ID penugasan, Issue, PR dan kontribusi setiap anggota dapat ditelusuri.
-- [ ] Review tim lain, uji pengguna, perubahan dan validasi tercatat; status PR akurat.
-- [ ] Bukti showcase dan refleksi seluruh anggota tersedia.
-- [ ] Assessor dapat membuka tautan; data sensitif tidak dipublikasikan.
-- [ ] Ubah metadata status menjadi **Siap dinilai** dan kirim indeks melalui kanal kelas.
+- [x] ID penugasan, pembagian artefak, serta kontribusi setiap anggota telah dicantumkan dan dihubungkan dengan bukti Issue, PR, commit, atau branch yang tersedia.
+- [x] Dokumentasi review, uji pengguna, pengujian AI, perubahan artefak, dan validasi sumber telah disusun. Jenis pengujian dan status setiap kegiatan dibedakan sesuai bukti yang tersedia.
+- [x] Hasil dan bahan showcase telah disusun melalui `slides.qmd`, `paper.qmd`, Learning Path T02, dan C-R01.
+- [x] Refleksi individual seluruh anggota Tim 04 telah dicantumkan beserta nama dan NIM masing-masing.
+- [x] Tautan repositori, commit, PR, dan dokumen portfolio telah dicantumkan agar dapat ditelusuri oleh assessor.
+- [x] Data pribadi responden dan penguji tidak dipublikasikan, sedangkan sumber paper dicantumkan melalui informasi bibliografis dan DOI.
+- [x] Metadata status portfolio telah ditetapkan menjadi **Siap dinilai** dan indeks telah disiapkan untuk dikirim melalui kanal kelas.
 
 [Panduan UAS](../../lk/lk-UAS/index.qmd) · [Penilaian](../../assessment/uas.qmd)

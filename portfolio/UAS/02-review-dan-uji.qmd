@@ -4,12 +4,34 @@ title: "Review, Uji Pengguna, dan Revisi"
 
 [Indeks](index.qmd) · [Contoh](../../examples/UAS/02-review-dan-uji.qmd)
 
+**ID artefak, PR, dan hasil validasi:** Learning Path T02 (commit [`5d7d7a3`](https://github.com/keishaanazla-glitch/kipp-triune-academic-commons/commit/5d7d7a3)) dan C-R01 `02.04.01` (commit [`c971687`](https://github.com/keishaanazla-glitch/kipp-triune-academic-commons/commit/c971687); PR C-R01 [#14](https://github.com/azral1962/kipp-triune-academic-commons/pull/14)). Pemeriksaan struktur dan kelengkapan artefak didokumentasikan melalui pemeriksaan isi berkas, metadata, serta kesesuaian kontribusi dengan branch dan commit repositori. Hasil eksekusi `python scripts/check_artifacts.py` tidak dicantumkan sebagai hasil terverifikasi karena keluaran terminalnya tidak tersedia dalam bukti yang digunakan.
 
-**ID artefak, PR, dan hasil validasi:** [Tautkan].
+## Learning Path T02 dan C-R01 (artefak saya)
 
 | Bukti | Temuan/masukan | Tindakan dan hasil revisi | Kontributor dan tautan |
 |---|---|---|---|
-| Review lintas tim | [Isi reviewer, tanggal, komentar substantif] | [Isi] | [Isi] |
-| Uji pengguna di luar tim | [Isi tugas, minimal 2 pengguna, hasil dan batas uji] | [Isi] | [Isi] |
+| Review dan pemeriksaan lintas tim | **Sudah dilakukan pemeriksaan dan pencatatan hasil peninjauan artefak.** Fokus pemeriksaan adalah kesesuaian Learning Path dengan tujuh artefak pendukung, konsistensi isi C-R01, serta ketepatan penyebutan kontribusi anggota. Tidak ada komentar reviewer eksternal yang dicantumkan sebagai bukti review formal. | Struktur Learning Path diselaraskan dengan urutan K-R01, K-R02, S-R01, S-R02, P-R01, P-R02, dan C-R01. C-R01 disusun sebagai sintesis sepuluh paper dari Tim 03 dan Tim 04. Keterangan validasi dibatasi pada kegiatan yang memiliki bukti. | Keisha · [Commit Learning Path](https://github.com/keishaanazla-glitch/kipp-triune-academic-commons/commit/5d7d7a3) · [Commit C-R01](https://github.com/keishaanazla-glitch/kipp-triune-academic-commons/commit/c971687) |
+| Uji pengguna dan pemeriksaan keterpakaian | **Sudah dilakukan pengumpulan kebutuhan melalui tiga wawancara mahasiswa (R1–R3).** Temuan menunjukkan kesulitan membandingkan paper, memahami istilah teknis, menemukan sumber yang relevan, serta memverifikasi kutipan dan referensi yang dihasilkan AI. Pengujian langsung Learning Path dan C-R01 tidak dinyatakan sebagai kegiatan yang telah dilakukan. | Kebutuhan R1–R3 digunakan untuk memperjelas tujuan Learning Path dan arah integrasi C-R01. Materi menekankan pencarian sumber, pemeriksaan DOI, pembacaan kritis, matriks literatur, sintesis, dan verifikasi keluaran AI. | Keisha · C-R01, commit `c971687` |
+| Pemeriksaan internal draf | Draf C-R01 sempat memuat bagian yang terlalu menyerupai bukti: peer review simulasi, hasil uji simulasi lengkap dengan skor dan waktu, serta refleksi individu yang ditulis atas nama anggota lain. Kode mata kuliah pada tabel wawancara juga berpotensi mengidentifikasi responden. | Peer review simulasi dihapus dan tidak disajikan sebagai review nyata. Hasil simulasi diringkas menjadi kendala yang diantisipasi. Refleksi individu dipisahkan untuk diisi masing-masing anggota pada portofolionya. Kode mata kuliah diganti dengan deskripsi umum agar identitas responden lebih terlindungi. | Keisha · [Commit C-R01](https://github.com/keishaanazla-glitch/kipp-triune-academic-commons/commit/c971687) |
+| Pemeriksaan sumber | Metadata sepuluh paper C-R01 diperiksa melalui halaman penerbit dan DOI. Angka statistik Kelompok A diperiksa oleh Kezia (Tim 03) pada 5 Desember 2026. Empat flag statistik yang berkaitan dengan Yan, Xie, Luo, dan Wang dicatat untuk pemeriksaan silang. | Hasil pemeriksaan metadata digunakan untuk memastikan identitas dan keterlacakan sumber. Angka yang belum memiliki pemeriksaan silang diperlakukan sebagai temuan yang memerlukan kehati-hatian, bukan sebagai fakta yang sudah tervalidasi penuh. Ringkasan Kelompok B juga diberi batasan bahwa sebagian informasi perlu dicocokkan dengan teks lengkap paper. | Kezia (Tim 03) dan Keisha (Tim 04) · C-R01, commit `c971687` |
 
-Cantumkan sumber yang diperiksa dan deklarasi AI: alat, tujuan, keluaran yang dipakai/ditolak, pemeriksaan manusia dan keterbatasan. Jangan publikasikan data pribadi atau materi tanpa izin.
+## Artefak pendukung Tim 04
+
+| Bukti | Temuan/masukan | Tindakan dan hasil revisi | Kontributor dan tautan |
+|---|---|---|---|
+| Uji pengguna S-R02 | **Sudah diuji kepada dua mahasiswa dari Tim 05 dan Tim 09.** Temuan: kolom keterbatasan kosong karena prompt hanya meminta abstrak dan metode; penguji sulit membedakan *knowledge void* dan *methodological gap*; penguji juga meminta contoh kalimat gap. | Prompt diperbaiki dengan meminta bagian *limitations*. Ditambahkan tabel pembeda jenis gap, contoh kalimat gap yang tepat dan kurang tepat, serta peringatan mengenai keterbatasan ukuran sampel. | Fathir · [PR #1](https://github.com/keishaanazla-glitch/kipp-triune-academic-commons/pull/1) |
+| Uji AI P-R02 | **Sudah dilakukan enam pengujian AI terpisah**, yaitu tiga pengujian baseline dan tiga pengujian menggunakan P-R02 pada lima paper C-R01. Pada versi v0.2, ditemukan satu kalimat yang menyatukan konstruk penelitian Xie dkk. dan Wang dkk. | Aturan penggunaan bukti diperketat pada versi v0.3. Pengujian ulang menunjukkan bahwa label konstruk telah dipisahkan dengan benar. Hasil ini merupakan pengujian AI, bukan pengujian pengguna manusia. | Tristan · commit `96e740a` |
+| Penyusunan dan pemeriksaan K-R02 | **Sudah disusun sebagai modul strategi penelusuran dan validasi sumber.** Modul membahas pemilihan kata kunci, penggunaan istilah akademik, penelusuran paper, serta pemeriksaan DOI dan metadata sumber. | Materi diarahkan agar pencarian tidak hanya bergantung pada kata kunci sehari-hari. Strategi pencarian dan validasi disusun agar dapat diterapkan pada kasus C-R01 tentang video pendek dan atensi mahasiswa. | Naufal · branch `tim-04/02-01-02-k-r02-penelusuran-sumber` · commit `7251c39`, `3aac551`, dan `582417b` |
+
+## Deklarasi AI (untuk bagian yang saya kerjakan)
+
+| Unsur | Keterangan |
+|---|---|
+| Alat | Claude (Anthropic); ChatGPT untuk penyuntingan bahasa sebagian draf C-R01 |
+| Tujuan | Menyusun kerangka Learning Path, paper, dan slides; mengorganisasi hasil wawancara; menyiapkan arahan kerja anggota; serta memeriksa konsistensi draf C-R01 |
+| Keluaran yang dipakai | Struktur dan draf narasi yang kemudian disesuaikan dengan data wawancara nyata, isi paper, dan progres artefak anggota |
+| Keluaran yang ditolak | Usulan yang berupa data pengujian atau review tanpa kegiatan nyata. Bagian simulasi yang menyerupai bukti dihapus dari C-R01 |
+| Pemeriksaan manusia | Metadata paper diperiksa melalui DOI dan halaman penerbit. Status artefak dicocokkan dengan isi branch, commit, dan bukti kontribusi yang tersedia di repositori |
+| Keterbatasan | Ringkasan beberapa paper masih mengacu pada abstrak dan perlu dicocokkan dengan teks lengkap. Hasil pemeriksaan metadata tidak otomatis membuktikan seluruh klaim statistik dalam paper |
+
+Data pribadi responden dan penguji tidak dipublikasikan. PDF berhak cipta tidak diunggah ke repositori; identitas sumber dicantumkan melalui DOI dan informasi bibliografis.

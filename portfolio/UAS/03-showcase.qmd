@@ -4,7 +4,50 @@ title: "Showcase dan Hasil"
 
 [Indeks](index.qmd) · [Contoh](../../examples/UAS/03-showcase.qmd)
 
+**Tautan artefak/katalog dan bahan atau bukti showcase:** [Learning Path T02](https://github.com/keishaanazla-glitch/kipp-triune-academic-commons/blob/tim-04/02-04-01-c-r01-integrasi/learning-paths/02-literature-research.qmd) · [C-R01](https://github.com/keishaanazla-glitch/kipp-triune-academic-commons/blob/tim-04/02-04-01-c-r01-integrasi/topics/02-literature-research/04-case-studies/02-04-01-c-r01.qmd) · [Slides showcase](slides.qmd) · [Paper](paper.qmd)
 
-**Tautan artefak/katalog dan bahan atau bukti showcase:** [Isi].
+**Status: bahan dan rancangan showcase telah disusun.** Showcase memperkenalkan Learning Path T02 dan C-R01 sebagai hasil integrasi Tim 03 dan Tim 04. Hasil wawancara, pengujian artefak pendukung, serta pemeriksaan sumber digunakan sebagai bukti pendukung. Cakupan validasi dijelaskan sesuai kegiatan yang benar-benar telah dilakukan.
 
-Jelaskan kebutuhan pengguna, peragakan penggunaan artefak, perlihatkan hasil uji, perubahan, dampak dan keterbatasan. Tunjukkan TAIDA dalam penyajian serta peran II, CI dan AI. Catat pertanyaan dan saran dari tim lain, jawaban, dan tindak lanjut.
+## Rancangan penyajian (TAIDA)
+
+| Tahap | Isi penyajian |
+|---|---|
+| Target | Mahasiswa S1 mampu menyusun sintesis minimal lima paper yang setiap klaimnya dapat ditelusuri ke sumber asli. |
+| Attention | Tiga responden wawancara menemukan masalah saat menggunakan AI untuk penelitian literatur, seperti judul paper yang tidak dapat ditemukan, konsep yang tercampur, dan kutipan atau nomor halaman yang tidak sesuai dengan sumber. |
+| Interest | Pengujian artefak menunjukkan bahwa kesalahan AI dapat terjadi pada detail yang terlihat meyakinkan. P-R01 menguji ketepatan pembacaan informasi paper, termasuk perbedaan jumlah peserta 48 dan 45. P-R02 menguji pemisahan konstruk dari paper yang berbeda, termasuk kasus Xie dkk. dan Wang dkk. |
+| Desire | Tujuh artefak pembelajaran disusun dalam satu alur PUDAL. C-R01 mengintegrasikan lima paper tentang video pendek dan atensi mahasiswa dari Tim 03 serta lima paper tentang AI untuk penelitian literatur dari Tim 04. |
+| Action | Peserta dapat mencoba aktivitas awal selama 30 menit: meminta AI menyarankan sumber, memvalidasi DOI, membaca satu paper Kelompok A seperti Xie dkk. (2023), lalu mencatat satu klaim yang perlu diperiksa kembali. |
+
+## Peragaan yang direncanakan
+
+1. Tanyakan kepada AI apakah video pendek memengaruhi atensi mahasiswa dan minta sumber ilmiah yang mendukung jawabannya.
+2. Validasi sumber yang disebutkan AI menggunakan langkah pada K-R02, termasuk pemeriksaan judul, penulis, DOI, dan halaman penerbit.
+3. Buka satu paper Kelompok A dan periksa struktur serta rancangan penelitiannya menggunakan K-R01.
+4. Tunjukkan matriks lima paper melalui S-R02, kemudian jelaskan bagaimana P-R02 membantu membandingkan temuan dan menyusun sintesis dengan label bukti.
+5. Bandingkan jawaban awal AI dengan sintesis yang sudah diperiksa terhadap sumber asli.
+6. Tutup demonstrasi dengan menekankan bahwa AI membantu proses pencarian dan pengorganisasian informasi, tetapi keputusan mengenai ketepatan klaim tetap dilakukan oleh pengguna.
+
+## Peran II, CI, dan AI
+
+- **Individual Intelligence:** Pengguna membaca paper, memvalidasi sumber, memeriksa kutipan, dan memutuskan klaim mana yang layak digunakan. Pengguna tidak menerima keluaran AI sebagai fakta tanpa pemeriksaan.
+- **Collective Intelligence:** Tujuh artefak disusun melalui kolaborasi Tim 03 dan Tim 04. Tim 03 berkontribusi pada kasus video pendek dan atensi mahasiswa, sedangkan Tim 04 mengembangkan pendekatan penelitian literatur berbantuan AI. S-R02 juga memperoleh masukan dari dua mahasiswa Tim 05 dan Tim 09.
+- **Artificial Intelligence:** AI digunakan untuk membantu menjelaskan, mengorganisasi, mencari, dan membandingkan informasi. Setiap keluaran yang digunakan tetap diperiksa terhadap paper asli, metadata penerbit, dan DOI.
+
+## Hasil, dampak, dan keterbatasan
+
+- **Hasil pengumpulan kebutuhan:** Tiga wawancara mahasiswa (R1–R3) menunjukkan kebutuhan yang saling berkaitan. Responden membutuhkan bantuan untuk membandingkan argumen antarpaper, memahami istilah teknis dan notasi, menemukan kata kunci akademik, serta memeriksa keaslian kutipan dan referensi yang dihasilkan AI.
+- **Hasil uji pengguna S-R02:** Dua mahasiswa dari Tim 05 dan Tim 09 menguji artefak. Masukan mereka menunjukkan bahwa bagian keterbatasan paper perlu diperiksa secara eksplisit, perbedaan *knowledge void* dan *methodological gap* perlu dijelaskan, serta contoh kalimat research gap perlu ditambahkan. Revisi dilakukan dengan memperluas instruksi prompt dan menambahkan tabel pembeda serta contoh.
+- **Hasil pengujian P-R02:** Enam pengujian AI dilakukan, terdiri atas tiga pengujian baseline dan tiga pengujian menggunakan P-R02 pada lima paper C-R01. Pengujian menemukan masalah pencampuran konstruk pada versi v0.2. Aturan bukti kemudian diperketat pada versi v0.3 sehingga label konstruk dapat dipisahkan dengan benar dalam pengujian ulang.
+- **Hasil integrasi:** C-R01 menyatukan sepuluh paper dalam dua kelompok pembahasan. Learning Path T02 menghubungkan tujuh artefak menjadi alur belajar dari penelusuran sumber hingga sintesis literatur.
+- **Dampak yang diharapkan:** Pengguna memiliki proses yang lebih terstruktur untuk mencari, membaca, membandingkan, dan menyintesis paper. Pengguna juga diharapkan lebih kritis dalam memeriksa keluaran AI dan tidak menggunakan referensi atau kutipan yang tidak dapat dilacak.
+- **Keterbatasan:** Sepuluh paper C-R01 merupakan bahan latihan sintesis, bukan tinjauan sistematis yang mewakili seluruh penelitian pada topik tersebut. Keluaran AI dapat berubah antarversi model. Pengujian pengguna S-R02 dan pengujian AI P-R02 memiliki cakupan yang berbeda. Hasil keduanya tidak dapat dianggap sebagai bukti bahwa seluruh Learning Path telah diuji secara menyeluruh oleh pengguna.
+- **Tindak lanjut:** Pemeriksaan teks lengkap dan pemeriksaan silang terhadap angka statistik perlu dipertahankan sebagai bagian dari validasi sumber. Pengembangan berikutnya dapat memperluas pengujian Learning Path secara utuh kepada mahasiswa di luar kedua tim penyusun.
+
+## Pertanyaan dan saran untuk diskusi showcase
+
+| Penanya (tim) | Pertanyaan/saran | Jawaban | Tindak lanjut |
+|---|---|---|---|
+| Peserta showcase dari tim lain | Bagaimana cara memastikan paper yang direkomendasikan AI benar-benar ada dan dapat digunakan? | Periksa judul, penulis, tahun, DOI, dan halaman penerbit. Jangan menggunakan referensi hanya karena AI menampilkan judul atau tautan yang terlihat meyakinkan. | Demonstrasikan validasi DOI menggunakan K-R02. |
+| Peserta showcase dari tim lain | Bagaimana membedakan hasil penelitian yang benar-benar dinyatakan penulis dengan interpretasi yang dibuat AI? | Cocokkan setiap klaim dengan bagian paper yang relevan. Pisahkan temuan asli, interpretasi AI, dan sintesis pengguna. | Tampilkan contoh penggunaan label bukti pada P-R02. |
+| Peserta showcase dari tim lain | Apakah Learning Path dapat digunakan jika pengguna hanya memiliki waktu belajar singkat? | Pengguna dapat memulai dari aktivitas singkat dengan satu atau dua paper, tetapi tetap perlu mengikuti prinsip pemeriksaan sumber dan klaim. Alur lengkap Learning Path mencakup tujuh artefak. | Gunakan aktivitas awal 30 menit sebagai pengenalan sebelum pengguna mengikuti alur lengkap. |
+| Peserta showcase dari tim lain | Apakah hasil sintesis sepuluh paper dapat langsung dianggap sebagai kesimpulan umum tentang dampak video pendek terhadap atensi mahasiswa? | Tidak. Sepuluh paper digunakan sebagai bahan latihan sintesis. Kesimpulan harus dibatasi pada temuan dan karakteristik penelitian yang benar-benar dibahas dalam paper tersebut. | Tunjukkan batasan cakupan C-R01 dan pentingnya membaca teks lengkap. |

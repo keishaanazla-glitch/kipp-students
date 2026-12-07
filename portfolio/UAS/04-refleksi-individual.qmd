@@ -4,12 +4,43 @@ title: "Refleksi Individual"
 
 [Indeks](index.qmd) · [Contoh](../../examples/UAS/04-refleksi-individual.qmd)
 
+Halaman ini memuat refleksi individual anggota Tim 04 dalam kolaborasi Tim 03 dan Tim 04 pada Tema 02 — AI for Literature Research.
 
-Ulangi untuk setiap anggota atau tautkan halaman refleksi masing-masing.
+## Naufal Rasya — 18225113
 
-## [Nama — NIM]
+- **Kontribusi:** Menyusun K-R02 — Strategi Penelusuran dan Validasi Sumber (`02.01.02`). Kontribusinya mencakup penyusunan strategi kata kunci, penelusuran paper, serta pemeriksaan DOI dan metadata sumber untuk kasus video pendek dan atensi mahasiswa. Bukti pengembangan tercatat pada commit `7251c39`, `3aac551`, dan `582417b` di branch `tim-04/02-01-02-k-r02-penelusuran-sumber`.
+- **Komunikasi dan kolaborasi:** Penyusunan K-R02 diselaraskan dengan kebutuhan kasus C-R01 agar strategi pencarian yang dibahas dapat langsung diterapkan pada topik video pendek dan atensi mahasiswa. Penyelarasan ini membantu menjaga hubungan antara materi penelusuran sumber dan studi kasus yang digunakan bersama.
+- **Integritas AI:** AI dapat membantu menghasilkan variasi kata kunci dan menyarankan sumber, tetapi hasil pencarian tidak langsung dianggap valid. Judul, penulis, tahun, DOI, dan informasi penerbit tetap perlu diperiksa agar referensi yang digunakan benar-benar dapat ditemukan.
+- **Pembelajaran:** Saya mempelajari bahwa pencarian literatur tidak cukup hanya menggunakan kata kunci yang sesuai dengan bahasa sehari-hari. Istilah akademik, sinonim, dan validasi metadata diperlukan agar pencarian lebih terarah. Perbaikan berikutnya adalah memperjelas contoh variasi kata kunci dan menambahkan contoh pemeriksaan sumber yang dapat diikuti pengguna.
 
-- **Kontribusi:** [Peran, keputusan dan pekerjaan sendiri; tautkan Issue, PR, komentar atau bukti uji].
-- **Komunikasi dan kolaborasi:** [Satu percakapan, review, atau masukan pengguna yang mengubah keputusan Anda].
-- **Integritas AI:** [Bantuan yang dipakai atau ditolak, cara memeriksa, keterbatasan; nyatakan bila tidak digunakan].
-- **Pembelajaran:** [Apa yang berubah dan satu langkah perbaikan yang dapat diperiksa].
+## Fathir Mulya Gibran — 18225019
+
+- **Kontribusi:** Menyusun S-R02 — Matriks Literatur dan Identifikasi *Research Gap* (`02.02.02`). Artefak ini membantu pengguna mengorganisasi informasi dari beberapa paper dan membandingkan temuan, keterbatasan, serta celah penelitian. S-R02 diuji kepada dua mahasiswa dari Tim 05 dan Tim 09, kemudian direvisi berdasarkan masukan mereka. Bukti pengembangan tersedia pada [PR #1](https://github.com/keishaanazla-glitch/kipp-triune-academic-commons/pull/1).
+- **Komunikasi dan kolaborasi:** Masukan dari dua mahasiswa penguji menunjukkan bahwa kolom keterbatasan masih kosong karena prompt hanya meminta abstrak dan metode. Penguji juga kesulitan membedakan *knowledge void* dan *methodological gap*. Masukan tersebut digunakan untuk memperbaiki instruksi dan menambahkan penjelasan pada artefak.
+- **Integritas AI:** AI digunakan untuk membantu mengekstrak dan mengorganisasi informasi paper. Namun, hasilnya perlu dibandingkan dengan isi paper asli. Prompt kemudian diperbaiki agar AI turut memeriksa bagian *limitations*, dan pengguna tetap perlu memastikan bahwa jenis gap yang diidentifikasi sesuai dengan bukti penelitian.
+- **Pembelajaran:** Saya memahami bahwa matriks literatur bukan sekadar tabel ringkasan. Matriks harus membantu pengguna membandingkan penelitian dan menemukan hubungan antartemuan. Perbaikan berikutnya adalah menambahkan lebih banyak contoh paper dengan jenis gap yang berbeda agar pengguna dapat memahami proses identifikasinya.
+
+## Tristan Anthony Wijaya — 18225045
+
+- **Kontribusi:** Mengembangkan P-R02 — Literature Comparison and Synthesis (`02.03.02`) hingga versi v0.3. Artefak ini digunakan untuk membandingkan temuan beberapa paper dan menyusun sintesis dengan aturan pelabelan bukti. Pengembangan mencakup enam pengujian AI terpisah, yaitu tiga pengujian baseline dan tiga pengujian P-R02 pada lima paper C-R01. Bukti pengembangan tercatat pada commit `96e740a` di branch `tim-04/02-03-02-p-r02-sintesis`.
+- **Komunikasi dan kolaborasi:** Pengembangan P-R02 diselaraskan dengan kebutuhan C-R01 yang menggabungkan lima paper tentang video pendek dan atensi mahasiswa. Hasil pengujian menemukan bahwa versi v0.2 masih menyatukan konstruk dari Xie dkk. dan Wang dkk. Temuan tersebut menjadi dasar untuk memperketat aturan bukti pada versi berikutnya.
+- **Integritas AI:** AI digunakan untuk membantu membandingkan isi beberapa paper, tetapi kesamaan istilah tidak boleh langsung dianggap sebagai kesamaan konstruk. Setiap label dan klaim perlu diperiksa kembali terhadap sumber asli. Pengujian ulang pada v0.3 digunakan untuk memeriksa apakah aturan pemisahan bukti sudah diterapkan dengan benar.
+- **Pembelajaran:** Saya mempelajari bahwa sintesis literatur membutuhkan ketelitian dalam membedakan konstruk, metode, dan hasil penelitian. AI dapat menghasilkan kalimat sintesis yang terlihat meyakinkan, tetapi tetap dapat menggabungkan konsep yang sebenarnya berbeda. Perbaikan berikutnya adalah memperluas pengujian dengan lebih banyak variasi paper dan memeriksa keterlacakan setiap klaim.
+
+## Keisha Nazla Ananta Putri — 18225059
+
+- **Kontribusi:** Sebagai Ketua Tim 04, saya mengoordinasikan penyelarasan topik dengan Tim 03 agar kedua tim dapat mengembangkan artefak yang saling melengkapi. Saya mengumpulkan tiga wawancara kebutuhan mahasiswa R1–R3 dan mengganti bagian wawancara simulasi pada draf C-R01 dengan hasil wawancara tersebut. Saya juga mengintegrasikan lima paper metodologis dari Tim 04 sebagai Kelompok B dalam C-R01, menyusun Learning Path T02, serta menyiapkan draf `paper.qmd` dan `slides.qmd`. Bukti pengembangan tersedia pada [commit C-R01 `c971687`](https://github.com/keishaanazla-glitch/kipp-triune-academic-commons/commit/c971687) dan [commit Learning Path `5d7d7a3`](https://github.com/keishaanazla-glitch/kipp-triune-academic-commons/commit/5d7d7a3).
+- **Komunikasi dan kolaborasi:** Wawancara dengan tiga mahasiswa menunjukkan masalah yang berbeda tetapi saling berkaitan: kesulitan membandingkan paper, memahami istilah teknis, menemukan kata kunci akademik, dan memeriksa kutipan yang dihasilkan AI. Temuan ini mengubah arah penyusunan C-R01 dan Learning Path. Saya juga menyelaraskan kontribusi Tim 04 dengan kasus yang dikembangkan Tim 03 sehingga hasil akhirnya menjadi satu studi kasus dengan sepuluh paper, bukan dua pembahasan yang terpisah.
+- **Integritas AI:** Claude dan ChatGPT digunakan untuk membantu menyusun kerangka, mengorganisasi hasil wawancara, menyiapkan arahan kerja, dan menyunting sebagian narasi. Saya tidak menggunakan keluaran AI sebagai bukti wawancara, pengujian, atau review. Bagian simulasi yang menyerupai bukti nyata dihapus dari C-R01. Informasi paper tetap perlu diperiksa melalui DOI, halaman penerbit, dan teks lengkap karena ringkasan AI dapat menghilangkan konteks atau menghasilkan klaim yang tidak tepat.
+- **Pembelajaran:** Saya belajar bahwa koordinasi tim bukan hanya membagi pekerjaan, tetapi juga memastikan setiap bagian saling terhubung dan memiliki dasar bukti yang jelas. Saya juga memahami pentingnya membedakan hasil kegiatan nyata, hasil pengujian AI, dan rencana pengembangan. Perbaikan berikutnya adalah menyusun jadwal pemeriksaan silang lebih awal, menetapkan penanggung jawab validasi sumber, dan memastikan setiap artefak memiliki bukti pengujian yang sesuai sebelum integrasi akhir.
+
+## Muhammad Dhafin Faidhulhaq — 18223103
+
+- **Kontribusi:** Berkontribusi dalam penyusunan Learning Path T02 dan integrasi C-R01 bersama Keisha. Kontribusi tersebut menjadi bagian dari penyusunan alur belajar AI for Literature Research dan penggabungan materi dari Tim 03 dan Tim 04 ke dalam studi kasus terpadu.
+- **Komunikasi dan kolaborasi:** Kolaborasi dengan Keisha berfokus pada penyelarasan isi Learning Path dan C-R01 agar tujuan pembelajaran, urutan artefak, serta studi kasus yang digunakan tetap konsisten. Penyelarasan ini diperlukan agar materi dari kedua tim dapat dipahami sebagai satu alur pembelajaran.
+- **Integritas AI:** AI dapat digunakan sebagai alat bantu untuk menyusun dan merapikan materi, tetapi isi akhir tetap perlu diperiksa berdasarkan artefak, paper, dan informasi yang tersedia. Klaim mengenai hasil wawancara atau pengujian tidak boleh ditambahkan apabila tidak memiliki bukti kegiatan yang sesuai.
+- **Pembelajaran:** Saya mempelajari bahwa integrasi materi dari beberapa anggota dan tim membutuhkan konsistensi istilah, tujuan, dan urutan pembelajaran. Perbaikan berikutnya adalah mendokumentasikan kontribusi secara lebih terperinci melalui commit atau catatan perubahan agar proses kolaborasi lebih mudah ditelusuri.
+
+---
+
+**Catatan:** Refleksi ini disusun berdasarkan kontribusi Tim 04 yang telah didokumentasikan dalam pembahasan dan repositori. Setiap anggota perlu memeriksa kembali isi refleksi masing-masing sebelum submisi, terutama bagian pengalaman pribadi dan pembelajaran individual.
