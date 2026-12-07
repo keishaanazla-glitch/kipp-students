@@ -1,7 +1,7 @@
 ---
-title: "Terdengar Meyakinkan, Belum Tentu Benar"
-subtitle: "Dari krisis verifikasi informasi di era AI ke Learning Path T02 AI for Literature Research"
-author: "Keisha Nazla Ananta Putri (18225059) — Ketua Tim 04, Tema 02 AI for Literature Research"
+title: "Bukan Malas, tapi Menghindari Rasa Tidak Enak"
+subtitle: "Memahami budaya SKS (Sistem Kebut Semalam) dan cara keluar darinya"
+author: "Keisha Nazla Ananta Putri (18225059) — II2100 Komunikasi Interpersonal dan Publik"
 date: last-modified
 lang: id
 format:
@@ -10,167 +10,140 @@ format:
 ---
 
 ::: {.callout-note}
-**Artefak yang dikontribusikan:** Learning Path T02 *AI for Literature Research* (`learning-paths/02-literature-research.qmd`) dan integrasi kontribusi Tim 04 pada studi kasus C-R01 (`02.04.01`).
-
-**Repositori Tim 04:** [Learning Path T02](https://github.com/keishaanazla-glitch/kipp-triune-academic-commons/blob/tim-04/02-04-01-c-r01-integrasi/learning-paths/02-literature-research.qmd) · [C-R01](https://github.com/keishaanazla-glitch/kipp-triune-academic-commons/blob/tim-04/02-04-01-c-r01-integrasi/topics/02-literature-research/04-case-studies/02-04-01-c-r01.qmd)
-
-**Bukti pengembangan:** [Commit Learning Path `5d7d7a3`](https://github.com/keishaanazla-glitch/kipp-triune-academic-commons/commit/5d7d7a3) · [Commit C-R01 `c971687`](https://github.com/keishaanazla-glitch/kipp-triune-academic-commons/commit/c971687) · [PR C-R01 #14](https://github.com/azral1962/kipp-triune-academic-commons/pull/14)
-
-**Status:** Artefak telah disusun dan diintegrasikan; sebagian artefak pendukung telah diuji. Uji pengguna Learning Path secara utuh dan peer review lintas tim belum dilakukan.
+**Jenis problem:** (b) Problem akademik.  
+**Sasaran pembaca:** Mahasiswa S1 yang sering menunda tugas sampai mendekati tenggat.  
+**Format:** Pesan persuasif TAIDA.
 :::
 
 ## Abstrak
 
-Paper ini membahas tiga lapis masalah yang saling terhubung. **Problem penting:** di era AI, informasi yang terdengar meyakinkan semakin mudah dibuat tetapi semakin sulit diperiksa, mulai dari klaim populer tentang *brain rot* akibat media sosial sampai pengacara yang dijatuhi sanksi karena mengutip putusan pengadilan rekaan ChatGPT. **Problem akademik:** mahasiswa membawa masalah yang sama ke dalam tugas kuliah. Wawancara Tim 04 dengan tiga mahasiswa STI dan IF menemukan bahwa ketiganya pernah menerima referensi, penjelasan, atau kutipan rekaan dari AI, dan belum memiliki prosedur verifikasi yang runtut. **Problem kontribusi:** paper ini memperkenalkan Learning Path *AI for Literature Research*, yaitu alur belajar yang mengintegrasikan tujuh artefak Tim 03 dan Tim 04, dari penelusuran dan validasi sumber sampai sintesis yang tetap diperiksa manusia. Penerapannya ditunjukkan melalui studi kasus C-R01 yang menggabungkan lima paper tentang video pendek dan atensi mahasiswa dengan lima paper tentang penggunaan AI dalam penelitian literatur. Paper ini juga mencatat tantangan dalam berkontribusi, bukti yang sudah tersedia, keterbatasan, dan aktivitas yang dapat dicoba dalam 30 menit.
+Hampir setiap mahasiswa pernah mengerjakan tugas besar dalam satu malam sebelum tenggat. Di Indonesia, kebiasaan ini begitu umum sampai memiliki nama sendiri: SKS, Sistem Kebut Semalam. Paper ini berargumen bahwa SKS bukan sekadar persoalan malas atau buruknya manajemen waktu. Penelitian psikologi menunjukkan bahwa penundaan sering kali menjadi cara menghindari perasaan tidak nyaman yang muncul saat menghadapi tugas, seperti bosan, cemas, atau ragu terhadap kemampuan diri sendiri. Prokrastinasi juga umum ditemukan di kalangan mahasiswa dan berhubungan dengan prestasi akademik yang lebih rendah, meskipun kekuatan hubungannya relatif kecil dan tidak selalu menunjukkan hubungan sebab-akibat. Karena akar masalahnya dapat berkaitan dengan emosi, solusi yang hanya berupa jadwal atau aplikasi pengingat belum tentu cukup. Paper ini menawarkan tiga langkah yang didukung penelitian: mengenali emosi yang dihindari, mengecilkan langkah pertama, dan membuat rencana *jika–maka*. Paper ditutup dengan latihan 15 menit yang dapat langsung dicoba untuk memulai tugas berikutnya.
 
-**Kata kunci:** verifikasi informasi, penelitian literatur, AI akademik, Learning Path, PUDAL, sintesis literatur.
+**Kata kunci:** prokrastinasi akademik, regulasi emosi, *implementation intention*, kebiasaan belajar, mahasiswa.
 
-## 1. Pendahuluan: satu masalah, tiga lapis
+## 1. Pendahuluan: malam sebelum tenggat
 
-Bayangkan dua situasi. Di situasi pertama, kamu melihat video yang mengatakan bahwa menonton TikTok terlalu lama membuat otak "membusuk". Di situasi kedua, kamu meminta AI mencarikan referensi untuk tugas, lalu menerima daftar paper lengkap dengan penulis, tahun, dan nomor halaman. Keduanya terdengar meyakinkan. Pertanyaannya sama: **bagaimana kamu tahu bahwa itu benar?**
+Bayangkan jam menunjukkan pukul 23.00. Tenggat tugas besar jatuh pukul 08.00 besok pagi. Tugas itu sudah diumumkan tiga minggu lalu. Selama tiga minggu itu kamu tidak benar-benar lupa; kamu mengingatnya hampir setiap hari, tetapi memilih membuka media sosial, merapikan meja, atau melakukan "riset dulu" tanpa menulis satu kalimat pun. Malam ini kamu menyalakan kopi dan berjanji, untuk kesekian kalinya, "semester depan aku nggak bakal kayak gini lagi."
 
-Paper ini berangkat dari pertanyaan tersebut dan membahasnya dalam tiga lapis:
+Kalau situasi ini terasa akrab, kamu tidak sendirian. Masalahnya bukan selalu karena kamu tidak tahu cara membuat jadwal. Kemungkinan besar kamu sudah pernah membuat jadwal, bahkan beberapa kali. Namun, mengetahui apa yang harus dilakukan tidak otomatis membuat kita mampu memulainya.
 
-| Lapis | Pertanyaan | Bagian |
-|---|---|---|
-| Problem penting | Mengapa kemampuan memeriksa informasi menjadi masalah publik di era AI? | §2 |
-| Problem akademik | Bagaimana masalah itu muncul dalam tugas berbasis literatur mahasiswa? | §3 |
-| Problem kontribusi | Apa yang Tim 04 sumbangkan, bagaimana cara kerjanya, dan apa tantangannya? | §4 |
+Paper ini memiliki satu target: **setelah membacanya, kamu dapat mengenali alasan di balik penundaan tugasmu dan mencoba satu strategi berbasis bukti untuk memulai tugas berikutnya lebih awal.**
 
-Target yang ingin dicapai dirumuskan sebagai perubahan kemampuan: setelah mengikuti Learning Path T02, mahasiswa mampu menyusun matriks literatur dari minimal lima paper dan menghasilkan sintesis yang klaim utamanya dapat ditelusuri ke sumber asli, serta mampu memeriksa kembali referensi, kutipan, dan klaim yang dihasilkan AI.
+## 2. Seberapa besar masalahnya?
 
-## 2. Problem penting: informasi yang meyakinkan semakin murah
+Prokrastinasi bukan kebiasaan segelintir orang. Dalam tinjauan meta-analisisnya, Steel (2007) mengutip sejumlah perkiraan bahwa sekitar 80–95% mahasiswa melakukan prokrastinasi, sekitar 75% menganggap dirinya sebagai penunda, dan hampir separuh mengalami penundaan yang konsisten serta bermasalah. Angka tersebut menunjukkan bahwa prokrastinasi merupakan persoalan yang umum dalam kehidupan mahasiswa, bukan pengalaman yang hanya dialami oleh beberapa orang.
 
-Masalah pertama tidak terbatas pada kampus. Pada Desember 2024, Oxford University Press memilih "brain rot" sebagai *Word of the Year* melalui pemungutan suara publik yang diikuti lebih dari 37.000 orang. Penggunaan istilah tersebut meningkat sekitar 230% dari 2023 ke 2024. Oxford menjelaskan bahwa istilah tersebut mencerminkan kekhawatiran masyarakat terhadap konsumsi konten daring berkualitas rendah secara berlebihan. Namun, istilah "brain rot" merupakan gambaran kekhawatiran publik, bukan diagnosis ilmiah yang dengan sendirinya membuktikan bahwa video pendek menyebabkan kerusakan otak. Perbedaan antara klaim populer dan bukti ilmiah inilah yang perlu dijembatani.
+Apakah SKS benar-benar merugikan? Jawabannya perlu dilihat secara proporsional. Meta-analisis Kim dan Seo (2015) terhadap 33 studi dengan total 38.529 partisipan menemukan bahwa prokrastinasi berkorelasi negatif dengan prestasi akademik. Hubungan tersebut relatif kecil dan dipengaruhi oleh cara prokrastinasi maupun prestasi akademik diukur. Artinya, menunda tidak otomatis membuat nilai seseorang menjadi buruk. Hal ini juga menjelaskan mengapa sebagian mahasiswa merasa bahwa SKS masih dapat berjalan dengan aman.
 
-Pada saat yang sama, AI membuat informasi yang terdengar ilmiah menjadi sangat mudah diproduksi. Kasus *Mata v. Avianca* (2023) di pengadilan federal Amerika Serikat menjadi contoh yang banyak dibahas. Dua pengacara menyerahkan dokumen hukum yang memuat putusan pengadilan rekaan ChatGPT, lengkap dengan kutipan dan sitasi palsu. Pengadilan menjatuhkan sanksi sebesar USD 5.000 kepada kedua pengacara dan firma hukum mereka. Kasus ini memperlihatkan bahwa masalah verifikasi tidak hanya dialami oleh pengguna awam. Profesional yang terbiasa menggunakan dokumen dan referensi pun dapat melakukan kesalahan ketika tidak memeriksa sumber yang digunakan.
+Namun, kerugiannya tidak hanya berkaitan dengan nilai. Sirois dan Pychyl (2013) menjelaskan bahwa prokrastinasi berkaitan dengan dampak negatif terhadap kesehatan dan kesejahteraan. Akibat dari penundaan hari ini sering kali harus ditanggung oleh "diri kita di masa depan": begadang, stres, kelelahan, dan rasa bersalah yang berulang.
 
-Penelitian Walters dan Wilder (2023) menunjukkan bahwa kasus seperti itu bukan satu-satunya bentuk masalah. Dalam penelitian mereka, ChatGPT-3.5 dan ChatGPT-4 digunakan untuk menghasilkan 84 teks tinjauan literatur yang memuat 636 sitasi. Dari sitasi yang diperiksa, 55% sitasi keluaran GPT-3.5 dan 18% sitasi keluaran GPT-4 merupakan rekaan. Bahkan, sebagian sitasi yang merujuk pada karya nyata tetap mengandung kesalahan substantif. Angka tersebut berasal dari kondisi pengujian penelitian pada 2023 dan tidak boleh dianggap sebagai tingkat kesalahan universal untuk semua model AI atau penggunaan saat ini.
+Jadi, masalahnya bukan hanya kemungkinan nilai turun, melainkan siklus melelahkan yang terus berulang setiap kali tenggat mendekat.
 
-Ketiga contoh tersebut menunjukkan satu hal: **kemampuan memverifikasi informasi kini menjadi kompetensi dasar**, bukan keterampilan khusus peneliti. Masalahnya, kemampuan ini jarang diajarkan sebagai prosedur yang dapat diikuti secara konsisten.
+## 3. Mengapa jadwal saja tidak cukup?
 
-## 3. Problem akademik: mahasiswa sudah memeriksa, tetapi belum punya prosedur
+Jika prokrastinasi hanya merupakan masalah manajemen waktu, solusinya seharusnya sederhana: buat jadwal, pasang pengingat, lalu kerjakan tugas sesuai rencana. Kenyataannya, banyak orang yang memiliki kalender rapi tetap menunda pekerjaannya.
 
-Masalah publik tersebut muncul dalam bentuk yang lebih spesifik di dunia kuliah. Tim 04 mewawancarai tiga mahasiswa dengan identitas yang disamarkan sebagai R1, R2, dan R3. Ketiganya pernah menemukan keluaran AI yang tidak akurat ketika mengerjakan tugas berbasis literatur.
+Sirois dan Pychyl (2013) menawarkan penjelasan yang berbeda. Mereka berpendapat bahwa prokrastinasi berkaitan erat dengan **perbaikan suasana hati jangka pendek** (*short-term mood repair*) dan regulasi emosi. Ketika sebuah tugas memicu perasaan tidak nyaman, misalnya bosan karena materinya sulit dipahami, cemas karena takut hasilnya buruk, atau bingung karena tidak tahu harus mulai dari mana, menunda dapat memberikan rasa lega untuk sementara. Kita memilih merasa lebih baik *sekarang*, sementara diri kita di masa depan harus menghadapi akibatnya.
 
-R1, mahasiswa STI, kesulitan membandingkan beberapa paper dan menghubungkan argumen antarpaper. AI pernah memberinya tiga judul paper yang tidak ditemukan melalui Google Scholar maupun IEEE Xplore. R2, mahasiswa IF, kesulitan memahami paper teknis dan notasi matematis; penjelasan AI yang diterimanya mencampurkan beberapa konsep dan menyertakan referensi yang tidak valid. R3, mahasiswa STI, kesulitan menemukan paper karena kata kunci sehari-hari tidak selalu sesuai dengan istilah akademik, dan pernah menerima kutipan beserta nomor halaman yang tidak ditemukan dalam PDF sumber.
+Steel (2007) juga menemukan bahwa karakteristik tugas berperan dalam munculnya prokrastinasi. Tugas yang terasa tidak menyenangkan dan memiliki imbalan yang masih jauh lebih mudah ditunda. Inilah sebabnya tugas besar dengan tenggat tiga minggu dapat terasa seolah-olah masih lama, sampai tiba-tiba hanya tersisa satu malam.
 
-Temuan terpentingnya adalah bahwa **ketiga responden sebenarnya sudah memeriksa secara mandiri**, dan karena itulah kesalahan tersebut ketahuan. Namun, pemeriksaan mereka masih spontan dan tidak konsisten. Kesulitan mereka juga muncul di tahap berbeda: R3 pada tahap *mencari*, R2 pada tahap *memahami*, dan R1 pada tahap *membandingkan*.
+### "Tapi aku memang lebih produktif kalau mepet"
 
-Dua pendekatan yang biasa dipakai tidak menjawab kebutuhan ini. Menyerahkan sebagian besar pekerjaan kepada AI memang cepat, tetapi berisiko meloloskan informasi keliru. Membaca paper satu per satu tanpa kerangka perbandingan memberi kendali lebih besar, tetapi sering berakhir sebagai kumpulan ringkasan, bukan sintesis.
+Alasan ini sering digunakan untuk membela SKS, dan tidak sepenuhnya keliru. Kooren, van Nooijen, dan Paas (2024) membahas perbedaan antara prokrastinasi aktif dan pasif dalam kaitannya dengan prestasi akademik. Prokrastinasi aktif menggambarkan penundaan yang dilakukan secara sengaja, ketika seseorang merasa mampu mengatur pekerjaannya di bawah tekanan waktu. Sebaliknya, prokrastinasi pasif lebih berkaitan dengan penundaan yang terjadi karena seseorang kesulitan memulai atau mengendalikan perilakunya.
 
-Literatur tentang AI untuk tinjauan pustaka mendukung kesimpulan yang sama. Adel dan Alani (2025) membahas masalah halusinasi dalam penggunaan ChatGPT untuk sintesis literatur dan menunjukkan bahwa efisiensi tidak selalu diikuti akurasi interpretasi yang konsisten. Nguyen-Trung dkk. (2024) membahas penggunaan ChatGPT dan perangkat AI untuk mempercepat tinjauan bukti, terutama pada tahap awal, sekaligus menyoroti perlunya pemeriksaan terhadap hasilnya. Bolaños dkk. (2024) dan Fabiano dkk. (2024) menempatkan AI sebagai pendukung beberapa tahapan tinjauan literatur sistematis, bukan sebagai pengganti penilaian peneliti. Asai dkk. (2026) memperkenalkan sistem berbasis *retrieval-augmented language model* seperti OpenScholar untuk membantu sintesis literatur dengan dukungan sumber. Pendekatan tersebut dapat memperkuat keterlacakan informasi, tetapi keberadaan sitasi tetap tidak menghilangkan kebutuhan untuk memeriksa kesesuaian klaim dengan sumber asli.
+Meta-analisis tersebut menemukan hubungan keseluruhan yang kecil dan negatif antara prokrastinasi dan prestasi akademik. Namun, hasilnya berbeda menurut jenis prokrastinasi: prokrastinasi aktif menunjukkan hubungan positif yang kecil, sedangkan prokrastinasi pasif menunjukkan hubungan negatif yang kecil. Temuan ini tidak berarti bahwa menunda selalu bermanfaat, tetapi menunjukkan bahwa bentuk dan alasan penundaan perlu diperhatikan.
 
-Pengujian di dalam Tema 02 sendiri memperlihatkan bahwa kesalahan AI sering kali halus. Pada uji P-R01 oleh Tim 03, keluaran AI mengaitkan hasil analisis EEG pada paper Yan dkk. (2024) dengan jumlah peserta yang direkrut, padahal analisis tersebut memakai jumlah data yang berbeda. Pada uji P-R02 versi 0.2 oleh Tim 04, satu kalimat sintesis menyatukan konstruk dari Xie dkk. (2023) dan Wang dkk. (2026) dengan label yang sama, padahal matriks literatur sudah membedakannya. Kesalahan AI tidak selalu berbentuk referensi fiktif; kesalahan juga dapat berupa angka yang tertukar, konsep yang tercampur, atau hubungan yang disederhanakan.
+Pertanyaan jujurnya adalah: SKS-mu termasuk yang mana? Jika kamu memang merencanakan waktu kerja, dapat mengendalikan prosesnya, dan menyelesaikan tugas tanpa tekanan yang berlebihan, mungkin pola kerjamu berbeda dari penundaan yang tidak terkendali. Namun, jika setiap tenggat diwarnai rasa bersalah, begadang, dan janji yang tidak pernah ditepati, kemungkinan besar kamu sedang mengalami pola penundaan yang lebih pasif.
 
-## 4. Problem kontribusi: apa yang disumbangkan dan tantangannya
+Pemahaman ini mengubah pertanyaannya. Yang perlu ditanyakan bukan lagi *"kenapa aku malas?"*, melainkan *"perasaan apa yang sedang aku hindari dari tugas ini?"*
 
-### 4.1 Tujuh artefak dalam satu alur
+## 4. Tiga langkah keluar dari siklus SKS
 
-Learning Path T02 mengintegrasikan tujuh artefak Tim 03 dan Tim 04 menjadi satu alur. Setiap artefak menjawab kebutuhan yang ditemukan dalam wawancara.
+Karena prokrastinasi dapat berkaitan dengan upaya menghindari perasaan tidak nyaman, solusinya perlu menyasar momen ketika kita hendak memulai tugas. Tiga langkah berikut dapat digunakan secara berurutan dan saling melengkapi.
 
-| Urutan | Artefak | Tim | Kebutuhan yang dijawab |
-|---|---|---|---|
-| 1 | K-R01 — Struktur paper dan pembacaan kritis | 03 | Memahami struktur dan isi paper teknis (R2). |
-| 2 | K-R02 — Strategi penelusuran dan validasi sumber | 04 | Menemukan kata kunci akademik dan memeriksa keabsahan sumber (R3, R1). |
-| 3 | S-R01 — Membaca dan meringkas paper berbantuan AI | 03 | Memeriksa ringkasan AI terhadap isi paper asli (R2, R3). |
-| 4 | S-R02 — Matriks literatur dan *research gap* | 04 | Membandingkan temuan, metode, dan keterbatasan beberapa paper (R1). |
-| 5 | P-R01 — Critical Paper Reader | 03 | Memakai AI untuk membaca satu paper secara terarah. |
-| 6 | P-R02 — Literature Comparison and Synthesis | 04 | Menyintesis lintas paper tanpa mencampurkan konstruk (R1, R2). |
-| 7 | C-R01 — Studi kasus sepuluh paper | 03 dan 04 | Latihan integratif seluruh tahapan. |
+### Langkah 1: Namai perasaannya
 
-Alurnya mengikuti siklus PUDAL. **Perceive:** mengenali risiko keluaran AI yang belum diverifikasi. **Understand:** memahami struktur paper serta cara menelusuri dan memvalidasi sumber melalui K-R01 dan K-R02. **Decide:** memilih strategi penggunaan AI sebagai pendukung dengan pemeriksaan manusia. **Act:** membaca, meringkas, menyusun matriks, dan menyintesis melalui S-R01, S-R02, P-R01, dan P-R02. **Learn:** mencocokkan klaim dengan sumber, mencatat kesalahan AI, dan memperbaiki proses.
+Sebelum menunda, berhenti sebentar dan tanyakan kepada diri sendiri: *"Apa yang sebenarnya membuat aku tidak mau mulai?"*
 
-Studi kasus C-R01 menghubungkan kontribusi ini kembali ke problem penting di §2. **Kelompok A** berisi lima paper Tim 03 tentang video pendek dan atensi, yaitu topik yang sama dengan kekhawatiran publik mengenai "brain rot". Kelima paper tersebut memiliki rancangan penelitian yang beragam, yaitu survei, EEG, eksperimen, dan studi longitudinal. Perbedaan rancangan ini membantu pengguna memahami bahwa hubungan antara dua variabel tidak otomatis membuktikan hubungan sebab-akibat.
+Apakah kamu bosan? Takut hasilnya buruk? Tidak memahami soal? Atau merasa tugasnya terlalu besar? Menamai perasaan membantu kita membedakan perasaan tidak nyaman dari tindakan yang sebenarnya perlu dilakukan.
 
-**Kelompok B** berisi lima paper Tim 04 tentang AI untuk penelitian literatur. Kelompok ini menjadi dasar untuk menilai peluang dan keterbatasan AI dalam pencarian, pembacaan, serta sintesis literatur. Pengguna tidak hanya mempelajari topik penelitian, tetapi juga mengevaluasi alat yang dipakai untuk mempelajarinya.
+Jika masalahnya adalah kebingungan, langkah berikutnya bisa berupa bertanya kepada teman atau asisten dosen, bukan menunggu sampai merasa siap. Jika masalahnya adalah takut gagal, ingat bahwa draf pertama tidak harus sempurna. Tujuannya adalah memahami hambatan yang sedang dihadapi, bukan menyalahkan diri sendiri.
 
-Ketiga bentuk kecerdasan Triune berperan berbeda. **Kecerdasan individu** tampak saat pengguna membaca, memeriksa, dan memutuskan klaim yang layak dipakai. **Kecerdasan kolektif** tampak dari kolaborasi dua tim dan masukan pengguna dari tim lain. **Kecerdasan artifisial** membantu menjelaskan, mengorganisasi, dan membandingkan informasi, tetapi hasilnya tetap di bawah pemeriksaan manusia.
+### Langkah 2: Kecilkan langkah pertama
 
-### 4.2 Tantangan dalam berkontribusi
+Tugas seperti "kerjakan laporan" terasa berat karena terlalu besar dan tidak menjelaskan tindakan pertama yang harus dilakukan. Pecah tugas tersebut menjadi langkah yang sangat kecil dan konkret.
 
-Menyusun kontribusi ini memunculkan beberapa tantangan.
+Misalnya, ubah "kerjakan laporan" menjadi "buka dokumen dan tulis tiga poin untuk bagian pendahuluan". Contoh lainnya adalah mengubah "belajar untuk ujian" menjadi "buka materi pertemuan pertama dan kerjakan dua soal latihan".
 
-Pertama, **integrasi dua tim**. Tim 03 sudah lebih dahulu mengembangkan dan memeriksa lima paper untuk C-R01. Karena itu, Tim 04 memutuskan tidak membuat kasus baru yang terpisah, melainkan mengisi bagian yang melengkapi studi kasus tersebut: wawancara kebutuhan, lima paper metodologis, serta penerapan artefak Tim 04. Keputusan ini membantu menjaga agar kedua tim menggunakan satu studi kasus yang saling terhubung, bukan dua versi yang berjalan sendiri-sendiri.
+Tujuannya bukan menyelesaikan seluruh tugas dalam satu waktu, tetapi menurunkan hambatan awal agar kita bersedia memulai. Setelah satu langkah kecil selesai, kita dapat menentukan langkah berikutnya berdasarkan kemajuan yang sudah dibuat.
 
-Kedua, **menjaga status setiap data tetap jelas**. Selama penyusunan, draf C-R01 sempat memuat bagian simulasi yang berpotensi terlihat seperti bukti kegiatan nyata. Bagian tersebut kemudian diperbaiki agar wawancara nyata, pengujian AI, pengujian pengguna, dan skenario latihan tidak tercampur. Pembedaan ini penting karena setiap jenis bukti memiliki fungsi dan kekuatan yang berbeda. Wawancara digunakan untuk menemukan kebutuhan, pengujian pengguna digunakan untuk mengetahui keterpahaman dan kegunaan artefak, sedangkan pengujian AI digunakan untuk memeriksa perilaku keluaran AI dalam kondisi tertentu.
+### Langkah 3: Buat rencana *jika–maka*
 
-Ketiga, **koordinasi dan pengelolaan Git**. Pengembangan artefak dilakukan melalui branch dan pull request agar perubahan dapat ditinjau serta diintegrasikan. Pengelolaan branch perlu diperhatikan karena perubahan yang masuk langsung ke branch utama fork dapat terbawa ke branch lain. Oleh sebab itu, riwayat perubahan dan dasar branch perlu diperiksa sebelum melanjutkan pengembangan.
+Niat seperti "aku akan mulai lebih awal" sering gagal karena tidak menyebutkan kapan, di mana, dan tindakan apa yang akan dilakukan. Gollwitzer dan Sheeran (2006) meneliti strategi *implementation intention*, yaitu rencana yang menghubungkan situasi tertentu dengan tindakan yang sudah ditentukan sebelumnya dalam bentuk **"Jika situasi X terjadi, maka aku akan melakukan Y."**
 
-Keempat, **pemeriksaan silang referensi**. Sepuluh paper C-R01 berasal dari dua kelompok dengan fokus berbeda. Tim perlu memastikan bahwa informasi bibliografis, rancangan penelitian, hasil, dan keterbatasan setiap paper tidak tertukar. Tantangan ini semakin penting ketika AI digunakan untuk membantu meringkas atau menyintesis beberapa sumber sekaligus.
+Meta-analisis mereka terhadap 94 uji independen menemukan bahwa *implementation intention* memiliki efek positif berukuran sedang hingga besar terhadap pencapaian tujuan (d = 0,65). Strategi ini membantu seseorang memulai tindakan yang sudah direncanakan dan mempertahankan tindakannya ketika menghadapi gangguan.
 
-### 4.3 Bukti dan batasan
+Contoh penerapannya bagi mahasiswa:
 
-Beberapa artefak pendukung sudah memiliki bukti pengujian dengan cakupan yang berbeda.
+| Situasi (jika...) | Tindakan (maka...) |
+|---|---|
+| Jika kelas hari Senin selesai pukul 12.00 | Maka aku langsung ke perpustakaan dan mengerjakan bagian pendahuluan selama 30 menit |
+| Jika aku tergoda membuka media sosial saat mengerjakan tugas | Maka aku menaruh HP di dalam tas dan menyelesaikan satu paragraf terlebih dahulu |
+| Jika aku bingung dengan soal nomor 2 | Maka aku menuliskan bagian yang tidak kupahami dan bertanya di grup kelas pada hari itu juga |
 
-- **K-R01:** Materi diuji kepada dua pengguna eksternal untuk melihat keterpahaman struktur paper dan pembacaan kritis.
-- **P-R01:** Pengujian dan evaluasi independen dilakukan oleh anggota Tim 03, termasuk pemeriksaan terhadap hasil pembacaan AI dan perbandingan dengan baseline.
-- **S-R02:** Artefak diuji kepada dua mahasiswa dari Tim 05 dan Tim 09. Masukan mereka menunjukkan perlunya meminta bagian *limitations* secara eksplisit, membedakan *knowledge void* dan *methodological gap*, serta memberikan contoh kalimat *research gap*. Prompt dan materi kemudian diperbaiki berdasarkan masukan tersebut.
-- **P-R02:** Dilakukan enam pengujian AI terpisah, yaitu tiga pengujian baseline dan tiga pengujian menggunakan P-R02 pada lima paper C-R01. Pengujian menemukan pencampuran konstruk pada versi 0.2. Aturan penggunaan bukti kemudian diperketat pada versi 0.3 dan diuji ulang.
+Dengan rencana tersebut, kita tidak perlu terus-menerus memutuskan apa yang harus dilakukan ketika situasi muncul. Tindakan sudah ditentukan sebelumnya sehingga lebih mudah untuk mulai bergerak.
 
-Bukti tersebut berlaku untuk artefak masing-masing, **bukan untuk Learning Path secara utuh**. Wawancara R1–R3 digunakan untuk mengidentifikasi kebutuhan, bukan untuk mengukur keberhasilan Learning Path. Enam pengujian P-R02 merupakan pengujian AI, bukan pengujian pengguna manusia. Dengan demikian, belum dapat disimpulkan bahwa keseluruhan Learning Path telah terbukti efektif digunakan oleh pengguna di luar tim penyusun.
+### Batasan
 
-Sepuluh paper C-R01 juga merupakan bahan latihan integrasi, bukan tinjauan sistematis yang mewakili seluruh penelitian mengenai video pendek, atensi, atau AI untuk penelitian literatur. Keluaran AI dapat berubah menurut model, versi, instruksi, dan sumber yang digunakan. Karena itu, hasil pengujian hanya berlaku untuk kondisi pengujian yang didokumentasikan. Responden wawancara menggunakan kode anonim, sedangkan PDF berhak cipta tidak diunggah ke repositori; identitas paper ditunjukkan melalui informasi bibliografis dan DOI.
+Tiga langkah ini bukan obat ajaib. Bukti mengenai *implementation intention* berasal dari berbagai bidang penelitian, bukan hanya prokrastinasi akademik. Efektivitasnya juga bergantung pada kejelasan situasi dan tindakan yang direncanakan, serta adanya tujuan yang memang ingin dicapai.
 
-## 5. Mulai dalam 30 menit
+Selain itu, korelasi antara prokrastinasi dan prestasi akademik tidak berarti bahwa prokrastinasi merupakan satu-satunya penyebab nilai rendah. Ada faktor lain yang dapat memengaruhi prestasi, seperti beban tugas, kondisi lingkungan belajar, pemahaman materi, dan keadaan pribadi.
 
-Pengguna dapat mencoba prinsip Learning Path melalui aktivitas singkat berikut.
+Bagi sebagian orang, penundaan yang berat dan terus-menerus dapat berkaitan dengan kecemasan atau kesulitan lain yang membutuhkan bantuan lebih lanjut. Dalam kondisi seperti itu, berbicara dengan konselor kampus merupakan langkah yang tepat, bukan tanda kelemahan.
 
-1. **5 menit — Jawaban awal.** Tanyakan kepada AI: *"Apakah menonton video pendek berhubungan dengan atensi mahasiswa? Jelaskan secara singkat dan sertakan sumber ilmiah yang mendukung jawabanmu."* Simpan jawabannya tanpa diubah.
-2. **10 menit — Validasi sumber.** Gunakan langkah K-R02 untuk setiap sumber yang disebut AI. Buka DOI atau halaman penerbit, lalu cocokkan judul, penulis, tahun, dan informasi publikasinya.
-3. **10 menit — Baca paper asli.** Buka paper Yan dkk. (2024) melalui [DOI artikel](https://doi.org/10.3389/fnhum.2024.1383913). Periksa rancangan penelitian, karakteristik peserta, dan hasilnya. Bandingkan informasi tersebut dengan jawaban AI. Perhatikan apakah AI mengubah hubungan yang ditemukan penelitian menjadi klaim sebab-akibat.
-4. **5 menit — Catat hasil.** Tulis satu klaim yang sesuai atau satu kesalahan dan penyederhanaan yang ditemukan. Setelah itu, lanjutkan pembelajaran melalui [Learning Path T02 — AI for Literature Research](https://github.com/keishaanazla-glitch/kipp-triune-academic-commons/blob/tim-04/02-04-01-c-r01-integrasi/learning-paths/02-literature-research.qmd).
+## 5. Mulai dalam 15 menit
 
-Menemukan instruksi yang membingungkan? Sampaikan masukan melalui Issue di [repositori Triune](https://github.com/azral1962/kipp-triune-academic-commons/issues). Masukan tersebut dapat digunakan sebagai dasar pengembangan artefak berikutnya.
+Kamu tidak perlu menunggu semester depan untuk berubah. Coba latihan singkat berikut dengan menggunakan tugas terdekatmu.
 
-## 6. Penutup dan refleksi integritas AI
+1. **3 menit — Pilih satu tugas.** Tentukan tugas yang tenggatnya paling dekat dan paling sering kamu tunda.
+2. **3 menit — Namai perasaannya.** Tulis satu kalimat: "Aku menunda tugas ini karena aku merasa..."
+3. **4 menit — Tentukan langkah pertama.** Pilih satu tindakan kecil dan konkret yang dapat dimulai sekarang, misalnya membuka dokumen, membaca satu halaman, atau membuat tiga poin kerangka.
+4. **5 menit — Tulis rencana *jika–maka*.** Tentukan kapan dan di mana kamu akan melanjutkan tugas tersebut besok, serta tindakan pertama yang akan dilakukan. Simpan rencana itu di catatan HP atau tempelkan di meja belajar.
 
-Ketiga lapis masalah dalam paper ini bermuara pada satu pesan: **AI dapat mempercepat pencarian, pembacaan, dan perbandingan, tetapi tanggung jawab atas ketepatan informasi tetap berada pada manusia.** Di tingkat publik, kemampuan ini membedakan klaim viral dari bukti. Di tingkat akademik, kemampuan ini membedakan kumpulan ringkasan dari sintesis yang dapat dipertanggungjawabkan. Learning Path T02 merupakan upaya Tim 03 dan Tim 04 untuk mengubah kemampuan tersebut menjadi prosedur yang dapat diikuti.
+Besok, ketika situasi "jika" yang kamu tentukan muncul, jalankan bagian "maka". Setelah itu, perhatikan apakah memulai terasa lebih ringan daripada biasanya.
 
-Sebagai Ketua Tim 04, saya belajar bahwa integrasi pekerjaan bukan sekadar menggabungkan dokumen. Setiap bagian harus terhubung dengan kebutuhan pengguna dan bukti yang mendukungnya. Saya juga memahami bahwa proses pengembangan perlu membedakan wawancara nyata, pengujian AI, pengujian pengguna, dan skenario latihan. Bagian yang belum memiliki bukti kegiatan tidak boleh ditampilkan seolah-olah sudah dilakukan.
+Latihan ini tidak menuntutmu menyelesaikan seluruh tugas dalam 15 menit. Tujuannya adalah membuat satu keputusan konkret dan memulai tindakan yang selama ini terus ditunda.
 
-Tantangan berikutnya adalah menguji Learning Path sebagai satu alur utuh kepada pengguna di luar tim penyusun, meminta peer review lintas tim, dan merencanakan pemeriksaan silang sumber sejak awal. Dengan demikian, evaluasi tidak hanya mengukur kualitas masing-masing artefak, tetapi juga memastikan bahwa keseluruhan alur benar-benar dapat diikuti dan dipahami oleh pengguna.
+## 6. Penutup
+
+SKS terasa seperti bagian yang tidak terpisahkan dari kehidupan mahasiswa, tetapi kebiasaan tersebut bukan sesuatu yang tidak bisa diubah. Memahami bahwa penundaan dapat menjadi cara menghindari perasaan tidak nyaman, bukan semata-mata bukti bahwa kita malas, membuka jalan keluar yang lebih manusiawi.
+
+Kita dapat mulai dengan mengenali perasaan yang muncul, mengecilkan langkah pertama, dan membuat rencana yang konkret. Perubahan tidak harus dilakukan sekaligus. Cukup mulai dari satu tugas, satu rencana *jika–maka*, dan satu kesempatan untuk tidak mengulang malam penuh begadang.
+
+**Jangan menunggu sampai merasa siap untuk memulai. Mulailah dari langkah kecil, lalu biarkan kemajuan membuat langkah berikutnya terasa lebih mungkin.**
 
 ## Daftar Pustaka
 
-Adel, A., & Alani, N. (2025). Can generative AI reliably synthesise literature? Exploring hallucination issues in ChatGPT. *AI & Society, 40*, 6799–6812. https://doi.org/10.1007/s00146-025-02406-7
+Gollwitzer, P. M., & Sheeran, P. (2006). Implementation intentions and goal achievement: A meta-analysis of effects and processes. *Advances in Experimental Social Psychology, 38*, 69–119. https://doi.org/10.1016/S0065-2601(06)38002-1
 
-Asai, A., He, J., Shao, R., et al. (2026). Synthesizing scientific literature with retrieval-augmented language models. *Nature, 650*, 857–863. https://doi.org/10.1038/s41586-025-10072-4
+Kim, K. R., & Seo, E. H. (2015). The relationship between procrastination and academic performance: A meta-analysis. *Personality and Individual Differences, 82*, 26–33. https://doi.org/10.1016/j.paid.2015.02.038
 
-Bolaños, F., Salatino, A., Osborne, F., et al. (2024). Artificial intelligence for literature reviews: Opportunities and challenges. *Artificial Intelligence Review, 57*, 259. https://doi.org/10.1007/s10462-024-10902-3
+Kooren, N. S., van Nooijen, C., & Paas, F. (2024). The influence of active and passive procrastination on academic performance: A meta-analysis. *Education Sciences, 14*(3), 323. https://doi.org/10.3390/educsci14030323
 
-Fabiano, N., Gupta, A., Bhambra, N., Luu, B., Wong, S., Maaz, M., Fiedorowicz, J. G., Smith, A. L., & Solmi, M. (2024). How to optimize the systematic review process using AI tools. *JCPP Advances, 4*(2), e12234. https://doi.org/10.1002/jcv2.12234
+Sirois, F., & Pychyl, T. (2013). Procrastination and the priority of short-term mood regulation: Consequences for future self. *Social and Personality Psychology Compass, 7*(2), 115–127. https://doi.org/10.1111/spc3.12011
 
-Luo, W., Zhao, X., Jiang, B., Fu, Q., & Zheng, J. (2025). Swiping disrupts switching: Preliminary evidence for reduced cue-based preparation following short-form video exposure. *Behavioral Sciences, 15*(8), 1070. https://doi.org/10.3390/bs15081070
-
-*Mata v. Avianca, Inc.*, 678 F. Supp. 3d 443 (S.D.N.Y. 2023). https://casetext.com/case/mata-v-avianca-inc
-
-Nguyen-Trung, K., Saeri, A. K., & Kaufman, S. (2024). Applying ChatGPT and AI-powered tools to accelerate evidence reviews. *Human Behavior and Emerging Technologies, 2024*, 8815424. https://doi.org/10.1155/2024/8815424
-
-Oxford University Press. (2024, 2 Desember). *'Brain rot' named Oxford Word of the Year 2024*. https://corp.oup.com/news/brain-rot-named-oxford-word-of-the-year-2024/
-
-Qiu, Y., Liu, W., & Zhang, Z. (2026). Within-person associations between short-video dependence, attention-related cognitive errors, and academic burnout among Chinese female undergraduates: A three-wave RI-CLPM study. *Behavioral Sciences, 16*(11), 2195. https://doi.org/10.3390/bs16112195
-
-Walters, W. H., & Wilder, E. I. (2023). Fabrication and errors in the bibliographic citations generated by ChatGPT. *Scientific Reports, 13*, 14045. https://doi.org/10.1038/s41598-023-41032-5
-
-Wang, Z., Wang, M., & Song, X. (2026). A self regulatory model of short form video addiction and perceived attention control among Chinese undergraduates. *Discover Psychology, 6*, 328. https://doi.org/10.1007/s44202-026-00867-5
-
-Xie, J., Xu, X., Zhang, Y., Tan, Y., Wu, D., Shi, M., & Huang, H. (2023). The effect of short-form video addiction on undergraduates' academic procrastination: A moderated mediation model. *Frontiers in Psychology, 14*, 1298361. https://doi.org/10.3389/fpsyg.2023.1298361
-
-Yan, T., Su, C., Xue, W., Hu, Y., & Zhou, H. (2024). Mobile phone short video use negatively impacts attention functions: An EEG study. *Frontiers in Human Neuroscience, 18*, 1383913. https://doi.org/10.3389/fnhum.2024.1383913
+Steel, P. (2007). The nature of procrastination: A meta-analytic and theoretical review of quintessential self-regulatory failure. *Psychological Bulletin, 133*(1), 65–94. https://doi.org/10.1037/0033-2909.133.1.65
 
 ## Catatan Atribusi AI
 
-Claude (Anthropic) digunakan untuk membantu menyusun kerangka tiga lapis masalah dan mengembangkan draf narasi paper. ChatGPT digunakan untuk membantu penyuntingan bahasa, merapikan struktur, dan memeriksa konsistensi sebagian draf. Keluaran AI digunakan sebagai bahan awal, bukan sebagai sumber data wawancara, hasil pengujian, atau bukti review.
+Claude (Anthropic) digunakan sebagai alat bantu untuk mengembangkan kerangka awal dan menyusun draf narasi. ChatGPT digunakan untuk membantu penyuntingan bahasa, pemeriksaan konsistensi antarbab, dan penyempurnaan bagian yang belum lengkap. Penulis menentukan fokus pembahasan, menyesuaikan contoh dengan konteks kehidupan mahasiswa, serta bertanggung jawab atas pemilihan dan penggunaan sumber. Seluruh klaim penelitian dan informasi bibliografis perlu diperiksa kembali terhadap publikasi aslinya sebelum naskah dikumpulkan. AI digunakan sebagai alat bantu penulisan, bukan sebagai sumber bukti akademik.
 
-Data wawancara berasal dari dokumentasi wawancara Tim 04. Informasi pengujian artefak berasal dari dokumentasi pengembangan K-R01, S-R02, P-R01, dan P-R02. Metadata referensi dan fakta kasus diperiksa melalui DOI, halaman penerbit, dan dokumen pengadilan. **Bagian yang diubah penulis dari draf AI meliputi pemilihan dan penyusunan struktur tiga lapis masalah, pengaitan masalah publik dengan kebutuhan akademik, pemilihan bukti wawancara dan pengujian yang relevan, integrasi kontribusi Tim 03 dan Tim 04, penegasan batasan bukti, serta penyuntingan akhir agar narasi sesuai dengan kegiatan yang benar-benar terdokumentasi.** Penulis tetap bertanggung jawab atas pemilihan isi dan pemeriksaan kesesuaian klaim dengan sumber.
+## Pemetaan TAIDA
 
-## Pemetaan TAIDA dan tiga lapis masalah
-
-| Tahap TAIDA | Bagian paper | Lapis masalah | Isi kunci |
-|---|---|---|---|
-| Target | §1 Pendahuluan | — | Matriks minimal lima paper dan sintesis dengan klaim yang dapat ditelusuri. |
-| Attention | §2 Problem penting | Problem penting | "Brain rot" sebagai kekhawatiran publik, kasus sitasi rekaan AI di pengadilan, dan temuan Walters dan Wilder. |
-| Interest | §3 Problem akademik | Problem akademik | Tiga wawancara mahasiswa menunjukkan masalah referensi, penjelasan konsep, dan kutipan yang tidak sesuai sumber. |
-| Desire | §4 Problem kontribusi | Problem kontribusi | Tujuh artefak dalam alur PUDAL, C-R01 sepuluh paper, tantangan integrasi, bukti pengujian, dan batasan. |
-| Action | §5 Mulai dalam 30 menit | — | Aktivitas awal: meminta jawaban AI, memvalidasi DOI, membaca paper asli, dan mencatat temuan. |
+| Tahap | Bagian paper | Isi kunci |
+|---|---|---|
+| Target | §1 | Pembaca mampu mengenali alasan di balik penundaan dan mencoba satu strategi berbasis bukti |
+| Attention | §1–2 | Skenario malam sebelum tenggat dan gambaran umum prevalensi prokrastinasi mahasiswa |
+| Interest | §3 | Penjelasan bahwa prokrastinasi dapat berkaitan dengan penghindaran perasaan tidak nyaman dan regulasi emosi |
+| Desire | §4 | Tiga strategi yang dapat dicoba: menamai perasaan, mengecilkan langkah pertama, dan membuat rencana *jika–maka* |
+| Action | §5–6 | Latihan 15 menit untuk memilih tugas, mengenali hambatan, dan membuat rencana tindakan konkret |
