@@ -1,0 +1,142 @@
+---
+title: "Learning Path T02: AI for Literature Research"
+subtitle: "Integrasi tujuh artefak dan penerapannya dalam studi kasus C-R01"
+---
+
+::: {.callout-note}
+**Artefak yang dikontribusikan:** Learning Path T02 *AI for Literature Research* (`learning-paths/02-literature-research.qmd`) dan integrasi kontribusi Tim 04 pada studi kasus C-R01 (`02.04.01`).
+
+**Repositori Tim 04:** [Learning Path T02](https://github.com/keishaanazla-glitch/kipp-triune-academic-commons/blob/tim-04/02-04-01-c-r01-integrasi/learning-paths/02-literature-research.qmd) · [C-R01](https://github.com/keishaanazla-glitch/kipp-triune-academic-commons/blob/tim-04/02-04-01-c-r01-integrasi/topics/02-literature-research/04-case-studies/02-04-01-c-r01.qmd)
+
+**Bukti pengembangan:** [Commit Learning Path `5d7d7a3`](https://github.com/keishaanazla-glitch/kipp-triune-academic-commons/commit/5d7d7a3) · [Commit C-R01 `c971687`](https://github.com/keishaanazla-glitch/kipp-triune-academic-commons/commit/c971687) · [PR C-R01 #14](https://github.com/azral1962/kipp-triune-academic-commons/pull/14)
+
+**Status:** Artefak telah disusun dan diintegrasikan. Pengujian beberapa artefak pendukung telah dilakukan.
+:::
+
+## Abstrak
+
+Mahasiswa semakin sering menggunakan kecerdasan artifisial (AI) untuk meringkas dan membandingkan paper ilmiah. Namun, ringkasan yang tersusun rapi belum tentu akurat atau dapat dipertanggungjawabkan. Wawancara Tim 04 dengan tiga mahasiswa dari bidang Sistem dan Teknologi Informasi (STI) dan Informatika (IF) menunjukkan beberapa masalah dalam penggunaan AI untuk penelitian literatur. Masalah tersebut meliputi referensi yang tidak dapat ditemukan, penjelasan konsep teknis yang tercampur, serta kutipan dan nomor halaman yang tidak sesuai dengan dokumen sumber. Berdasarkan kebutuhan tersebut, paper ini memperkenalkan Learning Path *AI for Literature Research*, yaitu alur belajar yang mengintegrasikan tujuh artefak Tim 03 dan Tim 04. Alur tersebut mencakup penelusuran dan validasi sumber, pembacaan kritis, penyusunan matriks literatur, serta sintesis dengan bantuan AI yang tetap diperiksa manusia. Penerapannya ditunjukkan melalui studi kasus C-R01 yang menggabungkan lima paper tentang video pendek dan atensi mahasiswa dengan lima paper tentang penggunaan AI dalam penelitian literatur. Dokumentasi pengujian artefak pendukung menunjukkan bahwa instruksi dan aturan penggunaan AI perlu diperbaiki berdasarkan temuan kesalahan. Paper ini menjelaskan kebutuhan pengguna, rancangan Learning Path, hasil pengembangan, keterbatasan, dan aktivitas awal yang dapat dicoba dalam 30 menit.
+
+**Kata kunci:** penelitian literatur, verifikasi sumber, AI akademik, Learning Path, PUDAL, sintesis literatur.
+
+## 1. Pendahuluan: masalah yang sudah dialami, bukan dibayangkan
+
+Bayangkan seorang mahasiswa harus menyelesaikan tinjauan pustaka dalam waktu singkat. Ia meminta AI mencarikan referensi, lalu menerima daftar paper lengkap dengan nama penulis, tahun terbit, dan nomor halaman. Daftar tersebut terlihat meyakinkan. Namun, apakah semua paper benar-benar ada? Apakah kutipan dan informasi yang diberikan sesuai dengan sumber aslinya?
+
+Pertanyaan ini berangkat dari kebutuhan pengguna yang ditemukan melalui wawancara Tim 04. Tim melakukan wawancara terhadap tiga mahasiswa dengan identitas yang disamarkan sebagai R1, R2, dan R3. Ketiganya pernah menemukan keluaran AI yang tidak akurat ketika mengerjakan tugas berbasis literatur.
+
+R1, mahasiswa STI, mengalami kesulitan membandingkan beberapa paper dan menghubungkan argumen antarpaper. Dalam pengalamannya, AI memberikan tiga judul paper yang tidak berhasil ditemukan melalui Google Scholar maupun IEEE Xplore. R2, mahasiswa IF, mengalami kesulitan memahami paper teknis dan notasi matematis. Penjelasan AI yang diterimanya mencampurkan beberapa konsep dan menyertakan referensi yang tidak valid. R3, mahasiswa STI, mengalami kesulitan menemukan paper karena kata kunci sehari-hari tidak selalu sesuai dengan istilah akademik. R3 juga pernah menerima kutipan langsung beserta nomor halaman yang ternyata tidak ditemukan dalam PDF sumber.
+
+Temuan tersebut memperlihatkan bahwa masalah penggunaan AI bukan hanya terletak pada kemungkinan munculnya informasi yang salah. Ketiga responden sebenarnya telah melakukan pemeriksaan secara mandiri, tetapi pemeriksaan tersebut masih dilakukan secara spontan dan belum mengikuti prosedur yang konsisten. Kesulitan mereka juga muncul pada tahapan yang berbeda: R3 membutuhkan bantuan dalam menemukan sumber, R2 membutuhkan bantuan untuk memahami isi paper teknis, sedangkan R1 membutuhkan cara untuk membandingkan beberapa penelitian dan menyusun argumen yang saling terhubung.
+
+Dengan demikian, kebutuhan utama pengguna bukan sekadar anjuran untuk tidak mempercayai AI sepenuhnya, melainkan prosedur yang dapat diikuti dari tahap pencarian sampai penyusunan sintesis. Berdasarkan kebutuhan tersebut, Learning Path T02 menetapkan tujuan agar mahasiswa mampu menyusun matriks literatur dari minimal lima paper dan menghasilkan sintesis yang klaim utamanya dapat ditelusuri ke sumber asli. Mahasiswa juga diharapkan mampu memeriksa kembali referensi, kutipan, dan klaim yang dihasilkan AI.
+
+## 2. Mengapa cara biasa tidak cukup
+
+Terdapat dua pendekatan yang sering digunakan ketika mengerjakan penelitian literatur dengan bantuan AI. Pendekatan pertama adalah menyerahkan sebagian besar pekerjaan kepada AI, mulai dari pencarian sumber sampai penyusunan sintesis. Pendekatan ini dapat mempercepat pekerjaan, tetapi berisiko menghasilkan informasi yang tidak akurat apabila keluaran AI tidak diperiksa. Pendekatan kedua adalah membaca paper satu per satu secara manual tanpa kerangka perbandingan. Pendekatan ini memberikan kendali lebih besar kepada pembaca, tetapi dapat membuat hasil akhir hanya berupa kumpulan ringkasan yang belum menunjukkan hubungan antarpaper.
+
+Penelitian terdahulu memperlihatkan bahwa AI memang memiliki potensi untuk membantu proses penelitian literatur, tetapi penggunaannya tetap memiliki keterbatasan. Adel dan Alani (2025) membahas kemampuan ChatGPT dalam mendukung tinjauan literatur dan menunjukkan bahwa efisiensi yang diperoleh tidak selalu diikuti tingkat akurasi yang konsisten. Nguyen-Trung dkk. (2024) menjelaskan bahwa perangkat AI dapat membantu perumusan kata kunci dan penyaringan literatur, tetapi hasilnya masih dapat berubah dan mengandung kesalahan. Bolaños dkk. (2024) membahas peluang serta tantangan penggunaan AI dalam tinjauan literatur sistematis. Fabiano dkk. (2024) juga menempatkan AI sebagai alat pendukung beberapa tahapan tinjauan sistematis, seperti penyusunan strategi pencarian, penyaringan, ekstraksi informasi, dan peringkasan.
+
+Penelitian Asai dkk. (2026) memperkenalkan OpenScholar, sistem berbasis *retrieval-augmented language model* yang mengambil informasi dari kumpulan paper ilmiah dan menghasilkan jawaban dengan dukungan sitasi. Penelitian tersebut memperlihatkan potensi pendekatan berbasis pengambilan sumber untuk meningkatkan kualitas sintesis literatur. Namun, keberadaan sitasi tetap tidak menghilangkan kebutuhan untuk memeriksa sumber dan kesesuaian klaim secara langsung.
+
+Pengujian artefak dalam Tema 02 juga memperlihatkan bahwa kesalahan AI dapat muncul dalam detail yang sulit dikenali. Pada pengujian P-R01 oleh Tim 03, ditemukan ketidaksesuaian antara jumlah peserta yang disebutkan AI dan jumlah peserta pada analisis EEG dalam paper Yan dkk. (2024). Keluaran AI mengaitkan informasi analisis dengan jumlah peserta yang direkrut, sedangkan analisis EEG yang diperiksa menggunakan jumlah data yang berbeda. Temuan tersebut menunjukkan pentingnya memeriksa angka dan konteks analisis langsung pada paper, bukan hanya mengandalkan ringkasan AI.
+
+Pada pengujian P-R02 versi v0.2 oleh Tim 04, ditemukan satu kalimat sintesis yang menyatukan konstruk dari penelitian Xie dkk. (2023) dan Wang dkk. (2026) dengan label yang sama, padahal keduanya telah dibedakan dalam matriks literatur. Aturan penggunaan bukti kemudian diperketat pada versi v0.3 dan dilakukan pengujian ulang. Kedua contoh tersebut menunjukkan bahwa kesalahan AI tidak selalu berbentuk referensi fiktif. Kesalahan juga dapat berupa perubahan angka, pencampuran konsep, atau penyederhanaan hubungan antartemuan.
+
+## 3. Artefak sebagai solusi: tujuh artefak dalam satu alur
+
+Learning Path T02 mengintegrasikan tujuh artefak dari Tim 03 dan Tim 04 menjadi satu alur pembelajaran. Setiap artefak memiliki fungsi yang saling melengkapi dan menjawab kebutuhan yang ditemukan melalui wawancara.
+
+| Urutan | Artefak | Tim | Kebutuhan yang dijawab |
+|---|---|---|---|
+| 1 | K-R01 — Struktur paper dan pembacaan kritis | 03 | Membantu memahami struktur dan isi paper teknis, terutama bagi pengguna yang mengalami kesulitan memahami konsep (R2). |
+| 2 | K-R02 — Strategi penelusuran dan validasi sumber | 04 | Membantu menemukan kata kunci akademik dan memeriksa keabsahan sumber (R3 dan R1). |
+| 3 | S-R01 — Membaca dan meringkas paper berbantuan AI | 03 | Membantu membaca dan memeriksa ringkasan AI terhadap isi paper asli (R2 dan R3). |
+| 4 | S-R02 — Matriks literatur dan identifikasi *research gap* | 04 | Membantu membandingkan temuan, metode, keterbatasan, dan celah penelitian dari beberapa paper (R1). |
+| 5 | P-R01 — Critical Paper Reader | 03 | Membantu menggunakan AI untuk membaca satu paper dengan instruksi dan pemeriksaan yang terarah. |
+| 6 | P-R02 — Literature Comparison and Synthesis | 04 | Membantu menyusun sintesis lintas paper tanpa mencampurkan konstruk atau menyamaratakan temuan (R1 dan R2). |
+| 7 | C-R01 — Studi kasus sepuluh paper | 03 dan 04 | Menjadi latihan integratif untuk menerapkan seluruh tahapan penelitian literatur. |
+
+Alur pembelajaran disusun menggunakan tahapan PUDAL. **Perceive** mengajak pengguna mengenali masalah dan risiko keluaran AI yang belum diverifikasi. **Understand** membantu pengguna memahami struktur paper serta cara menelusuri dan memvalidasi sumber melalui K-R01 dan K-R02. **Decide** mengarahkan pengguna untuk menentukan strategi penggunaan AI yang sesuai, yaitu menggunakan AI sebagai pendukung dengan pemeriksaan manusia, bukan menyerahkan seluruh proses kepadanya. **Act** mengajak pengguna menerapkan strategi tersebut melalui kegiatan membaca, meringkas, menyusun matriks, dan menyintesis dengan S-R01, S-R02, P-R01, serta P-R02. **Learn** mengajak pengguna mengevaluasi hasil, mencatat kesalahan AI, membandingkan klaim dengan sumber, dan memperbaiki proses yang digunakan.
+
+Studi kasus C-R01 menjadi penerapan integratif dari alur tersebut. Kontribusi Tim 04 adalah menggabungkan lima paper metodologis mengenai penggunaan AI dalam penelitian literatur sebagai Kelompok B, berdampingan dengan lima paper Tim 03 mengenai video pendek dan atensi mahasiswa sebagai Kelompok A.
+
+Kelompok A digunakan sebagai objek latihan analisis. Paper-paper tersebut memiliki pendekatan dan rancangan penelitian yang beragam, sehingga pengguna dapat mempelajari bahwa hubungan antara dua variabel tidak otomatis membuktikan hubungan sebab-akibat. Kelompok B digunakan untuk memberikan landasan metodologis mengenai peluang dan keterbatasan AI dalam pencarian, pembacaan, serta sintesis literatur. Dengan demikian, pengguna tidak hanya mempelajari topik penelitian, tetapi juga mengevaluasi alat yang digunakan untuk mempelajari topik tersebut.
+
+Tiga bentuk kecerdasan dalam pendekatan Triune memiliki peran yang berbeda. **Kecerdasan individu** terlihat ketika pengguna membaca paper, memeriksa sumber, dan mengambil keputusan mengenai klaim yang layak digunakan. **Kecerdasan kolektif** terlihat melalui kolaborasi Tim 03 dan Tim 04 dalam menyusun tujuh artefak, serta pemanfaatan masukan dari pengguna di luar kedua tim. **Kecerdasan artifisial** digunakan untuk membantu menjelaskan, mengorganisasi, dan membandingkan informasi, tetapi hasilnya tetap berada di bawah pemeriksaan dan keputusan manusia.
+
+### Bukti pengembangan dan pengujian
+
+Beberapa artefak pendukung telah memiliki bukti pengujian dengan cakupan yang berbeda.
+
+- **K-R01:** Materi diuji kepada dua pengguna eksternal untuk melihat keterpahaman struktur paper dan pembacaan kritis.
+- **P-R01:** Pengujian dan evaluasi independen dilakukan oleh anggota Tim 03, termasuk pemeriksaan terhadap hasil pembacaan AI dan perbandingan dengan baseline.
+- **S-R02:** Artefak diuji kepada dua mahasiswa dari Tim 05 dan Tim 09. Masukan mereka menunjukkan perlunya meminta bagian *limitations* secara eksplisit, membedakan *knowledge void* dan *methodological gap*, serta memberikan contoh kalimat *research gap*. Prompt dan materi kemudian diperbaiki berdasarkan masukan tersebut.
+- **P-R02:** Dilakukan enam pengujian AI terpisah, yaitu tiga pengujian baseline dan tiga pengujian menggunakan P-R02 pada lima paper C-R01. Pengujian menemukan pencampuran konstruk pada versi v0.2. Aturan bukti kemudian diperketat pada v0.3 dan diuji ulang.
+
+Bukti tersebut menunjukkan bahwa artefak pendukung telah memperoleh pemeriksaan melalui beberapa pendekatan. Namun, pengujian pada masing-masing artefak tidak dapat dianggap sebagai pengujian Learning Path secara utuh. Wawancara R1–R3 digunakan untuk mengidentifikasi kebutuhan pengguna, bukan untuk mengukur keberhasilan Learning Path. Demikian pula, enam pengujian P-R02 merupakan pengujian AI, bukan pengujian pengguna manusia terhadap keseluruhan alur pembelajaran.
+
+### Batasan dan etika
+
+Learning Path ini merupakan panduan pembelajaran dasar hingga menengah dan tidak dimaksudkan untuk menjadikan pengguna sebagai peneliti ahli secara langsung. Sepuluh paper dalam C-R01 digunakan sebagai bahan latihan integrasi, bukan sebagai tinjauan sistematis yang mewakili seluruh penelitian mengenai video pendek, atensi, atau AI untuk penelitian literatur.
+
+Keluaran AI juga dapat berubah berdasarkan model, versi, instruksi, dan sumber yang digunakan. Oleh karena itu, hasil pengujian hanya berlaku untuk kondisi pengujian yang didokumentasikan dan tidak menjamin keluaran yang sama pada penggunaan berikutnya. Wawancara menggunakan kode anonim untuk melindungi identitas responden. PDF berhak cipta tidak diunggah ke repositori; identitas paper ditunjukkan melalui informasi bibliografis dan DOI.
+
+## 4. Mulai dalam 30 menit
+
+Pengguna dapat mencoba prinsip Learning Path melalui aktivitas singkat berikut.
+
+1. **5 menit — Menghasilkan jawaban awal.** Tanyakan kepada AI: *"Apakah penggunaan video pendek berhubungan dengan atensi mahasiswa? Jelaskan secara singkat dan sertakan sumber ilmiah yang mendukung jawabanmu."* Simpan jawaban awal tanpa mengubahnya.
+2. **10 menit — Memvalidasi sumber.** Gunakan langkah K-R02 untuk memeriksa setiap sumber yang disebutkan AI. Buka DOI atau halaman penerbit, lalu cocokkan judul, nama penulis, tahun terbit, dan informasi publikasinya.
+3. **10 menit — Membaca paper asli.** Buka paper Yan dkk. (2024) melalui [DOI artikel](https://doi.org/10.3389/fnhum.2024.1383913). Periksa rancangan penelitian, karakteristik peserta, dan hasil yang dilaporkan. Bandingkan informasi tersebut dengan jawaban AI. Perhatikan apakah AI mengubah hubungan yang ditemukan penelitian menjadi klaim sebab-akibat.
+4. **5 menit — Mencatat hasil pemeriksaan.** Catat satu klaim yang sesuai atau satu kesalahan dan penyederhanaan yang ditemukan. Setelah itu, lanjutkan pembelajaran melalui [Learning Path T02 — AI for Literature Research](https://github.com/keishaanazla-glitch/kipp-triune-academic-commons/blob/tim-04/02-04-01-c-r01-integrasi/learning-paths/02-literature-research.qmd).
+
+Apabila menemukan instruksi yang membingungkan atau bagian yang perlu diperbaiki, pengguna dapat menyampaikan masukan melalui Issue pada [repositori Triune](https://github.com/azral1962/kipp-triune-academic-commons/issues). Masukan tersebut dapat digunakan sebagai dasar pengembangan artefak berikutnya.
+
+## 5. Penutup dan refleksi integritas AI
+
+Learning Path T02 dikembangkan berdasarkan kebutuhan yang ditemukan melalui wawancara tiga mahasiswa, kemudian dihubungkan dengan tujuh artefak pembelajaran dan studi kasus C-R01. Hasil integrasi ini menunjukkan bahwa penggunaan AI dalam penelitian literatur membutuhkan lebih dari sekadar prompt yang baik. Pengguna perlu memiliki kemampuan untuk mencari sumber, membaca paper, membandingkan temuan, dan memeriksa setiap klaim yang dihasilkan AI.
+
+Pesan utama dari Learning Path ini adalah bahwa AI dapat mempercepat proses pencarian, pembacaan, dan perbandingan literatur, tetapi tanggung jawab atas ketepatan informasi tetap berada pada manusia yang menggunakannya. Ringkasan yang terdengar meyakinkan tidak dapat menggantikan pemeriksaan terhadap sumber asli.
+
+Sebagai Ketua Tim 04, saya mempelajari bahwa integrasi pekerjaan dua tim bukan sekadar menggabungkan dokumen atau membagi jumlah artefak. Setiap bagian perlu memiliki hubungan yang jelas dengan kebutuhan pengguna, tujuan pembelajaran, dan bukti yang mendukungnya. Proses penyusunan C-R01 juga memperlihatkan pentingnya membedakan wawancara nyata, pengujian AI, pengujian pengguna, dan skenario latihan. Bagian yang tidak memiliki bukti kegiatan tidak boleh ditampilkan seolah-olah telah dilakukan.
+
+Perbaikan yang perlu diterapkan pada pengembangan berikutnya adalah merencanakan pemeriksaan silang sumber lebih awal, menetapkan penanggung jawab validasi untuk setiap kelompok paper, serta menguji Learning Path sebagai satu alur utuh kepada pengguna di luar tim penyusun. Dengan demikian, evaluasi tidak hanya mengukur kualitas masing-masing artefak, tetapi juga memastikan bahwa keseluruhan alur benar-benar dapat diikuti dan dipahami oleh pengguna.
+
+## Daftar Pustaka
+
+Adel, A., & Alani, N. (2025). Can generative AI reliably synthesise literature? Exploring hallucination issues in ChatGPT. *AI & Society, 40*, 6799–6812. https://doi.org/10.1007/s00146-025-02406-7
+
+Asai, A., He, J., Shao, R., et al. (2026). Synthesizing scientific literature with retrieval-augmented language models. *Nature, 650*, 857–863. https://doi.org/10.1038/s41586-025-10072-4
+
+Bolaños, F., Salatino, A., Osborne, F., et al. (2024). Artificial intelligence for literature reviews: Opportunities and challenges. *Artificial Intelligence Review, 57*, 259. https://doi.org/10.1007/s10462-024-10902-3
+
+Fabiano, N., Gupta, A., Bhambra, N., Luu, B., Wong, S., Maaz, M., Fiedorowicz, J. G., Smith, A. L., & Solmi, M. (2024). How to optimize the systematic review process using AI tools. *JCPP Advances, 4*(2), e12234. https://doi.org/10.1002/jcv2.12234
+
+Luo, W., Zhao, X., Jiang, B., Fu, Q., & Zheng, J. (2025). Swiping disrupts switching: Preliminary evidence for reduced cue-based preparation following short-form video exposure. *Behavioral Sciences, 15*(8), 1070. https://doi.org/10.3390/bs15081070
+
+Nguyen-Trung, K., Saeri, A. K., & Kaufman, S. (2024). Applying ChatGPT and AI-powered tools to accelerate evidence reviews. *Human Behavior and Emerging Technologies, 2024*, 8815424. https://doi.org/10.1155/2024/8815424
+
+Qiu, Y., Liu, W., & Zhang, Z. (2026). Within-person associations between short-video dependence, attention-related cognitive errors, and academic burnout among Chinese female undergraduates: A three-wave RI-CLPM study. *Behavioral Sciences, 16*(11), 2195. https://doi.org/10.3390/bs16112195
+
+Wang, Z., Wang, M., & Song, X. (2026). A self regulatory model of short form video addiction and perceived attention control among Chinese undergraduates. *Discover Psychology, 6*, 328. https://doi.org/10.1007/s44202-026-00867-5
+
+Xie, J., Xu, X., Zhang, Y., Tan, Y., Wu, D., Shi, M., & Huang, H. (2023). The effect of short-form video addiction on undergraduates' academic procrastination: A moderated mediation model. *Frontiers in Psychology, 14*, 1298361. https://doi.org/10.3389/fpsyg.2023.1298361
+
+Yan, T., Su, C., Xue, W., Hu, Y., & Zhou, H. (2024). Mobile phone short video use negatively impacts attention functions: An EEG study. *Frontiers in Human Neuroscience, 18*, 1383913. https://doi.org/10.3389/fnhum.2024.1383913
+
+## Catatan Atribusi AI
+
+Claude (Anthropic) digunakan untuk membantu penyusunan kerangka dan pengembangan draf narasi paper. ChatGPT digunakan untuk membantu penyuntingan bahasa dan pemeriksaan konsistensi sebagian draf. Keluaran AI digunakan sebagai bahan awal, bukan sebagai sumber data wawancara, hasil pengujian, atau bukti review.
+
+Data wawancara berasal dari dokumentasi wawancara Tim 04. Informasi pengujian artefak berasal dari dokumentasi pengembangan K-R01, S-R02, P-R01, dan P-R02. Metadata referensi diperiksa melalui DOI dan halaman penerbit. Penulis melakukan pemilihan isi, penyesuaian narasi, integrasi kontribusi kedua tim, pemeriksaan kesesuaian klaim dengan bukti yang tersedia, serta penyuntingan akhir paper.
+
+## Pemetaan TAIDA
+
+| Tahap | Bagian paper | Isi kunci |
+|---|---|---|
+| Target | §1 Pendahuluan | Kemampuan menyusun matriks minimal lima paper dan sintesis dengan klaim yang dapat ditelusuri ke sumber asli. |
+| Attention | §1 Pendahuluan | Tiga wawancara mahasiswa menunjukkan masalah referensi tidak valid, penjelasan konsep yang tercampur, dan kutipan yang tidak sesuai sumber. |
+| Interest | §2 Mengapa cara biasa tidak cukup | Literatur mengenai AI untuk penelitian literatur serta contoh kesalahan yang ditemukan pada pengujian P-R01 dan P-R02. |
+| Desire | §3 Artefak sebagai solusi | Tujuh artefak dalam alur PUDAL, integrasi sepuluh paper pada C-R01, bukti pengujian artefak pendukung, dan batasan validasi. |
+| Action | §4 Mulai dalam 30 menit | Aktivitas awal untuk meminta jawaban AI, memvalidasi DOI, membaca paper asli, dan mencatat hasil pemeriksaan. |
