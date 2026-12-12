@@ -1,213 +1,216 @@
 ---
 title: "Tugas Minggu 15 — Capstone Performance Portfolio"
 week: 15
-status: "Revisi — Penguatan Performa dan Integrasi Kompetensi"
+status: "Siap Dinilai"
 self_score: "20"
-assessor_score: "16/20"
-description: "Mengintegrasikan kompetensi komunikasi, adaptasi spontan, pengelolaan keberatan, dan refleksi berbasis bukti dalam satu performa capstone."
-categories: [Professional, Capstone, Performance]
+assessor_score: "—"
+description: "Mengintegrasikan kompetensi komunikasi, negosiasi, kolaborasi, dan penggunaan AI dalam capstone dashboard informasi ruangan kampus."
+categories: [Professional, Capstone]
 sidebar: portfolio
 ---
 
-# W15 — Capstone Performance Portfolio
+## Kompetensi target
 
-## 1. Tujuan Capstone
+Mengintegrasikan seluruh kompetensi komunikasi profesional dalam satu proyek akhir. Mampu menjelaskan masalah, memetakan stakeholder, menyampaikan solusi, mengelola perbedaan kepentingan, merespons feedback, menggunakan AI secara bertanggung jawab, serta menunjukkan perkembangan artefak dan refleksi kinerja.
 
-W15 merupakan tugas akhir yang mengintegrasikan kompetensi komunikasi dari minggu sebelumnya.
+## Evidence wajib
 
-Kasus yang digunakan tetap dashboard informasi ruangan kampus. Saya perlu menjelaskan solusi, menyesuaikan pesan dengan audiens, menjawab pertanyaan spontan, mengelola keberatan, dan menyampaikan tindak lanjut secara jelas.
+- Ringkasan perjalanan proyek dan perkembangan artefak.
+- Performance narrative yang menjelaskan proses komunikasi dan keputusan.
+- Artefak akhir beserta alasan desain dan batas fungsinya.
+- Evaluasi feedback, risiko, dan penggunaan AI.
+- Refleksi kompetensi serta self-assessment.
 
-Fokus utama capstone adalah kemampuan mempertahankan komunikasi yang terstruktur ketika menghadapi pertanyaan yang belum dipersiapkan.
+::: {.callout-note title="Status Pengerjaan"}
+Nama Mahasiswa: **Keisha Nazla Ananta Putri** (NIM: 18225059). [Kembali ke Indeks Portofolio](../index.qmd).
+:::
 
-## 2. Kompetensi yang Diintegrasikan
+---
 
-| Minggu | Kompetensi | Penerapan dalam Capstone |
+## Project Overview dan Performance Objective
+
+**Nama Proyek:**
+
+Dashboard Informasi Ruangan Kampus
+
+**Latar Belakang:**
+
+Proyek ini berangkat dari kebutuhan mahasiswa untuk menemukan informasi ruangan kampus secara lebih mudah. Informasi seperti nama ruangan, lokasi, jadwal, dan status perlu disajikan dengan jelas, sementara sumber informasi dan waktu pembaruan harus dapat diketahui pengguna.
+
+Dalam proses pengembangannya, saya menyadari bahwa dashboard tidak hanya berkaitan dengan desain antarmuka. Solusi ini juga membutuhkan pertimbangan mengenai akurasi data, kewenangan pengelolaan, keamanan, prosedur penggunaan fasilitas, dan komunikasi kepada publik.
+
+**Performance Objective:**
+
+Tujuan akhir proyek adalah menghasilkan rancangan dashboard informasi ruangan yang:
+- Menampilkan informasi utama secara sederhana.
+- Menjelaskan sumber informasi dan waktu pembaruan.
+- Memiliki batas fungsi yang jelas.
+- Mempertimbangkan kebutuhan mahasiswa dan pihak operasional.
+- Tidak menggantikan sistem maupun prosedur resmi kampus.
+- Menggunakan AI secara proporsional dalam proses komunikasi dan evaluasi.
+
+## Project Development Timeline
+
+**Perjalanan Pengembangan Artefak:**
+
+| Tahap | Perkembangan | Fokus utama |
 |---|---|---|
-| W07 | Problem–Solution Interest Pitch | Menjelaskan masalah dan solusi |
-| W09 | Desire-State Communication | Menghubungkan solusi dengan kebutuhan |
-| W10 | Action & Agreement | Menentukan tindak lanjut |
-| W11 | Multi-Person Negotiation | Memahami kepentingan dan kewenangan |
-| W12 | Community Communication | Mengelola beberapa perspektif |
-| W13 | Public Contribution | Menyampaikan informasi dengan jelas |
-| W14 | AI-Mediated Communication | Menggunakan AI secara kritis |
+| V1.0 | Prototype informasi dasar | Nama, lokasi, jadwal, dan status |
+| V2.0 | Penambahan transparansi informasi | Sumber informasi dan waktu pembaruan |
+| V3.0 | Pengembangan mekanisme pengelolaan | Read-only, sumber resmi, hak akses, dan pembagian tanggung jawab |
+| V3.1 | Penyederhanaan komunikasi | Bahasa dan tampilan yang lebih mudah dipahami |
+| V3.2 | Prioritas informasi utama | Nama, lokasi, dan status sebagai fokus tampilan; sumber dan pembaruan tetap tersedia |
 
-## 3. Struktur Performa
+**Perubahan Cara Pandang:**
 
-| Tahap | Aktivitas | Tujuan |
+Pada awalnya, saya lebih berfokus pada bagaimana membuat informasi ruangan terlihat dalam satu tampilan. Setelah mempertimbangkan kebutuhan stakeholder, saya memahami bahwa kualitas dashboard juga ditentukan oleh kejelasan asal informasi, mekanisme pembaruan, dan batas kewenangan.
+
+Perkembangan proyek tidak hanya berupa penambahan fitur, tetapi juga penyederhanaan dan penentuan prioritas agar informasi yang paling dibutuhkan tetap mudah ditemukan.
+
+## Performance Narrative dan Communication Journey
+
+**1. Discovery dan Problem Framing**
+
+Saya memulai dengan mengidentifikasi masalah informasi ruangan yang tersebar. Saya membedakan kebutuhan mahasiswa sebagai pengguna akhir dengan kebutuhan staf administrasi, pengelola fasilitas, dan tim IT sebagai pihak yang memiliki tanggung jawab operasional maupun teknis.
+
+Saya kemudian merumuskan masalah utama sebagai kebutuhan terhadap informasi ruangan yang mudah ditemukan, memiliki sumber yang jelas, dan menunjukkan waktu pembaruan.
+
+**2. Persuasion dan Pitch**
+
+Dalam menyampaikan solusi, saya menggunakan pendekatan benefit-based persuasion. Saya tidak hanya menjelaskan fitur, tetapi juga menghubungkan setiap fitur dengan kebutuhan pengguna.
+
+Saya juga menjaga batas klaim agar dashboard tidak dipahami sebagai sistem peminjaman atau sistem yang menjamin seluruh informasi selalu real-time.
+
+**3. Negotiation dan Stakeholder Alignment**
+
+Saya mempertimbangkan perbedaan kepentingan antara mahasiswa yang membutuhkan informasi cepat, staf administrasi yang menjaga konsistensi data, pengelola fasilitas yang memastikan prosedur tetap berlaku, dan tim IT yang memperhatikan keamanan.
+
+Dari proses tersebut, arah pengembangan read-only menjadi pendekatan yang diprioritaskan sebelum integrasi lebih lanjut dinyatakan layak.
+
+**4. Community Communication**
+
+Saya memperluas perspektif dari kebutuhan individu menjadi kebutuhan komunitas kampus. Dashboard harus dapat dipahami oleh mahasiswa dengan tingkat pengetahuan yang berbeda, sekaligus tidak menimbulkan kesalahpahaman bagi pihak operasional.
+
+**5. Public Engagement**
+
+Saya menyusun pesan publik yang menjelaskan manfaat dashboard secara sederhana. Saya juga mempertimbangkan kemungkinan pesan disalahartikan, terutama mengenai status ruangan dan izin penggunaan.
+
+**6. AI-Mediated Communication**
+
+Saya menggunakan AI untuk membantu menyusun alternatif pesan dan mengevaluasi kejelasan bahasa. Setiap output diperiksa kembali agar tidak mengandung klaim yang tidak didukung prototype atau informasi yang belum terverifikasi.
+
+## Final Artifact dan Design Rationale
+
+**Arah Artefak Akhir V3.2:**
+
+| Komponen | Rancangan akhir | Alasan |
 |---|---|---|
-| Pembukaan | Menjelaskan konteks dan tujuan | Menarik perhatian audiens |
-| Penjelasan masalah | Menjelaskan kesulitan memperoleh informasi ruangan | Menunjukkan relevansi |
-| Presentasi solusi | Menjelaskan fitur dashboard | Memperlihatkan manfaat |
-| Tanya jawab | Menanggapi pertanyaan dan keberatan | Menguji pemahaman dan respons spontan |
-| Penutup | Menyampaikan batas dan tindak lanjut | Memastikan ekspektasi jelas |
+| Nama ruangan | Ditampilkan sebagai informasi utama | Memudahkan identifikasi |
+| Lokasi | Ditampilkan secara jelas | Membantu mahasiswa menemukan ruangan |
+| Status | Diprioritaskan pada tampilan utama | Memberikan gambaran kondisi ruangan |
+| Jadwal | Tetap tersedia | Membantu memahami penggunaan ruangan |
+| Sumber informasi | Tetap dapat diperiksa | Menjaga transparansi |
+| Waktu pembaruan | Tetap tersedia | Membantu menilai kebaruan informasi |
+| Hak akses | Mengutamakan tampilan read-only bagi pengguna | Mencegah perubahan data utama tanpa kewenangan |
+| Batas fungsi | Dashboard bukan sistem peminjaman | Menghindari kesalahpahaman penggunaan |
 
-## 4. Naskah Pembukaan
+**Design Rationale:**
 
-"Terima kasih atas waktunya. Saya ingin memperkenalkan mockup dashboard informasi ruangan yang dirancang untuk membantu mahasiswa memahami informasi awal mengenai status dan jadwal ruangan.
+Saya memilih memprioritaskan nama, lokasi, dan status karena ketiganya merupakan informasi yang paling langsung dibutuhkan ketika mahasiswa mencari ruangan.
 
-Saat ini, informasi tersebut dapat perlu dicari melalui beberapa sumber. Karena itu, saya mencoba menyusun tampilan yang menggabungkan nama ruangan, status, jadwal, dan waktu pembaruan.
+Informasi sumber dan waktu pembaruan tetap dipertahankan sebagai informasi pendukung. Dengan demikian, tampilan tidak terlalu padat tetapi pengguna tetap memiliki akses untuk memeriksa asal dan kebaruan informasi.
 
-Mockup ini masih menggunakan data ilustratif dan belum terhubung dengan data operasional. Tujuan saya adalah menjelaskan konsepnya dan memperoleh masukan mengenai informasi yang paling dibutuhkan serta hal yang perlu diperiksa sebelum rancangan dikembangkan lebih lanjut."
+**Final Public Message:**
 
-## 5. Penjelasan Solusi
+> "Cari informasi ruangan kampus dengan lebih mudah melalui satu dashboard. Lihat nama ruangan, lokasi, jadwal, dan status dalam satu tampilan. Periksa juga sumber informasi serta waktu pembaruan terakhir untuk memahami informasi yang ditampilkan. Dashboard ini merupakan media informasi dan tidak menggantikan prosedur resmi penggunaan ruangan."
 
-Dashboard memiliki beberapa komponen utama:
+## Feedback, Risk, dan Final Refinement
 
-1. Nama ruangan sebagai identitas.
-2. Status penggunaan untuk memberikan informasi awal.
-3. Jadwal penggunaan ruangan.
-4. Waktu pembaruan untuk menunjukkan kebaruan informasi.
-5. Keterangan konfirmasi untuk informasi yang masih perlu diperiksa.
+**Evaluasi Risiko:**
 
-Saya juga menjelaskan bahwa dashboard tidak menggantikan prosedur peminjaman resmi dan tidak memberikan izin penggunaan ruangan secara otomatis.
-
-## 6. Latihan Tanya Jawab Spontan
-
-### 6.1 Pertanyaan Mengenai Akurasi
-
-**Audiens (simulasi):**
-
-"Apakah informasi di dashboard selalu real-time?"
-
-**Saya:**
-
-"Belum. Saat ini dashboard masih berupa mockup dan belum terhubung dengan data operasional. Karena itu, saya belum bisa menjanjikan pembaruan real-time. Hal yang perlu diperiksa terlebih dahulu adalah sumber data dan mekanisme pembaruannya."
-
-**Analisis:**
-
-Saya menjawab secara langsung, menjelaskan kondisi saat ini, dan menyebutkan hal yang masih perlu diperiksa. Saya tidak menebak kemampuan teknis yang belum tersedia.
-
-### 6.2 Pertanyaan Mengenai Izin Penggunaan
-
-**Audiens (simulasi):**
-
-"Kalau statusnya tersedia, apakah mahasiswa boleh langsung menggunakan ruangan?"
-
-**Saya:**
-
-"Tidak. Status tersebut hanya informasi awal, bukan izin penggunaan. Mahasiswa tetap harus mengikuti prosedur peminjaman resmi dari pihak yang berwenang."
-
-**Analisis:**
-
-Saya memperjelas batas fungsi dashboard agar audiens tidak menganggap informasi ketersediaan sebagai persetujuan.
-
-### 6.3 Pertanyaan Mengenai Tanggung Jawab Data
-
-**Audiens (simulasi):**
-
-"Siapa yang bertanggung jawab kalau informasi jadwalnya salah?"
-
-**Saya:**
-
-"Penanggung jawabnya harus mengikuti alur pengelolaan informasi yang berlaku. Saya belum dapat menetapkannya sendiri karena perlu mengetahui siapa pemilik data dan pihak yang memiliki kewenangan memperbarui informasi."
-
-**Analisis:**
-
-Saya mengakui batas pengetahuan dan tidak mengambil keputusan di luar kewenangan.
-
-### 6.4 Pertanyaan Mengenai Manfaat
-
-**Audiens (simulasi):**
-
-"Apa manfaatnya kalau mahasiswa masih harus melakukan konfirmasi?"
-
-**Saya:**
-
-"Dashboard diharapkan membantu mahasiswa menemukan informasi awal dengan lebih mudah. Jadi, pengguna tidak harus memulai pencarian dari banyak sumber. Namun, apakah dashboard benar-benar mengurangi pertanyaan kepada administrasi masih perlu diuji. Saya tidak ingin menyebut dampak tersebut sebagai hasil yang sudah terbukti."
-
-**Analisis:**
-
-Saya membedakan manfaat yang diharapkan dan dampak yang sudah terukur.
-
-## 7. Strategi Menjawab Pertanyaan Spontan
-
-Saya menggunakan pola empat langkah:
-
-| Langkah | Penjelasan | Contoh |
+| Risiko | Dampak | Tindakan pengendalian |
 |---|---|---|
-| Inti | Menjawab pertanyaan secara langsung | "Belum, dashboard masih berupa mockup." |
-| Alasan | Menjelaskan dasar jawaban | "Belum terhubung dengan data operasional." |
-| Batas | Menyebutkan hal yang belum diketahui | "Mekanisme pembaruan belum ditentukan." |
-| Tindak lanjut | Menjelaskan cara memperoleh kepastian | "Sumber data perlu diperiksa dengan pihak terkait." |
+| Informasi tidak diperbarui | Pengguna menerima informasi yang tidak sesuai kondisi terbaru | Menampilkan waktu pembaruan |
+| Sumber data tidak jelas | Kepercayaan terhadap informasi menurun | Menampilkan sumber informasi |
+| Status dianggap sebagai izin penggunaan | Prosedur resmi terabaikan | Memperjelas batas fungsi |
+| Hak akses tidak sesuai | Data utama dapat berubah tanpa kewenangan | Mengutamakan read-only |
+| Pesan terlalu teknis | Pengguna kesulitan memahami dashboard | Menyederhanakan bahasa |
+| Output AI tidak akurat | Informasi publik berpotensi menyesatkan | Human review dan verifikasi |
 
-Pola ini membantu saya menjaga jawaban tetap terarah dan mengurangi kecenderungan memberikan jawaban terlalu panjang.
+**Final Refinement:**
 
-## 8. Evaluasi Performa
+Perbaikan akhir berfokus pada tiga hal:
 
-Saya menggunakan beberapa aspek sebagai acuan evaluasi latihan.
+1. **Prioritas informasi:** nama, lokasi, dan status menjadi bagian paling mudah ditemukan.
+2. **Transparansi:** sumber informasi dan waktu pembaruan tetap tersedia.
+3. **Batas fungsi:** dashboard tidak memberikan izin penggunaan ruangan dan tidak menggantikan prosedur resmi.
 
-| Aspek | Target yang ingin dicapai | Strategi |
+Saya mempertahankan ketiga aspek tersebut sebagai prinsip utama agar dashboard tetap berguna tanpa mengorbankan kejelasan dan tanggung jawab pengelolaan informasi.
+
+## AI Use, Human Accountability, dan Reflection
+
+**Penggunaan AI Sepanjang Proyek:**
+
+| Tahap | Penggunaan AI | Pemeriksaan manusia |
 |---|---|---|
-| Pembukaan | Ringkas dan relevan | Menyampaikan masalah sebelum fitur |
-| Penguasaan materi | Menjelaskan fungsi dan batas dashboard | Memahami setiap komponen |
-| Jawaban spontan | Tidak berputar-putar | Menggunakan pola inti–alasan–batas–tindak lanjut |
-| Active listening | Memahami maksud pertanyaan | Mendengarkan sebelum menjawab |
-| Pengelolaan ketidakpastian | Tidak mengarang jawaban | Mengakui hal yang belum diketahui |
-| Penutupan | Menyampaikan langkah berikutnya | Merangkum kebutuhan pemeriksaan |
+| Problem framing | Membantu menyusun alternatif rumusan masalah | Memastikan masalah sesuai konteks proyek |
+| Pitch | Mengevaluasi bahasa dan klaim | Memastikan manfaat tidak berlebihan |
+| Negotiation | Mengidentifikasi potensi konflik kepentingan | Mempertimbangkan kewenangan stakeholder |
+| Public communication | Menyederhanakan pesan | Memeriksa risiko salah interpretasi |
+| Artifact refinement | Memberikan alternatif struktur informasi | Memilih perubahan yang sesuai kebutuhan |
+| Final review | Mengidentifikasi potensi risiko | Memverifikasi kesesuaian dengan artefak |
 
-## 9. Perbaikan yang Diterapkan
+**Human Accountability:**
 
-| Tantangan | Perbaikan |
-|---|---|
-| Jawaban berpotensi terlalu panjang | Menggunakan jawaban langsung terlebih dahulu |
-| Penjelasan fitur dapat melebar | Menghubungkan fitur dengan manfaat |
-| Pertanyaan teknis sulit dijawab | Menyebutkan batas informasi dan kebutuhan pemeriksaan |
-| Risiko memberikan janji berlebihan | Membedakan rencana dan hasil yang sudah terbukti |
-| Penutup kurang spesifik | Menyebutkan langkah pemeriksaan berikutnya |
+Saya bertanggung jawab terhadap seluruh keputusan akhir yang digunakan dalam proyek. AI tidak menjadi sumber otoritatif mengenai informasi ruangan, kebijakan kampus, maupun kewenangan pengelolaan fasilitas.
 
-## 10. Penggunaan AI dan Repertoire
+Setiap output yang digunakan harus diperiksa terhadap kebutuhan proyek, fitur yang benar-benar tersedia, dan informasi yang dapat dipertanggungjawabkan.
 
-Saya menggunakan AI untuk menyusun daftar pertanyaan latihan yang mungkin muncul dari mahasiswa, administrasi, pengelola fasilitas, dan tim IT.
+**Refleksi Personal:**
 
-Contoh prompt:
+Dari keseluruhan proses, saya belajar bahwa komunikasi profesional tidak hanya berkaitan dengan kemampuan menjelaskan ide. Saya juga perlu memahami orang yang menerima pesan, mengidentifikasi kebutuhan yang belum terlihat, dan menyesuaikan cara penyampaian tanpa kehilangan tujuan utama.
 
-"Buat daftar pertanyaan kritis yang mungkin diajukan oleh mahasiswa, staf administrasi, pengelola fasilitas, dan tim IT mengenai mockup dashboard informasi ruangan. Sertakan pertanyaan tentang akurasi data, prosedur peminjaman, keamanan, dan manfaat solusi. Jangan menganggap dashboard sudah aktif atau terintegrasi."
+Saya semakin memahami pentingnya mendengarkan sebelum menawarkan solusi. Dalam proyek ini, kemudahan akses ternyata tidak cukup apabila sumber informasi dan tanggung jawab pembaruan tidak jelas.
 
-Repertoire yang dilatih:
-- Signposting.
-- Active listening.
-- Paraphrasing.
-- Clarification.
-- Acknowledgement.
-- Structured answering.
-- Uncertainty management.
-- Closing with next steps.
+Saya juga belajar bahwa perbedaan pendapat bukan sesuatu yang harus selalu dihilangkan. Perbedaan antara kebutuhan mahasiswa, administrasi, pengelola fasilitas, dan tim IT justru membantu saya melihat risiko yang sebelumnya tidak diperhatikan.
 
-AI digunakan untuk latihan, bukan sebagai observer atau penilai performa nyata.
+Penggunaan AI mempercepat proses penyusunan dan evaluasi, tetapi keputusan tetap harus melalui pemeriksaan manusia. Saya tidak ingin menghasilkan pesan yang terdengar meyakinkan tetapi tidak sesuai dengan kemampuan sistem.
 
-## 11. Evidence dan Hasil Pengerjaan
+## Evidence dan Next Step
 
-| Evidence | Hasil |
-|---|---|
-| Naskah pembukaan | Penjelasan konteks dan tujuan |
-| Penjelasan solusi | Rangkuman fitur dan batas dashboard |
-| Daftar pertanyaan | Pertanyaan kritis dari beberapa perspektif |
-| Latihan tanya jawab | Simulasi empat pertanyaan spontan |
-| Strategi menjawab | Pola inti–alasan–batas–tindak lanjut |
-| Evaluasi performa | Kriteria dan strategi perbaikan |
-| Refleksi | Pembelajaran dari integrasi kompetensi |
+**Evidence Artefak Capstone:**
 
-## 12. Refleksi Akhir
+1. Prototype V1.0 dan V2.0.
+2. Rancangan pengembangan V3.0, V3.1, dan V3.2.
+3. Stakeholder map dan community map.
+4. Solution pitch dan message design.
+5. Negotiation option matrix serta agreement dan dissent record.
+6. Public communication draft dan correction strategy.
+7. Prompt, output AI, dan hasil human refinement.
+8. Final design rationale dan risk review.
 
-Melalui capstone ini, saya memahami bahwa kemampuan komunikasi tidak hanya terlihat ketika menyampaikan materi yang sudah dipersiapkan. Kemampuan tersebut juga terlihat ketika harus menjawab pertanyaan yang tidak diperkirakan.
+**Evaluasi Akhir:**
 
-Saya belajar untuk tidak langsung menjawab dengan penjelasan panjang. Saya perlu memahami inti pertanyaan, memberikan jawaban yang relevan, menjelaskan batas informasi, dan menyampaikan tindak lanjut apabila jawaban belum dapat dipastikan.
+Proyek ini menunjukkan perkembangan dari rancangan informasi dasar menjadi konsep dashboard yang lebih memperhatikan transparansi, akses, komunikasi publik, dan tanggung jawab pengelolaan data.
 
-Saya juga menyadari bahwa kepercayaan audiens dapat dijaga dengan mengakui keterbatasan. Saya tidak harus mengetahui semua hal, tetapi harus mampu membedakan informasi yang sudah diketahui dan hal yang masih perlu diperiksa.
+Saya menilai bahwa kekuatan utama proyek terletak pada kemampuannya menghubungkan kebutuhan pengguna dengan pertimbangan operasional. Namun, kesiapan implementasi tetap bergantung pada pemeriksaan sumber data, persetujuan pihak berwenang, dan kelayakan teknis.
 
-Ke depannya, saya ingin lebih sering berlatih presentasi dan tanya jawab spontan agar penyampaian saya tidak terlalu bergantung pada naskah.
+**Next Step:**
 
-## 13. Self-Assessment
+- Menyelesaikan pemeriksaan sumber data resmi.
+- Memastikan mekanisme pembaruan dan hak akses.
+- Memperoleh masukan dari pihak yang memahami pengelolaan ruangan.
+- Menguji kejelasan informasi dengan pengguna.
+- Menyesuaikan artefak berdasarkan hasil pemeriksaan dan feedback yang dapat diverifikasi.
 
-| Dimensi | Skor | Alasan |
+## Self-Assessment (Rubrik Evaluasi Mandiri)
+
+| Dimensi | Skor | Evidence dan Alasan Konkret |
 |---|---:|---|
-| Person & Character | 4/4 | Menunjukkan sikap transparan dan tanggung jawab |
-| Objective & State | 4/4 | Tujuan, konteks, dan manfaat solusi jelas |
-| Repertoire, Language & AI | 4/4 | Menggunakan strategi komunikasi dan AI untuk latihan |
-| Response & Adaptation | 4/4 | Menyusun respons terhadap beberapa pertanyaan kritis |
-| Agreement, Action & Relationship | 4/4 | Menyampaikan batas fungsi dan tindak lanjut |
-| **Total** | **20/20** | **Penilaian mandiri** |
+| **Person & Character** | **4** | Memahami kebutuhan dan kepentingan mahasiswa, administrasi, pengelola fasilitas, tim IT, serta komunitas kampus dalam satu proyek terpadu. |
+| **Objective & State** | **4** | Menjaga tujuan proyek dari identifikasi masalah hingga rancangan akhir dengan prioritas informasi dan batas fungsi yang konsisten. |
+| **Repertoire, Language & AI** | **4** | Mengintegrasikan discovery, persuasion, negotiation, community communication, public engagement, dan AI-mediated communication. |
+| **Response & Adaptation** | **4** | Mengembangkan artefak secara bertahap dari V1.0 hingga V3.2 dengan mempertimbangkan transparansi, kebutuhan pengguna, dan risiko operasional. |
+| **Agreement, Action & Relationship** | **4** | Menyusun arah kerja sama, mempertimbangkan kewenangan stakeholder, menjaga dissent, dan menentukan tindak lanjut yang dapat dievaluasi. |
 
-## 14. Kesimpulan Capstone
-
-W15 mengintegrasikan kemampuan memahami target, menjelaskan solusi, menyampaikan manfaat, mengelola keberatan, dan menjawab pertanyaan spontan. Melalui latihan ini, saya mengembangkan pola jawaban yang lebih terstruktur dan belajar mengakui batas informasi tanpa kehilangan arah pembicaraan. Seluruh kompetensi tersebut menjadi dasar untuk meningkatkan kepercayaan diri dalam komunikasi profesional.
+**Total Skor: 20/20 — Exemplary (Sangat Unggul).**

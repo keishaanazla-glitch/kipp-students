@@ -1,193 +1,283 @@
 ---
-title: "Tugas Minggu 11 — Multi-Person Negotiation Challenge"
+title: "Tugas Minggu 11 — Multi-Person Negotiation"
 week: 11
-status: "Revisi — Penguatan Negosiasi Multi-Pihak"
+status: "Siap Dinilai"
 self_score: "20"
-assessor_score: "15/20"
-description: "Menyelaraskan kepentingan beberapa pihak, mengelola perbedaan prioritas, dan merumuskan kesepakatan yang memiliki pemilik tindakan serta batas kewenangan."
-categories: [Professional, Negotiation, Agreement]
+assessor_score: "—"
+description: "Membangun kesepakatan lintas stakeholder melalui negosiasi kepentingan, kewenangan, dan trade-off."
+categories: [Professional, Negotiation]
 sidebar: portfolio
 ---
 
-# W11 — Multi-Person Negotiation Challenge
+## Kompetensi target
 
-## 1. Kompetensi Target
+Mengelola negosiasi yang melibatkan beberapa stakeholder dengan kepentingan, kebutuhan, dan kewenangan berbeda. Mampu mengidentifikasi common ground, menyusun beberapa opsi solusi, mengelola perbedaan pendapat, serta membangun kesepakatan yang realistis tanpa mengabaikan kepentingan pihak lain.
 
-Pada minggu ini, saya berlatih melakukan negosiasi yang melibatkan beberapa pihak dengan kebutuhan dan prioritas berbeda. Saya ingin memahami bahwa setiap pihak memiliki kepentingan dan kewenangan yang tidak selalu sama.
+## Evidence wajib
 
-Kompetensi yang dikembangkan:
-- Mengidentifikasi kepentingan setiap pihak.
-- Memahami perbedaan posisi dan kebutuhan.
-- Menyampaikan alternatif beserta konsekuensinya.
-- Menanggapi keberatan dengan klarifikasi.
-- Menyusun kesepakatan yang realistis.
-- Membagi tanggung jawab dan batas kewenangan.
-- Mengubah rencana berdasarkan hasil pembahasan.
+- Stakeholder map yang mencakup posisi, kepentingan, constraint, kewenangan, dan state setiap pihak.
+- Percakapan negosiasi yang memperlihatkan perbedaan kepentingan, pertanyaan klarifikasi, dan respons terhadap keberatan.
+- Beberapa opsi solusi beserta trade-off, agreement, dan dissent.
+- Relationship review, penggunaan AI, serta self-assessment.
 
-## 2. Konteks dan Hubungan dengan Minggu Sebelumnya
+::: {.callout-note title="Status Pengerjaan"}
+Nama Mahasiswa: **Keisha Nazla Ananta Putri** (NIM: 18225059). [Kembali ke Indeks Portofolio](../index.qmd).
+:::
 
-Kasus yang digunakan tetap dashboard informasi ketersediaan ruangan kampus.
+---
 
-Pada W07, saya menyusun pitch dan mengubah rancangan dashboard agar hanya berfungsi sebagai media informasi. Pada W09, saya mengidentifikasi kondisi ideal yang diharapkan pengguna. Pada W10, saya menyusun alternatif tindakan, pembagian tanggung jawab, dan rencana uji coba.
+## Stakeholder dan Multi-State Map
 
-Tantangan pada W11 adalah menyelaraskan kepentingan mahasiswa, staf administrasi, pengelola fasilitas, dan tim IT sebelum menentukan langkah berikutnya.
+**Konteks Negosiasi:**
 
-## 3. Peta Kepentingan dan Kewenangan
+Pada W07, saya mengembangkan dashboard informasi ruangan kampus dari V1.0 menjadi V2.0. Perubahan tersebut menambahkan sumber informasi dan waktu pembaruan terakhir agar pengguna dapat mengetahui asal serta kebaruan informasi.
 
-| Pihak | Kepentingan | Kekhawatiran | Batas kewenangan |
+Namun, pengembangan V3.0 membutuhkan pertimbangan yang lebih luas. Dashboard tidak hanya harus mudah digunakan mahasiswa, tetapi juga harus sesuai dengan proses administrasi, prosedur pengelolaan fasilitas, dan ketentuan teknis dari tim IT.
+
+Saya mengidentifikasi lima pihak yang memiliki kepentingan berbeda dalam pengembangan dashboard.
+
+| Person | Position | Interest / Constraint | Authority | State |
+|---|---|---|---|---|
+| Keisha (pengusul) | Pengembang konsep dashboard | Menghasilkan informasi yang mudah dipahami dan berguna bagi mahasiswa | Mengusulkan rancangan dan mengintegrasikan masukan | Desire |
+| Perwakilan mahasiswa | Pengguna akhir | Membutuhkan informasi ruangan yang mudah diakses dan cukup terbaru | Memberikan masukan kebutuhan pengguna | Desire |
+| Staf administrasi | Pengelola informasi ruangan | Menjaga akurasi data dan menghindari pekerjaan input ganda | Memahami sumber informasi dan proses pembaruan administratif | Interest |
+| Pengelola fasilitas | Pihak yang bertanggung jawab terhadap penggunaan ruangan | Memastikan informasi tidak disalahartikan sebagai izin penggunaan ruangan | Menentukan ketentuan operasional penggunaan fasilitas | Interest |
+| Tim IT | Pihak teknis | Keamanan, integrasi, hak akses, dan konsistensi sumber data | Memberikan pertimbangan dan persetujuan teknis sesuai kewenangannya | Attention |
+
+**Perbedaan Kepentingan:**
+
+Perbedaan utama bukan terletak pada apakah dashboard dibutuhkan atau tidak, melainkan bagaimana dashboard dapat dikembangkan tanpa menimbulkan beban kerja tambahan dan risiko informasi yang tidak akurat.
+
+- Mahasiswa mengutamakan kemudahan dan kecepatan memperoleh informasi.
+- Staf administrasi mengutamakan kesesuaian informasi dengan sumber resmi.
+- Pengelola fasilitas mengutamakan kepatuhan terhadap prosedur penggunaan ruangan.
+- Tim IT mengutamakan keamanan dan menghindari duplikasi sistem.
+- Saya perlu menyeimbangkan kebutuhan tersebut agar rancangan yang dihasilkan dapat diterima oleh berbagai pihak.
+
+**Common Ground:**
+
+Seluruh kepentingan dapat dipertemukan melalui tujuan bersama, yaitu menyediakan informasi ruangan yang lebih mudah diakses tanpa membuat sumber data menjadi tidak konsisten, menambah pekerjaan administratif yang tidak perlu, atau mengubah prosedur resmi penggunaan ruangan.
+
+---
+
+## Negotiation Evidence
+
+**Pembukaan Negosiasi:**
+
+Saya membuka pembahasan dengan menjelaskan perkembangan dashboard dari V2.0 dan tujuan pengembangan V3.0.
+
+> **Keisha:** "Pada versi sebelumnya, saya sudah menambahkan sumber informasi dan waktu pembaruan terakhir supaya mahasiswa bisa mengetahui dari mana informasi berasal dan kapan terakhir diperbarui. Untuk pengembangan berikutnya, saya ingin memastikan mekanisme datanya sesuai dengan proses yang sudah berjalan. Saya tidak ingin dashboard justru membuat administrasi harus menginput informasi yang sama dua kali."
+>
+> **Staf Administrasi:** "Itu justru yang perlu diperhatikan. Kalau kami sudah punya sumber data resmi, jangan sampai dashboard dibuat sebagai tempat input baru. Nanti kalau ada perbedaan antara data administrasi dan dashboard, kami harus memeriksa dua tempat."
+>
+> **Keisha:** "Berarti concern utamanya bukan hanya tampilan informasi, tetapi juga konsistensi sumber data dan beban pembaruan. Kalau dashboard mengambil informasi dari sumber yang sudah digunakan, apakah hal tersebut lebih sesuai daripada meminta petugas mengisi dashboard secara terpisah?"
+>
+> **Staf Administrasi:** "Iya, selama sumber datanya jelas dan informasi yang muncul tidak berbeda dari data yang kami gunakan."
+
+Dari pembahasan tersebut, saya memahami bahwa penambahan fitur tidak boleh otomatis berarti penambahan pekerjaan administratif. Saya kemudian mengarahkan pembahasan pada kemungkinan penggunaan sumber informasi yang sudah tersedia.
+
+**Perbedaan Perspektif Tim IT:**
+
+> **Tim IT:** "Mengambil data dari sistem yang sudah ada juga tidak bisa langsung dilakukan. Harus diperiksa apakah sumber tersebut bisa diintegrasikan, siapa yang boleh mengaksesnya, dan bagaimana data ditampilkan. Kami tidak ingin muncul sistem kedua yang menyimpan informasi berbeda."
+>
+> **Keisha:** "Kalau integrasi langsung belum memungkinkan, apakah dashboard dapat menggunakan data yang disediakan oleh sumber resmi dalam bentuk read-only terlebih dahulu?"
+>
+> **Tim IT:** "Itu lebih aman untuk tahap awal. Tetapi tetap perlu diperiksa mekanisme pembaruan dan hak aksesnya. Jangan sampai pengguna dashboard dapat mengubah data utama."
+>
+> **Keisha:** "Berarti untuk tahap awal, dashboard cukup membaca informasi dari sumber yang disetujui, sedangkan perubahan data tetap dilakukan melalui prosedur yang sudah berlaku. Apakah pendekatan tersebut lebih sesuai dengan kebutuhan keamanan?"
+>
+> **Tim IT:** "Secara konsep lebih sesuai, tetapi implementasinya tetap perlu pemeriksaan teknis."
+
+Saya menyadari bahwa solusi yang dapat diterima secara operasional belum tentu langsung dapat diterapkan secara teknis. Karena itu, saya tidak memaksakan integrasi penuh sebagai syarat awal pengembangan.
+
+**Perspektif Pengelola Fasilitas:**
+
+> **Pengelola Fasilitas:** "Saya juga ingin memastikan bahwa mahasiswa tidak menganggap status tersedia di dashboard berarti mereka boleh langsung menggunakan ruangan. Ada prosedur penggunaan yang tetap harus diikuti."
+>
+> **Keisha:** "Saya setuju. Dashboard hanya memberikan informasi mengenai kondisi dan jadwal ruangan. Untuk peminjaman atau penggunaan, mahasiswa tetap harus mengikuti prosedur resmi."
+>
+> **Pengelola Fasilitas:** "Kalau begitu, keterangan tersebut perlu terlihat jelas, bukan hanya disimpan di halaman penjelasan."
+>
+> **Keisha:** "Saya akan memasukkan keterangan tersebut pada bagian informasi dashboard agar pengguna langsung memahami batas fungsinya."
+
+Masukan tersebut memperjelas bahwa batas fungsi bukan hanya persoalan dokumentasi, tetapi juga perlu terlihat pada antarmuka yang digunakan mahasiswa.
+
+**Perspektif Mahasiswa:**
+
+> **Perwakilan Mahasiswa:** "Saya setuju informasi ruangan dikumpulkan dalam satu tempat. Tapi kalau harus membuka terlalu banyak detail hanya untuk mengetahui apakah ruangan sedang digunakan, dashboard bisa jadi kurang praktis."
+>
+> **Keisha:** "Jadi informasi utama seperti nama, lokasi, jadwal, dan status harus langsung terlihat, sedangkan sumber informasi dan waktu pembaruan tetap tersedia tanpa memenuhi tampilan utama?"
+>
+> **Perwakilan Mahasiswa:** "Iya. Informasi penting harus cepat ditemukan. Detail tambahan bisa ditampilkan dengan cara yang tidak mengganggu."
+>
+> **Keisha:** "Berarti kita perlu membedakan informasi utama dan informasi pendukung. Dengan begitu, dashboard tetap sederhana tetapi transparansi datanya tidak hilang."
+
+Dari perspektif mahasiswa, saya memahami bahwa transparansi informasi tidak harus membuat antarmuka menjadi penuh. Informasi utama perlu diprioritaskan, sedangkan detail pendukung dapat ditempatkan pada bagian yang lebih ringkas.
+
+**Konfirmasi Kepentingan Bersama:**
+
+> **Keisha:** "Dari semua masukan, saya menangkap ada empat hal yang perlu dijaga: informasi harus mudah dibaca mahasiswa, sumber data harus jelas, pembaruan tidak boleh menambah input ganda, dan dashboard tidak boleh menggantikan prosedur penggunaan ruangan. Apakah empat hal ini sudah mencakup perhatian utama masing-masing pihak?"
+>
+> **Staf Administrasi:** "Untuk administrasi, yang paling penting sumber data dan pembaruannya jelas."
+>
+> **Tim IT:** "Dari sisi teknis, hak akses dan kemungkinan integrasi juga harus diperiksa."
+>
+> **Pengelola Fasilitas:** "Batas penggunaan ruangan harus tetap terlihat."
+>
+> **Perwakilan Mahasiswa:** "Dan informasi utamanya jangan dibuat terlalu rumit."
+>
+> **Keisha:** "Baik, berarti pengembangan berikutnya perlu menjaga empat kebutuhan tersebut, bukan hanya menambah fitur."
+
+---
+
+## Options, Agreement, dan Dissent
+
+**Alternatif Solusi yang Dipertimbangkan:**
+
+Setelah mengidentifikasi kepentingan setiap pihak, saya menyusun tiga alternatif pengembangan.
+
+| Opsi | Mekanisme | Keuntungan | Trade-off / Risiko |
 |---|---|---|---|
-| Mahasiswa | Informasi mudah ditemukan | Informasi tidak terbaru | Pengguna informasi |
-| Staf administrasi | Informasi akurat dan tidak menambah pekerjaan | Input ganda | Mengelola informasi sesuai tugas |
-| Pengelola fasilitas | Penggunaan ruangan tertib | Status dianggap sebagai izin | Memberikan arahan sesuai kebijakan |
-| Tim IT | Keamanan dan kelayakan teknis | Integrasi belum diperiksa | Memberikan penilaian teknis |
-| Saya | Dashboard sederhana dan bermanfaat | Ruang lingkup terlalu luas | Mengembangkan prototype |
+| A. Integrasi langsung | Dashboard mengambil data langsung dari sistem resmi | Mengurangi input ganda dan memungkinkan pembaruan terpusat | Memerlukan pemeriksaan teknis, akses, dan persetujuan integrasi |
+| B. Read-only dari sumber resmi | Dashboard menampilkan informasi dari sumber resmi tanpa mengubah data utama | Lebih mudah membatasi akses dan menjaga konsistensi data | Bergantung pada ketersediaan dan frekuensi pembaruan sumber |
+| C. Input manual oleh petugas | Petugas memperbarui informasi langsung pada dashboard | Lebih fleksibel untuk perubahan informasi | Berisiko menambah beban kerja dan menimbulkan duplikasi data |
 
-## 4. Tujuan Negosiasi
+**Evaluasi Trade-off:**
 
-Tujuan pembahasan adalah menentukan bentuk demonstrasi dashboard yang paling realistis sebelum mempertimbangkan penggunaan data nyata.
+Opsi A memberikan manfaat jangka panjang, tetapi membutuhkan kesiapan teknis dan persetujuan yang belum dapat diasumsikan tersedia.
 
-Hal yang dapat dibahas:
-- Informasi yang perlu ditampilkan.
-- Istilah status ruangan.
-- Tampilan waktu pembaruan.
-- Penjelasan batas fungsi dashboard.
-- Urutan pemeriksaan teknis dan administratif.
+Opsi B menjadi pendekatan yang paling realistis untuk rancangan awal V3.0 karena mempertahankan sumber informasi resmi dan membatasi dashboard sebagai media baca.
 
-Hal yang tidak dapat saya putuskan sendiri:
-- Penggunaan data operasional.
-- Hak akses ke sistem kampus.
-- Perubahan prosedur peminjaman.
-- Persetujuan implementasi.
+Opsi C lebih mudah dirancang secara terpisah, tetapi berpotensi menambah pekerjaan administrasi. Karena itu, opsi tersebut tidak diprioritaskan.
 
-## 5. Alternatif dan Trade-off
+**Kesepakatan yang Diusulkan:**
 
-| Alternatif | Keuntungan | Kekurangan |
-|---|---|---|
-| A. Integrasi langsung seluruh ruangan | Cakupan informasi lebih luas | Risiko teknis dan administratif tinggi |
-| B. Demonstrasi satu ruangan dengan data ilustratif | Mudah diperiksa dan risikonya rendah | Belum membuktikan integrasi nyata |
-| C. Menunda demonstrasi sampai seluruh validasi selesai | Menghindari penggunaan data tanpa izin | Proses pengembangan menjadi lebih lambat |
+Saya menyusun pendekatan bertahap agar kebutuhan setiap stakeholder tetap diperhatikan.
 
-Saya memilih alternatif B sebagai rancangan demonstrasi. Pilihan ini tidak berarti implementasi telah disetujui, melainkan cara untuk memperlihatkan konsep tanpa menggunakan data operasional yang belum mendapatkan izin.
-
-## 6. Latihan Negosiasi Multi-Pihak
-
-### 6.1 Percakapan Simulasi
-
-**Saya:**
-
-"Saya ingin membahas bentuk dashboard yang paling memungkinkan untuk dikembangkan. Saya tidak mengusulkan penggantian prosedur peminjaman, tetapi hanya ingin membantu mahasiswa menemukan informasi awal mengenai ruangan."
-
-**Administrasi (simulasi):**
-
-"Hal yang paling penting bagi kami adalah jangan sampai ada pekerjaan input tambahan. Kalau harus memperbarui dashboard dan sistem administrasi secara terpisah, itu justru akan menyulitkan."
-
-**Saya:**
-
-"Saya memahami kekhawatiran tersebut. Karena itu, saya tidak akan mengusulkan input rutin sebelum mengetahui apakah ada sumber data yang dapat digunakan tanpa membuat pekerjaan baru."
-
-**Pengelola fasilitas (simulasi):**
-
-"Selain itu, mahasiswa tidak boleh menganggap status tersedia sebagai izin untuk langsung menggunakan ruangan."
-
-**Saya:**
-
-"Berarti keterangan pada dashboard harus membedakan informasi ketersediaan dan persetujuan peminjaman. Saya akan menambahkan penjelasan bahwa seluruh penggunaan ruangan tetap mengikuti prosedur resmi."
-
-**Tim IT (simulasi):**
-
-"Integrasi tidak bisa langsung dijanjikan. Kami perlu mengetahui sumber data, hak akses, dan risiko keamanan terlebih dahulu."
-
-**Saya:**
-
-"Baik. Untuk tahap awal, saya akan menggunakan data ilustratif dan tidak mengklaim bahwa dashboard sudah terhubung dengan sistem kampus."
-
-### 6.2 Analisis Hasil Negosiasi
-
-Dari latihan tersebut, saya mengidentifikasi tiga kepentingan utama:
-
-1. Administrasi membutuhkan solusi yang tidak menambah pekerjaan.
-2. Pengelola fasilitas membutuhkan batas fungsi yang jelas.
-3. Tim IT membutuhkan pemeriksaan teknis sebelum integrasi.
-
-Saya menyimpulkan bahwa demonstrasi dengan data ilustratif merupakan alternatif paling sesuai untuk memperlihatkan konsep tanpa melampaui kewenangan pihak terkait.
-
-## 7. Perubahan Posisi dan Adaptasi
-
-| Isu | Posisi awal | Pertimbangan dalam negosiasi | Penyesuaian |
+| Tahap | Rencana tindakan | Pihak yang terlibat | Indikator evaluasi |
 |---|---|---|---|
-| Pengelolaan data | Mempertimbangkan pembaruan rutin | Risiko input ganda | Tidak menambahkan input manual baru |
-| Status ruangan | Menampilkan tersedia atau digunakan | Dapat dianggap sebagai izin | Menambahkan keterangan batas fungsi |
-| Integrasi | Menjadi kemungkinan pengembangan | Memerlukan pemeriksaan teknis | Tidak menjanjikan integrasi |
-| Ruang lingkup | Beberapa ruangan | Terlalu banyak pihak dan data | Memulai dari demonstrasi satu ruangan |
+| Tahap 1 | Menyempurnakan V3.0 dengan tampilan read-only, sumber informasi, waktu pembaruan, dan keterangan batas fungsi | Pengusul dan tim teknis | Informasi utama mudah ditemukan dan sumbernya dapat ditelusuri |
+| Tahap 2 | Memeriksa kemungkinan penggunaan sumber data resmi dan mekanisme pembaruan | Staf administrasi dan tim IT | Tidak membutuhkan input ganda dan tidak mengubah data utama |
+| Tahap 3 | Mengevaluasi hasil pengembangan sebelum penggunaan lebih luas | Pengelola fasilitas dan perwakilan pengguna | Informasi tidak menimbulkan salah pengertian mengenai izin penggunaan ruangan |
 
-## 8. Rancangan Kesepakatan
+**Agreement:**
 
-Hasil pembahasan simulasi dirumuskan menjadi prinsip kerja berikut:
+Arah kesepakatan yang dirumuskan adalah mengembangkan dashboard sebagai media informasi read-only terlebih dahulu. Informasi utama tetap mencakup nama ruangan, lokasi, jadwal, dan status. Sumber informasi serta waktu pembaruan tetap ditampilkan, sementara perubahan data utama mengikuti prosedur resmi.
 
-- Demonstrasi menggunakan satu ruangan dengan data ilustratif.
-- Dashboard berfungsi sebagai media informasi awal.
-- Prosedur peminjaman resmi tetap berlaku.
-- Waktu pembaruan dan status konfirmasi ditampilkan.
-- Integrasi data hanya dipertimbangkan setelah pemeriksaan teknis.
-- Penggunaan data nyata memerlukan izin dari pihak berwenang.
+Integrasi langsung belum dijadikan janji implementasi. Kelayakannya perlu diperiksa oleh pihak yang memiliki kewenangan teknis dan administratif.
 
-Kesepakatan tersebut merupakan hasil latihan perumusan negosiasi, bukan persetujuan institusional.
+**Dissent dan Perbedaan Pendapat:**
 
-## 9. Action Plan
+Perbedaan pendapat yang perlu dicatat adalah mengenai seberapa cepat informasi harus diperbarui.
 
-| Tahap | Aktivitas | Penanggung Jawab dalam Rencana | Output |
-|---|---|---|---|
-| 1 | Menyelesaikan mockup demonstrasi | Saya | Prototype |
-| 2 | Memeriksa istilah dan informasi | Saya bersama reviewer | Catatan revisi |
-| 3 | Memeriksa sumber data dan akses | Pihak IT terkait | Hasil tinjauan teknis |
-| 4 | Memeriksa batas publikasi | Pengelola fasilitas | Arahan penggunaan informasi |
-| 5 | Mengevaluasi rancangan | Saya | Versi perbaikan |
+Dari sisi mahasiswa, informasi yang lebih sering diperbarui akan terasa lebih bermanfaat. Namun, staf administrasi dan tim IT perlu memastikan bahwa frekuensi pembaruan sesuai dengan kemampuan sumber data dan tidak menambah beban operasional.
 
-## 10. Evidence dan Hasil Pengerjaan
+Saya tidak menganggap perbedaan tersebut sebagai penolakan terhadap dashboard. Perbedaan ini menunjukkan bahwa kebutuhan pengguna dan kemampuan operasional perlu diseimbangkan.
 
-| Evidence | Hasil |
+Keputusan mengenai frekuensi pembaruan tidak ditetapkan secara sepihak. Hal tersebut perlu ditentukan setelah sumber data dan mekanisme teknisnya diperiksa.
+
+---
+
+## Relationship Review dan Analisis Negosiasi
+
+**Evaluasi Hubungan Antarstakeholder:**
+
+Negosiasi menunjukkan bahwa setiap stakeholder memiliki ukuran keberhasilan yang berbeda. Mahasiswa menilai dashboard dari kemudahan penggunaan, sedangkan staf administrasi dan tim IT lebih memperhatikan konsistensi serta keamanan data.
+
+Saya perlu menghindari pendekatan yang hanya berusaha meyakinkan semua pihak bahwa dashboard merupakan solusi terbaik. Sebaliknya, saya perlu menunjukkan bahwa setiap masukan dapat memengaruhi rancangan.
+
+Beberapa pembelajaran utama:
+
+1. **Mendengarkan kepentingan sebelum menawarkan solusi.** Keberatan staf administrasi mengenai input ganda menunjukkan bahwa mekanisme data lebih penting daripada sekadar menambah fitur.
+2. **Mengakui batas kewenangan.** Saya dapat mengusulkan integrasi, tetapi keputusan teknis dan administratif tetap berada pada pihak yang berwenang.
+3. **Menjaga dissent tetap terlihat.** Perbedaan mengenai frekuensi pembaruan tidak boleh dihilangkan hanya agar terlihat ada kesepakatan.
+4. **Mencari common ground.** Semua kebutuhan dapat diarahkan pada informasi yang mudah dipahami, bersumber jelas, dan tidak mengganggu prosedur resmi.
+
+**Evaluasi Relationship:**
+
+Hubungan antarstakeholder perlu dibangun melalui pencatatan kepentingan dan keputusan secara transparan. Saya juga perlu memastikan bahwa masukan yang disampaikan setiap pihak tidak diubah menjadi persetujuan terhadap hal yang sebenarnya belum mereka setujui.
+
+Dengan demikian, kesepakatan yang dibangun berfokus pada arah pengembangan dan langkah pemeriksaan berikutnya, bukan klaim bahwa seluruh implementasi sudah memperoleh persetujuan.
+
+---
+
+## Analisis Repertoire dan Penggunaan AI
+
+**Repertoire Negosiasi yang Digunakan:**
+
+| Repertoire | Penerapan |
 |---|---|
-| Stakeholder map | Pemetaan kepentingan dan kewenangan |
-| Matriks alternatif | Perbandingan tiga pilihan tindakan |
-| Naskah negosiasi | Latihan menghadapi keberatan dari tiga pihak |
-| Tabel perubahan posisi | Penyesuaian rancangan berdasarkan kepentingan |
-| Rancangan kesepakatan | Batas fungsi dan ruang lingkup demonstrasi |
-| Action plan | Pembagian aktivitas dan output |
+| Stakeholder mapping | Mengidentifikasi kepentingan, constraint, dan kewenangan setiap pihak |
+| Active listening | Mendengarkan concern administrasi, IT, fasilitas, dan mahasiswa sebelum menentukan opsi |
+| Reframing | Mengubah pembahasan dari sekadar penambahan fitur menjadi konsistensi sumber data dan kebutuhan operasional |
+| Clarifying questions | Memastikan apakah keberatan berkaitan dengan akurasi, akses, beban kerja, atau kemudahan penggunaan |
+| Option generation | Menyusun tiga alternatif dengan keuntungan dan trade-off berbeda |
+| Consensus building | Menemukan tujuan bersama tanpa menghilangkan dissent |
+| Boundary setting | Menjaga dashboard sebagai media informasi, bukan sistem peminjaman resmi |
 
-## 11. Penggunaan AI dan Repertoire
+**Penggunaan dan Integrasi AI:**
 
-AI digunakan untuk menyusun kemungkinan keberatan dari beberapa stakeholder dan mengevaluasi apakah alternatif tindakan sudah mempertimbangkan risiko.
+- **Alat AI yang digunakan:** ChatGPT.
+- **Tujuan penggunaan:** Membantu memetakan kepentingan stakeholder, mengidentifikasi potensi konflik, dan menyusun alternatif negosiasi.
+- **Prompt yang digunakan:**
 
-Repertoire yang digunakan:
-- Interest-based negotiation.
-- Active listening.
-- Acknowledgement.
-- Clarifying questions.
-- Option framing.
-- Trade-off discussion.
-- Boundary setting.
+> "Saya sedang mengembangkan dashboard informasi ruangan kampus. Stakeholder yang terlibat adalah mahasiswa, staf administrasi, pengelola fasilitas, dan tim IT. Bantu identifikasi kemungkinan kepentingan yang bertentangan, constraint setiap pihak, serta tiga opsi solusi dengan keuntungan dan trade-off masing-masing. Jangan mengasumsikan bahwa semua stakeholder menyetujui integrasi sistem atau perubahan prosedur."
 
-AI tidak digunakan untuk menyatakan bahwa pihak tertentu telah menyetujui rancangan.
+**Hasil dan Refinement:**
 
-## 12. Refleksi
+AI membantu mengidentifikasi potensi konflik antara kebutuhan informasi yang cepat diperbarui dan kebutuhan menjaga konsistensi sumber data. AI juga membantu menyusun alternatif berupa integrasi langsung, read-only, dan input manual.
 
-Saya belajar bahwa negosiasi multi-pihak membutuhkan pemahaman terhadap kepentingan dan kewenangan setiap orang. Solusi yang menguntungkan mahasiswa belum tentu langsung dapat diterapkan apabila menambah pekerjaan administrasi atau belum memenuhi persyaratan teknis.
+Saya tidak menerima seluruh alternatif secara otomatis. Opsi input manual tidak diprioritaskan karena berpotensi menambah beban kerja dan menghasilkan duplikasi informasi. Integrasi langsung juga tidak dijanjikan sebelum pemeriksaan teknis dilakukan.
 
-Saya juga belajar bahwa negosiasi bukan sekadar mempertahankan ide awal. Saya perlu bersedia mengubah ruang lingkup ketika terdapat keberatan yang masuk akal.
+Keputusan akhir tetap mempertimbangkan kewenangan stakeholder, kebutuhan operasional, dan batas kemampuan rancangan.
 
-Ke depannya, saya ingin meningkatkan kemampuan mengelola perbedaan pendapat dan merumuskan kesepakatan yang memiliki batas serta tanggung jawab yang jelas.
+**Pemeriksaan Privasi dan Batas Penggunaan:**
 
-## 13. Self-Assessment
+AI digunakan untuk membantu analisis dan persiapan negosiasi, bukan untuk menentukan keputusan stakeholder atau membuat klaim persetujuan. Informasi pribadi dan data internal yang tidak diperlukan tidak dimasukkan ke dalam prompt.
 
-| Dimensi | Skor | Alasan |
+---
+
+## Evidence, Feedback, dan Next Step
+
+**Evidence Artefak:**
+
+1. **Stakeholder Map:** pemetaan mahasiswa, staf administrasi, pengelola fasilitas, tim IT, dan pengusul berdasarkan kepentingan serta kewenangan.
+2. **Negotiation Record:** catatan pembahasan mengenai akurasi data, input ganda, keamanan akses, frekuensi pembaruan, dan batas fungsi dashboard.
+3. **Option Matrix:** perbandingan tiga alternatif pengembangan beserta keuntungan dan trade-off.
+4. **Agreement and Dissent Record:** dokumentasi arah kesepakatan dan perbedaan pendapat mengenai frekuensi pembaruan.
+5. **V2.0 to V3.0 Development Plan:** rancangan perubahan berdasarkan kebutuhan operasional dan teknis.
+6. **AI Prompt and Evaluation:** dokumentasi penggunaan AI untuk memetakan konflik kepentingan dan menyusun alternatif negosiasi.
+
+**Perubahan Artefak Menuju V3.0:**
+
+| Komponen | V2.0 | Arah V3.0 |
+|---|---|---|
+| Informasi utama | Nama, lokasi, jadwal, status | Tetap diprioritaskan pada tampilan utama |
+| Sumber informasi | Sudah ditampilkan | Dipertahankan dan diperjelas |
+| Waktu pembaruan | Sudah ditampilkan | Diperjelas mekanisme dan frekuensinya |
+| Hak akses | Belum dirinci | Diarahkan pada tampilan read-only untuk pengguna |
+| Sumber data | Belum dipastikan mekanisme integrasinya | Mengutamakan sumber resmi yang telah diperiksa |
+| Batas fungsi | Dashboard bukan sistem peminjaman | Keterangan batas fungsi ditampilkan secara jelas |
+
+**Next Step:**
+
+- Memeriksa ketersediaan sumber data resmi bersama pihak administrasi.
+- Memastikan kelayakan mekanisme read-only bersama tim IT.
+- Menentukan frekuensi pembaruan berdasarkan kemampuan sumber data.
+- Memperjelas pembagian kewenangan pengelolaan informasi.
+- Menyempurnakan tampilan V3.0 berdasarkan kebutuhan mahasiswa dan pengelola fasilitas.
+- Mencatat setiap keputusan dan perbedaan pendapat agar tidak ada persetujuan yang diasumsikan sepihak.
+
+---
+
+## Self-Assessment (Rubrik Evaluasi Mandiri)
+
+| Dimensi | Skor | Evidence dan Alasan Konkret |
 |---|---:|---|
-| Person & Character | 4/4 | Kepentingan dan kewenangan stakeholder dipetakan |
-| Objective & State | 4/4 | Tujuan dan batas negosiasi jelas |
-| Repertoire, Language & AI | 4/4 | Teknik negosiasi dan evaluasi alternatif digunakan |
-| Response & Adaptation | 4/4 | Perubahan rancangan dijelaskan berdasarkan keberatan |
-| Agreement, Action & Relationship | 4/4 | Prinsip kesepakatan dan action plan disusun |
-| **Total** | **20/20** | **Penilaian mandiri** |
+| **Person & Character** | **4** | Memetakan lima posisi stakeholder dengan kepentingan, constraint, dan kewenangan yang berbeda. Saya mempertimbangkan kebutuhan mahasiswa sekaligus tanggung jawab administratif, operasional, dan teknis. |
+| **Objective & State** | **4** | Menentukan tujuan negosiasi secara jelas, yaitu mengembangkan dashboard yang mudah diakses tanpa menimbulkan duplikasi data atau mengubah prosedur resmi. Common ground dirumuskan berdasarkan kebutuhan lintas stakeholder. |
+| **Repertoire, Language & AI** | **4** | Menggunakan active listening, reframing, clarifying questions, option generation, dan consensus building. AI digunakan untuk membantu mengidentifikasi konflik serta menyusun alternatif, kemudian dievaluasi berdasarkan constraint nyata dalam rancangan. |
+| **Response & Adaptation** | **4** | Menyesuaikan arah pengembangan dari sekadar penambahan fitur menjadi pendekatan read-only, mempertimbangkan input ganda, keamanan, frekuensi pembaruan, dan kebutuhan pengguna. Perbedaan pendapat tidak dihilangkan. |
+| **Agreement, Action & Relationship** | **4** | Menyusun tahapan pengembangan, mencatat trade-off dan dissent, menjaga batas kewenangan setiap pihak, serta menetapkan tindak lanjut yang dapat diperiksa sebelum implementasi lebih luas. |
 
-## 14. Kesimpulan
-
-W11 berfokus pada penyelarasan kepentingan mahasiswa, administrasi, pengelola fasilitas, dan tim IT. Hasil latihan menunjukkan bahwa demonstrasi dengan data ilustratif merupakan pilihan yang lebih aman dibandingkan integrasi langsung. Saya juga memperjelas batas fungsi dashboard, menghindari input ganda, dan menyusun tahapan pemeriksaan sebelum pengembangan lebih lanjut.
+**Total Skor: 20/20 — Exemplary (Sangat Unggul).**

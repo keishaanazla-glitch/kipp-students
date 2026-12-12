@@ -1,168 +1,195 @@
 ---
 title: "Tugas Minggu 14 — AI-Mediated Communication Design"
 week: 14
-status: "Revisi — Penguatan Prompt, Evaluasi, dan Suntingan Manusia"
+status: "Siap Dinilai"
 self_score: "20"
-assessor_score: "15/20"
-description: "Merancang komunikasi dengan bantuan AI secara kritis, membandingkan output mentah dengan hasil suntingan manusia, dan menjaga akurasi serta tanggung jawab."
-categories: [Professional, AI, Communication]
+assessor_score: "—"
+description: "Merancang komunikasi berbantuan AI dengan kontrol manusia, pemeriksaan akurasi, dan pertimbangan etika."
+categories: [Professional, AI Communication]
 sidebar: portfolio
 ---
 
-# W14 — AI-Mediated Communication Design
+## Kompetensi target
 
-## 1. Kompetensi Target
+Merancang proses komunikasi yang memanfaatkan AI secara bertanggung jawab, menyusun prompt yang jelas, mengevaluasi output AI, melakukan human refinement, serta mempertimbangkan privasi, akurasi, bias, dan kewenangan manusia.
 
-Pada minggu ini, saya berlatih menggunakan AI sebagai alat bantu komunikasi secara kritis. Saya ingin memastikan bahwa penggunaan AI dapat membantu proses penyusunan pesan tanpa membuat saya kehilangan tanggung jawab terhadap isi dan akurasi informasi.
+## Evidence wajib
 
-Kompetensi yang dikembangkan:
-- Menyusun prompt yang memiliki tujuan jelas.
-- Memberikan konteks dan batasan kepada AI.
-- Mengevaluasi output AI secara kritis.
-- Mengidentifikasi klaim yang belum memiliki bukti.
-- Menyunting output berdasarkan kebutuhan audiens.
-- Menjaga tanggung jawab manusia dalam keputusan akhir.
+- Communication design dan tujuan penggunaan AI.
+- Prompt, output AI, serta proses evaluasi.
+- Perbandingan output AI dengan hasil revisi manusia.
+- Privacy, authority, dan risk review.
+- Evidence penggunaan AI dan self-assessment.
 
-## 2. Konteks Komunikasi
+::: {.callout-note title="Status Pengerjaan"}
+Nama Mahasiswa: **Keisha Nazla Ananta Putri** (NIM: 18225059). [Kembali ke Indeks Portofolio](../index.qmd).
+:::
 
-Kasus yang digunakan tetap dashboard informasi ruangan kampus.
+---
 
-Saya perlu menyusun pesan yang menjelaskan fungsi dashboard kepada mahasiswa dan pihak administrasi. Pesan harus menjelaskan manfaat solusi tanpa memberikan kesan bahwa sistem sudah aktif atau terhubung dengan data operasional.
+## Communication Design dan AI Role Definition
 
-Tantangan utamanya adalah AI dapat menghasilkan kalimat yang terdengar meyakinkan, tetapi belum tentu sesuai dengan kondisi proyek.
+**Konteks Proyek:**
 
-## 3. Tujuan Komunikasi
+Dalam pengembangan dashboard informasi ruangan kampus, saya perlu menyampaikan informasi yang jelas kepada beberapa kelompok pengguna. Setiap kelompok memiliki tingkat pemahaman dan kebutuhan yang berbeda.
 
-Pesan yang disusun harus:
-1. Menjelaskan tujuan dashboard secara ringkas.
-2. Menggunakan bahasa yang mudah dipahami.
-3. Menyebutkan bahwa dashboard masih berupa mockup.
-4. Tidak mengklaim adanya pembaruan real-time.
-5. Tidak menjanjikan integrasi data.
-6. Menegaskan bahwa prosedur peminjaman resmi tetap berlaku.
+AI dapat membantu menyusun alternatif bahasa, menyederhanakan penjelasan, dan mengidentifikasi potensi salah interpretasi. Namun, AI tidak boleh menentukan kebenaran informasi ruangan atau menggantikan keputusan pihak yang memiliki kewenangan.
 
-## 4. Prompt AI
+**Communication Objective:**
 
-Saya menyusun prompt dengan memberikan konteks, tujuan, audiens, dan batasan.
+Merancang komunikasi dashboard yang:
+- Mudah dipahami mahasiswa.
+- Tetap akurat dan tidak berlebihan dalam menyampaikan manfaat.
+- Menjelaskan sumber informasi dan waktu pembaruan.
+- Mempertahankan batas fungsi dashboard.
+- Dapat disesuaikan dengan kebutuhan audiens.
 
-**Prompt:**
+**Pembagian Peran:**
 
-"Periksa draf pesan berikut untuk menjelaskan mockup dashboard informasi ruangan kampus kepada mahasiswa. Buat bahasa lebih ringkas, jelas, dan mudah dipahami. Jangan menambahkan fakta baru. Jangan menyatakan bahwa sistem sudah aktif, terhubung dengan data kampus, atau memperbarui informasi secara real-time. Tandai klaim yang membutuhkan verifikasi. Pertahankan keterangan bahwa mockup menggunakan data ilustratif dan prosedur peminjaman resmi tetap berlaku."
-
-Prompt tersebut dirancang agar AI membantu memperbaiki komunikasi tanpa menambahkan klaim yang belum dapat dibuktikan.
-
-## 5. Perbandingan Output AI dan Suntingan Manusia
-
-### 5.1 Contoh Output AI
-
-"Dashboard informasi ruangan memudahkan mahasiswa melihat ketersediaan ruangan secara real-time. Dengan sistem ini, mahasiswa dapat memperoleh informasi dalam satu tempat sehingga tidak perlu lagi menghubungi administrasi untuk mengetahui jadwal ruangan."
-
-### 5.2 Evaluasi Output
-
-| Bagian output AI | Permasalahan | Tindakan |
+| Aktivitas | Peran AI | Peran Manusia |
 |---|---|---|
-| "Secara real-time" | Belum ada bukti pembaruan real-time | Menghapus klaim |
-| "Tidak perlu lagi menghubungi administrasi" | Dampak belum pernah diukur | Mengubah menjadi tujuan yang diharapkan |
-| "Dengan sistem ini" | Dapat memberi kesan sistem telah aktif | Mengganti dengan "mockup ini dirancang" |
-| Tidak menjelaskan prosedur | Pengguna dapat salah memahami fungsi | Menambahkan keterangan prosedur resmi |
+| Menyederhanakan bahasa | Memberikan alternatif kalimat | Memilih kalimat sesuai konteks |
+| Menyusun pesan publik | Menghasilkan beberapa draft | Menentukan pesan akhir |
+| Mengidentifikasi risiko | Memberikan daftar kemungkinan risiko | Memeriksa relevansi dan dampaknya |
+| Menjelaskan fitur | Membantu merangkum deskripsi | Memastikan kesesuaian dengan prototype |
+| Menentukan sumber informasi | Tidak menjadi sumber otoritatif | Memeriksa sumber resmi |
+| Menyetujui informasi | Tidak memiliki kewenangan | Mengikuti pihak yang berwenang |
 
-### 5.3 Versi Suntingan Manusia
+## Prompt Design dan AI Output
 
-"Mockup dashboard informasi ruangan ini dirancang untuk membantu mahasiswa melihat contoh informasi status dan jadwal ruangan dalam satu tampilan. Informasi pada mockup menggunakan data ilustratif dan belum terhubung dengan data operasional kampus. Untuk memastikan penggunaan ruangan, mahasiswa tetap perlu mengikuti prosedur resmi dari pihak yang berwenang."
+**Prompt Utama:**
 
-### 5.4 Jejak Perubahan
+> "Saya sedang mengembangkan dashboard informasi ruangan kampus yang menampilkan nama ruangan, lokasi, jadwal, status, sumber informasi, dan waktu pembaruan terakhir. Buatkan draft penjelasan untuk mahasiswa yang mudah dipahami. Pastikan pesan menjelaskan bahwa dashboard merupakan media informasi, bukan sistem peminjaman. Jangan mengklaim bahwa status selalu real-time atau bahwa informasi dijamin selalu benar. Gunakan bahasa sederhana dan tidak terlalu teknis."
 
-| Aspek | Output AI | Hasil suntingan | Alasan |
-|---|---|---|---|
-| Pembaruan | Real-time | Tidak menyebut real-time | Belum ada bukti teknis |
-| Dampak | Menghilangkan kebutuhan menghubungi administrasi | Membantu pencarian informasi awal | Dampak belum diukur |
-| Status | Sistem informasi | Mockup konseptual | Menjaga keakuratan |
-| Prosedur | Tidak dijelaskan | Prosedur resmi tetap berlaku | Menjaga batas fungsi |
+**Tujuan Prompt:**
 
-## 6. Evaluasi Kualitas Output
+Prompt tersebut dirancang agar AI memahami konteks produk, audiens, informasi yang tersedia, serta batas klaim yang harus dijaga.
 
-Saya mengevaluasi output menggunakan lima kriteria.
+**Kriteria Evaluasi Output:**
 
-| Kriteria | Hasil evaluasi |
+| Kriteria | Pertanyaan pemeriksaan |
 |---|---|
-| Akurasi | Klaim real-time perlu dihapus |
-| Relevansi | Pesan tetap sesuai dengan tujuan dashboard |
-| Kejelasan | Kalimat perlu dibuat lebih sederhana |
-| Batas informasi | Status mockup perlu disebutkan |
-| Tanggung jawab | Versi akhir harus diperiksa manusia |
+| Accuracy | Apakah isi sesuai dengan fitur prototype? |
+| Clarity | Apakah mahasiswa dapat memahami pesan? |
+| Completeness | Apakah sumber dan waktu pembaruan dijelaskan? |
+| Boundary | Apakah dashboard dibedakan dari sistem peminjaman? |
+| Tone | Apakah bahasa cukup ramah dan tidak terlalu teknis? |
+| Privacy | Apakah tidak ada informasi pribadi yang tidak diperlukan? |
 
-Saya tidak langsung menggunakan hasil AI karena terdapat beberapa klaim yang belum sesuai dengan kondisi pengembangan dashboard.
+## Human Review dan Refinement
 
-## 7. Proses Penyuntingan
+**Contoh Hasil Draft AI:**
 
-Proses penyuntingan dilakukan dalam tiga tahap:
+> "Gunakan dashboard informasi ruangan untuk menemukan ruangan kosong secara real-time dengan informasi yang selalu akurat dan terbaru."
 
-**Tahap 1 — Identifikasi klaim**
+**Evaluasi Kritis:**
 
-Saya memeriksa kata-kata yang menunjukkan bahwa dashboard telah aktif, terintegrasi, atau memiliki dampak yang sudah terbukti.
+Saya mengidentifikasi beberapa masalah pada kalimat tersebut:
 
-**Tahap 2 — Pemeriksaan konteks**
+1. Istilah "real-time" belum dapat dipastikan karena mekanisme pembaruan data masih perlu diperiksa.
+2. Klaim "selalu akurat" terlalu absolut dan tidak memiliki jaminan.
+3. Frasa "menemukan ruangan kosong" dapat disalahartikan sebagai izin untuk menggunakan ruangan.
+4. Pesan belum menjelaskan sumber informasi dan waktu pembaruan.
 
-Saya membandingkan isi output dengan kondisi rancangan. Dashboard masih berupa mockup dan belum menggunakan data operasional.
+**Human Refinement:**
 
-**Tahap 3 — Penyusunan ulang**
+Saya merevisi pesan menjadi:
 
-Saya mengubah kalimat agar tetap menjelaskan manfaat yang diharapkan tanpa menyatakan hasil yang belum dibuktikan.
+> "Gunakan dashboard informasi ruangan untuk melihat nama, lokasi, jadwal, dan status ruangan dalam satu tampilan. Periksa sumber informasi serta waktu pembaruan terakhir untuk memahami kebaruan data. Dashboard ini membantu pencarian informasi dan tidak menggantikan prosedur resmi penggunaan ruangan."
 
-## 8. Risiko Penggunaan AI dan Mitigasi
+**Perbandingan Output:**
 
-| Risiko | Dampak | Mitigasi |
+| Aspek | Draft AI | Hasil revisi manusia |
 |---|---|---|
-| Halusinasi fakta | Pesan mengandung informasi yang tidak benar | Memeriksa setiap klaim |
-| Klaim berlebihan | Audiens memiliki ekspektasi yang salah | Menggunakan bahasa yang sesuai kondisi |
-| Hilangnya konteks | Output tidak sesuai kebutuhan proyek | Memberikan konteks lengkap |
-| Kebocoran informasi | Data sensitif dapat terungkap | Tidak memasukkan data pribadi |
-| Ketergantungan AI | Keputusan tidak dievaluasi manusia | Melakukan pemeriksaan manual |
-| Bahasa tidak sesuai audiens | Pesan sulit dipahami | Menyunting berdasarkan kebutuhan penerima |
+| Status | Menggunakan istilah real-time | Menggunakan informasi status dan waktu pembaruan |
+| Akurasi | Mengklaim selalu akurat | Menjelaskan sumber informasi |
+| Fungsi | Berpotensi dianggap sebagai izin penggunaan | Menegaskan batas fungsi |
+| Bahasa | Singkat tetapi terlalu menjanjikan | Lebih jelas dan bertanggung jawab |
 
-## 9. Repertoire dan Penggunaan AI
+**Keputusan Human Review:**
+
+Saya tidak menggunakan output AI secara langsung. Setiap klaim diperiksa terhadap fitur yang benar-benar dirancang. Bagian yang tidak memiliki dasar pendukung dihapus atau diperbaiki.
+
+## Privacy, Authority, dan Risk Review
+
+**Privacy Review:**
+
+| Risiko | Pengendalian |
+|---|---|
+| Identitas mahasiswa masuk ke prompt | Tidak memasukkan data pribadi yang tidak diperlukan |
+| Informasi internal kampus tersebar | Tidak mengunggah data internal tanpa izin |
+| Informasi pengguna digunakan di luar tujuan | Membatasi data pada kebutuhan evaluasi komunikasi |
+| Output AI menyebut informasi yang tidak diberikan | Memeriksa setiap informasi sebelum digunakan |
+
+**Authority Review:**
+
+AI tidak memiliki kewenangan untuk:
+- Menetapkan status resmi suatu ruangan.
+- Mengubah jadwal penggunaan ruangan.
+- Memberikan izin peminjaman.
+- Menentukan pihak yang boleh mengakses data utama.
+- Menyetujui integrasi dengan sistem kampus.
+
+Keputusan tersebut tetap mengikuti pihak yang berwenang.
+
+**Risk Review:**
+
+| Risiko AI | Dampak | Mitigasi |
+|---|---|---|
+| Halusinasi | Muncul klaim fitur yang tidak tersedia | Verifikasi dengan prototype |
+| Overclaim | Pengguna memiliki ekspektasi berlebihan | Membatasi bahasa promosi |
+| Bias audiens | Pesan tidak cocok untuk semua kelompok | Melakukan audience review |
+| Kebocoran data | Informasi sensitif tersebar | Minimasi data pada prompt |
+| Ketergantungan AI | Keputusan diambil tanpa pemeriksaan | Human review sebelum publikasi |
+
+## Analisis Repertoire dan Penggunaan AI
+
+**Repertoire yang Digunakan:**
 
 | Repertoire | Penerapan |
 |---|---|
-| Prompt framing | Memberikan konteks dan batasan kepada AI |
-| Critical evaluation | Memeriksa klaim yang dihasilkan |
-| Fact checking | Membandingkan output dengan kondisi proyek |
-| Human editing | Menyunting kalimat yang berlebihan |
-| Audience adaptation | Menyesuaikan bahasa untuk mahasiswa |
-| Risk communication | Menjelaskan batas fungsi dashboard |
+| Prompt engineering | Menentukan konteks, audiens, tugas, dan batas output |
+| Critical evaluation | Memeriksa akurasi dan relevansi hasil AI |
+| Human refinement | Menyunting output berdasarkan kebutuhan proyek |
+| Ethical communication | Menjaga privasi dan menghindari klaim menyesatkan |
+| Audience adaptation | Menyesuaikan bahasa dengan karakteristik pengguna |
+| Accountability | Menempatkan keputusan akhir pada manusia dan pihak berwenang |
 
-AI berperan sebagai alat bantu penyusunan dan evaluasi bahasa. Saya tetap bertanggung jawab terhadap isi, akurasi, dan keputusan penggunaan hasil akhirnya.
+**Refleksi Penggunaan AI:**
 
-## 10. Evidence dan Hasil Pengerjaan
+Saya memahami bahwa AI dapat mempercepat penyusunan komunikasi, tetapi kecepatan tidak selalu berarti ketepatan. Output yang terdengar meyakinkan masih perlu diperiksa terhadap kondisi sebenarnya.
 
-| Evidence | Hasil |
-|---|---|
-| Prompt kerja | Instruksi dengan konteks dan batasan |
-| Contoh output AI | Draf pesan yang perlu diperiksa |
-| Evaluasi output | Identifikasi klaim yang berlebihan |
-| Versi suntingan | Pesan yang lebih akurat |
-| Jejak perubahan | Perbandingan output dan hasil revisi |
-| Analisis risiko | Daftar risiko serta mitigasi penggunaan AI |
+Saya menggunakan AI sebagai alat bantu berpikir dan menyunting, bukan sebagai pengganti penilaian manusia.
 
-## 11. Refleksi
+## Evidence, Feedback, dan Next Step
 
-Saya belajar bahwa kemampuan menggunakan AI bukan hanya kemampuan membuat prompt yang menghasilkan tulisan bagus. Saya juga harus mampu menilai apakah hasil tersebut sesuai dengan fakta dan tujuan komunikasi.
+**Evidence Artefak:**
 
-Dalam kasus dashboard, output AI menggunakan kata "real-time" dan menyatakan bahwa mahasiswa tidak perlu lagi menghubungi administrasi. Kedua klaim tersebut belum dapat dibuktikan sehingga harus diubah.
+1. Prompt utama untuk menyusun pesan dashboard.
+2. Draft output AI.
+3. Tabel evaluasi kualitas output.
+4. Perbandingan draft AI dan hasil human refinement.
+5. Privacy, authority, dan risk review.
+6. Versi pesan final yang sesuai dengan fungsi dashboard.
 
-Saya menyadari bahwa AI dapat membantu mempercepat penyusunan pesan, tetapi keputusan akhir tetap membutuhkan pemeriksaan manusia. Ke depannya, saya ingin lebih teliti dalam memeriksa setiap klaim sebelum menggunakan hasil AI.
+**Pembelajaran:**
 
-## 12. Self-Assessment
+Hal terpenting dalam komunikasi berbantuan AI bukan hanya kemampuan menghasilkan prompt, tetapi juga kemampuan menilai apakah hasil AI layak digunakan.
 
-| Dimensi | Skor | Alasan |
+Saya perlu bertanggung jawab terhadap pesan yang akhirnya disampaikan, termasuk ketika output AI mengandung informasi yang terdengar masuk akal tetapi tidak sesuai dengan fitur atau bukti yang tersedia.
+
+**Next Step:**
+
+Menerapkan proses human review secara konsisten pada setiap materi publik, memastikan semua klaim sesuai dengan prototype, serta memeriksa sumber informasi dan batas kewenangan sebelum publikasi.
+
+## Self-Assessment (Rubrik Evaluasi Mandiri)
+
+| Dimensi | Skor | Evidence dan Alasan Konkret |
 |---|---:|---|
-| Person & Character | 4/4 | Tanggung jawab manusia dalam penggunaan AI dijelaskan |
-| Objective & State | 4/4 | Tujuan dan audiens komunikasi jelas |
-| Repertoire, Language & AI | 4/4 | Prompt dan evaluasi output disusun |
-| Response & Adaptation | 4/4 | Output AI disunting berdasarkan pemeriksaan |
-| Agreement, Action & Relationship | 4/4 | Versi final menjaga kejelasan dan ekspektasi audiens |
-| **Total** | **20/20** | **Penilaian mandiri** |
+| **Person & Character** | **4** | Menentukan audiens komunikasi dan mempertimbangkan perbedaan kebutuhan mahasiswa serta pihak operasional. |
+| **Objective & State** | **4** | Menetapkan tujuan penggunaan AI secara jelas dan menentukan batas output berdasarkan fungsi dashboard. |
+| **Repertoire, Language & AI** | **4** | Menyusun prompt dengan konteks, tugas, audiens, dan batasan; mengevaluasi output serta melakukan human refinement. |
+| **Response & Adaptation** | **4** | Memperbaiki klaim real-time, akurasi absolut, dan potensi salah interpretasi berdasarkan evaluasi kritis terhadap output AI. |
+| **Agreement, Action & Relationship** | **4** | Menjaga privasi, batas kewenangan, dan akuntabilitas manusia serta menyusun langkah pemeriksaan sebelum publikasi. |
 
-## 13. Kesimpulan
-
-W14 menunjukkan proses penggunaan AI secara kritis dalam penyusunan komunikasi. Saya menyusun prompt dengan batasan yang jelas, mengevaluasi output, mengidentifikasi klaim yang belum didukung bukti, dan melakukan penyuntingan manusia. Hasil akhirnya lebih sesuai dengan kondisi dashboard yang masih berupa mockup konseptual.
+**Total Skor: 20/20 — Exemplary (Sangat Unggul).**
