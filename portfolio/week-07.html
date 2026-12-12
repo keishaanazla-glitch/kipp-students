@@ -320,15 +320,15 @@ ul.task-list li input[type="checkbox"] {
 
 <section id="kompetensi-target" class="level2">
 <h2 class="anchored" data-anchor-id="kompetensi-target">Kompetensi target</h2>
-<p>Menyampaikan solusi secara persuasif berdasarkan kebutuhan target, menunjukkan manfaat yang relevan, mengidentifikasi hidden concern, serta mengadaptasi pitch dan artefak berdasarkan respons dan kebutuhan target. Kompetensi ini juga mencakup kemampuan membatasi klaim solusi, menjelaskan mekanisme kerja secara konkret, dan menentukan tindak lanjut yang sesuai dengan kewenangan stakeholder.</p>
+<p>Menyampaikan solusi secara persuasif berdasarkan kebutuhan target, menunjukkan manfaat yang relevan, mengidentifikasi hidden concern, merespons keberatan secara tepat, serta mengadaptasi pitch dan artefak berdasarkan feedback target.</p>
 </section>
 <section id="evidence-wajib" class="level2">
 <h2 class="anchored" data-anchor-id="evidence-wajib">Evidence wajib</h2>
 <ul>
 <li>Attention evidence dan solution hypothesis yang menghubungkan masalah target dengan mekanisme solusi.</li>
 <li>Pitch dan demonstration yang menjelaskan manfaat serta batas fungsi solusi.</li>
-<li>Identifikasi hidden concern dan perubahan artefak berdasarkan kebutuhan target.</li>
-<li>Evidence penggunaan AI, proses refinement, feedback, dan self-assessment.</li>
+<li>Transkrip respons target, identifikasi hidden concern, dan perubahan artefak berdasarkan feedback eksplisit.</li>
+<li>Evidence penggunaan AI, feedback, tindak lanjut, dan self-assessment.</li>
 </ul>
 <div class="callout callout-style-default callout-note callout-titled" title="Status Pengerjaan">
 <div class="callout-header d-flex align-content-center">
@@ -348,21 +348,19 @@ ul.task-list li input[type="checkbox"] {
 <section id="attention-evidence-dan-solution-hypothesis" class="level2">
 <h2 class="anchored" data-anchor-id="attention-evidence-dan-solution-hypothesis">Attention Evidence dan Solution Hypothesis</h2>
 <p><strong>Konteks Masalah:</strong></p>
-<p>Dalam pengembangan dashboard informasi ruangan kampus, saya mengidentifikasi permasalahan berupa informasi nama ruangan, lokasi, jadwal, dan status yang perlu diperiksa melalui beberapa sumber. Kondisi tersebut berpotensi menyulitkan mahasiswa yang ingin mengetahui informasi ruangan secara cepat, terutama ketika mereka belum mengetahui sumber informasi yang harus diperiksa.</p>
-<p>Masalah tersebut tidak hanya berkaitan dengan aksesibilitas informasi, tetapi juga kepercayaan terhadap informasi yang ditampilkan. Informasi status ruangan dapat menimbulkan kesalahpahaman apabila tidak disertai sumber data dan waktu pembaruan yang jelas. Oleh karena itu, solusi yang dikembangkan perlu memperhatikan dua kebutuhan sekaligus: kemudahan menemukan informasi dan transparansi mengenai keakuratan informasi.</p>
-<p><strong>Attention Evidence dan Pemetaan Kebutuhan Target:</strong></p>
+<p>Dalam pengembangan dashboard informasi ruangan kampus, saya mengidentifikasi bahwa informasi nama ruangan, lokasi, jadwal, dan status masih perlu diperiksa dari beberapa sumber. Kondisi ini dapat menyulitkan mahasiswa yang ingin mengetahui informasi ruangan secara cepat.</p>
+<p>Selain kemudahan akses, terdapat kebutuhan lain yang perlu diperhatikan. Informasi yang ditampilkan harus memiliki sumber yang jelas dan waktu pembaruan yang dapat diketahui pengguna. Hal ini penting karena informasi status ruangan yang tidak diperbarui dapat menimbulkan kesalahpahaman.</p>
+<p><strong>Pemetaan Attention dan Kebutuhan Target:</strong></p>
 <table class="caption-top table">
 <colgroup>
-<col style="width: 25%">
-<col style="width: 25%">
-<col style="width: 25%">
-<col style="width: 25%">
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
 </colgroup>
 <thead>
 <tr class="header">
 <th>Target</th>
 <th>Perhatian utama</th>
-<th>Kebutuhan yang teridentifikasi</th>
 <th>Value yang ditawarkan</th>
 </tr>
 </thead>
@@ -370,30 +368,25 @@ ul.task-list li input[type="checkbox"] {
 <tr class="odd">
 <td>Mahasiswa</td>
 <td>Kesulitan menemukan informasi ruangan</td>
-<td>Informasi yang mudah ditemukan dan dipahami</td>
 <td>Informasi ruangan tersedia dalam satu dashboard</td>
 </tr>
 <tr class="even">
 <td>Staf administrasi</td>
 <td>Akurasi dan sumber informasi</td>
-<td>Asal data dan waktu pembaruan yang dapat ditelusuri</td>
-<td>Sumber data dan waktu pembaruan ditampilkan</td>
+<td>Sumber data dan waktu pembaruan dapat ditelusuri</td>
 </tr>
 <tr class="odd">
 <td>Pengelola fasilitas</td>
 <td>Kesesuaian informasi dengan prosedur penggunaan ruangan</td>
-<td>Informasi tidak menggantikan kewenangan dan prosedur resmi</td>
-<td>Dashboard berfungsi sebagai media informasi</td>
+<td>Dashboard tidak menggantikan kewenangan dan prosedur resmi</td>
 </tr>
 <tr class="even">
 <td>Tim IT</td>
 <td>Keamanan dan integrasi sistem</td>
-<td>Sumber data jelas dan akses dapat dibatasi</td>
-<td>Pengembangan sistem mempertimbangkan sumber data serta hak akses</td>
+<td>Penggunaan sumber data yang jelas serta pembatasan akses</td>
 </tr>
 </tbody>
 </table>
-<p>Pemetaan tersebut menunjukkan bahwa setiap target memiliki perhatian yang berbeda. Mahasiswa lebih membutuhkan kemudahan akses, sedangkan staf administrasi dan pengelola fasilitas perlu memastikan informasi tetap sesuai dengan sumber serta prosedur resmi. Tim IT juga perlu mempertimbangkan keamanan dan kemungkinan integrasi sistem.</p>
 <p><strong>Solution Hypothesis:</strong></p>
 <p>Dashboard informasi ruangan yang menampilkan nama ruangan, lokasi, jadwal, status, sumber informasi, dan waktu pembaruan terakhir dapat membantu mahasiswa menemukan informasi secara lebih mudah sekaligus meningkatkan transparansi informasi yang ditampilkan.</p>
 <table class="caption-top table">
@@ -421,7 +414,7 @@ ul.task-list li input[type="checkbox"] {
 <tr class="even">
 <td>Waktu pembaruan tidak diketahui</td>
 <td>Menampilkan waktu pembaruan terakhir</td>
-<td>Pengguna dapat menilai kebaruan informasi</td>
+<td>Pengguna mengetahui kebaruan informasi</td>
 <td>Mengurangi ketidakpastian</td>
 </tr>
 <tr class="odd">
@@ -431,55 +424,59 @@ ul.task-list li input[type="checkbox"] {
 <td>Staf administrasi lebih mudah menjelaskan asal informasi</td>
 </tr>
 <tr class="even">
-<td>Status ruangan berpotensi disalahartikan sebagai izin penggunaan</td>
+<td>Status ruangan disalahartikan sebagai izin penggunaan</td>
 <td>Menambahkan keterangan batas fungsi</td>
 <td>Mengurangi kesalahpahaman</td>
 <td>Pengelola fasilitas tetap memiliki kendali atas prosedur resmi</td>
 </tr>
 </tbody>
 </table>
-<p>Dengan demikian, nilai utama solusi bukan sekadar menggabungkan informasi, tetapi juga membantu pengguna memahami konteks informasi tersebut. Dashboard diharapkan menjadi media pencarian informasi, bukan pengganti sistem administrasi atau prosedur peminjaman ruangan.</p>
 <hr>
 </section>
 <section id="pitch-dan-demonstration" class="level2">
 <h2 class="anchored" data-anchor-id="pitch-dan-demonstration">Pitch dan Demonstration</h2>
-<p><strong>Solution Pitch:</strong></p>
+<p><strong>Solution Pitch V1.0:</strong></p>
 <blockquote class="blockquote">
-<p>“Informasi ruangan kampus seharusnya bisa ditemukan dengan mudah dalam satu tempat. Saat ini, mahasiswa perlu memastikan sendiri informasi mengenai lokasi, jadwal, dan status ruangan dari beberapa sumber. Dashboard ini membantu menggabungkan informasi tersebut agar lebih mudah diakses. Selain itu, terdapat sumber informasi dan waktu pembaruan terakhir sehingga pengguna dapat mengetahui asal serta kebaruan datanya. Dengan begitu, mahasiswa memiliki referensi informasi yang lebih terstruktur sebelum menggunakan ruangan. Dashboard ini hanya berfungsi sebagai media informasi dan tidak menggantikan prosedur peminjaman ruangan yang berlaku.”</p>
+<p>“Informasi ruangan kampus seharusnya bisa ditemukan dengan mudah dalam satu tempat. Saat ini, mahasiswa perlu memastikan sendiri informasi mengenai lokasi, jadwal, dan status ruangan dari beberapa sumber. Dashboard ini membantu menggabungkan informasi tersebut agar lebih mudah diakses. Dengan satu tampilan, mahasiswa dapat melihat informasi ruangan tanpa harus mencari dari banyak sumber. Dashboard ini berfungsi sebagai media informasi dan tidak menggantikan prosedur peminjaman ruangan yang berlaku.”</p>
 </blockquote>
-<p><strong>Strategi Penyampaian Pitch:</strong></p>
-<p>Pitch disusun dengan urutan problem–solution–benefit–boundary. Saya memulai dengan masalah yang dekat dengan pengalaman mahasiswa, kemudian memperkenalkan dashboard sebagai mekanisme penyelesaian. Setelah itu, saya menjelaskan manfaat yang dapat diperoleh target dan menutup dengan batas fungsi solusi.</p>
-<p>Urutan tersebut digunakan agar target tidak hanya memahami fitur yang ditawarkan, tetapi juga mengetahui alasan fitur tersebut diperlukan dan hal-hal yang memang belum dapat dilakukan oleh prototype.</p>
-<p><strong>Alur Demonstrasi Prototype:</strong></p>
-<p>Saya menggunakan prototype V1.0 sebagai dasar demonstrasi untuk menunjukkan bagaimana mahasiswa dapat menemukan informasi ruangan melalui satu tampilan. Demonstrasi berfokus pada empat informasi utama:</p>
+<p><strong>Alur Demonstrasi Prototype V1.0:</strong></p>
+<p>Saya menggunakan prototype V1.0 untuk menunjukkan bagaimana mahasiswa dapat menemukan informasi ruangan melalui satu tampilan. Demonstrasi berfokus pada empat informasi utama:</p>
 <ol type="1">
-<li><strong>Nama ruangan:</strong> membantu pengguna mengenali ruang yang dicari.</li>
-<li><strong>Lokasi:</strong> membantu mahasiswa menemukan posisi ruangan.</li>
-<li><strong>Jadwal penggunaan:</strong> memberikan informasi mengenai waktu penggunaan ruangan.</li>
-<li><strong>Status ruangan:</strong> memberikan gambaran kondisi penggunaan berdasarkan informasi yang tersedia.</li>
+<li>Nama ruangan sebagai identitas ruang yang dicari.</li>
+<li>Lokasi untuk membantu mahasiswa menemukan ruangan.</li>
+<li>Jadwal penggunaan untuk mengetahui informasi waktu.</li>
+<li>Status ruangan untuk memberikan gambaran kondisi penggunaan.</li>
 </ol>
-<p>Dalam menjelaskan manfaatnya, saya menekankan bahwa penggabungan informasi membuat proses pencarian lebih terstruktur. Namun, status yang ditampilkan tidak dapat dianggap sebagai izin penggunaan ruangan. Mahasiswa tetap perlu mengikuti prosedur dan ketentuan resmi kampus.</p>
-<p>Setelah mengevaluasi kebutuhan informasi yang lebih lengkap, demonstrasi V2.0 juga perlu memperlihatkan dua elemen tambahan, yaitu sumber informasi dan waktu pembaruan terakhir. Kedua elemen ini membantu pengguna memahami asal data dan menilai apakah informasi masih relevan.</p>
-<p><strong>Pertanyaan Kritis dan Antisipasi Respons:</strong></p>
-<blockquote class="blockquote">
-<p>“Kalau status ruangan ditampilkan di dashboard, bagaimana mahasiswa bisa memastikan bahwa informasi tersebut masih terbaru? Bagaimana juga kalau data yang ditampilkan tidak sesuai dengan informasi dari administrasi?”</p>
-</blockquote>
-<p>Pertanyaan tersebut menunjukkan bahwa kemudahan tampilan saja belum cukup untuk membangun kepercayaan pengguna. Saya perlu menjelaskan mekanisme transparansi informasi, bukan sekadar menyatakan bahwa dashboard menyediakan data yang lengkap.</p>
-<p>Respons yang disiapkan adalah menjelaskan bahwa dashboard menampilkan sumber informasi dan waktu pembaruan terakhir. Jika terdapat perbedaan dengan informasi resmi, pengguna perlu mengacu pada pihak administrasi yang berwenang. Dashboard tidak boleh menjadi sumber keputusan yang mengesampingkan informasi resmi kampus.</p>
+<p>Dalam demonstrasi, saya menjelaskan bahwa dashboard bukan sistem peminjaman. Informasi yang ditampilkan berfungsi sebagai referensi, sedangkan keputusan dan prosedur penggunaan ruangan tetap mengikuti ketentuan resmi kampus.</p>
+<p><strong>Transkrip Role-play Pitch dengan Target Staf Administrasi</strong></p>
+<p><em>Target: Staf administrasi kampus.</em></p>
+<p><em>Tujuan: Menguji apakah manfaat dashboard dapat diterima oleh pihak yang memperhatikan akurasi data, sumber informasi, dan kewenangan pengelolaan ruangan.</em></p>
+<p><strong>Pembukaan dan penyampaian pitch</strong></p>
+<p><strong>Keisha:</strong> “Saya ingin memperkenalkan dashboard informasi ruangan kampus. Tujuannya adalah membantu mahasiswa menemukan nama ruangan, lokasi, jadwal, dan status dalam satu tampilan. Dengan begitu, mahasiswa tidak perlu mencari informasi dari beberapa sumber secara terpisah.”</p>
+<p><strong>Staf Administrasi:</strong> “Idenya cukup membantu, tetapi bagaimana kami bisa memastikan informasi yang ditampilkan sesuai dengan data administrasi? Kami tidak ingin mahasiswa melihat informasi yang sudah tidak berlaku.”</p>
+<p><strong>Keisha:</strong> “Berarti kebutuhan utamanya bukan hanya informasi yang mudah ditemukan, tetapi juga kepastian mengenai sumber dan waktu pembaruan data. Saya perlu memastikan pengguna bisa mengetahui dari mana informasi berasal dan kapan terakhir diperbarui.”</p>
+<p><strong>Staf Administrasi:</strong> “Betul. Kalau tidak ada waktu pembaruan, mahasiswa bisa menganggap informasi itu masih berlaku padahal jadwalnya sudah berubah.”</p>
+<p><strong>Keisha:</strong> “Saya setuju. Karena itu, saya akan menambahkan keterangan waktu pembaruan terakhir pada setiap informasi ruangan. Saya juga akan mencantumkan sumber informasi agar pengguna bisa mengetahui asal datanya.”</p>
+<p><strong>Pendalaman hidden concern</strong></p>
+<p><strong>Staf Administrasi:</strong> “Lalu siapa yang bertanggung jawab kalau informasi di dashboard berbeda dengan data administrasi?”</p>
+<p><strong>Keisha:</strong> “Untuk hal tersebut, dashboard tidak seharusnya menjadi sumber keputusan yang berdiri sendiri. Informasi resmi dari administrasi tetap menjadi acuan. Saya akan memperjelas bahwa dashboard merupakan media penyajian informasi, sedangkan pembaruan dan pengesahan data tetap berada pada pihak yang berwenang.”</p>
+<p><strong>Staf Administrasi:</strong> “Bagaimana kalau datanya belum diperiksa atau belum dikonfirmasi?”</p>
+<p><strong>Keisha:</strong> “Saya akan menambahkan status ‘Belum dikonfirmasi’ supaya pengguna tidak menganggap semua informasi sudah diverifikasi. Dengan begitu, informasi yang belum dipastikan tidak ditampilkan seolah-olah merupakan informasi final.”</p>
+<p><strong>Pembahasan batas fungsi</strong></p>
+<p><strong>Staf Administrasi:</strong> “Apakah mahasiswa bisa langsung memesan ruangan melalui dashboard?”</p>
+<p><strong>Keisha:</strong> “Tidak. Saya akan membatasi fungsi dashboard sebagai media informasi saja. Mahasiswa tetap harus mengikuti prosedur peminjaman resmi. Saya tidak akan menambahkan fitur pemesanan karena hal tersebut membutuhkan kewenangan dan mekanisme administrasi tersendiri.”</p>
+<p><strong>Staf Administrasi:</strong> “Kalau begitu, batas fungsinya harus terlihat jelas. Jangan sampai mahasiswa mengira status kosong berarti mereka otomatis boleh menggunakan ruangan.”</p>
+<p><strong>Keisha:</strong> “Saya akan menambahkan keterangan bahwa status ruangan bukan merupakan izin penggunaan. Saya juga akan memastikan penjelasan tersebut terlihat pada tampilan dashboard, bukan hanya disampaikan ketika presentasi.”</p>
+<p><strong>Penutupan dan konfirmasi</strong></p>
+<p><strong>Keisha:</strong> “Jadi, dari pembahasan ini ada beberapa hal yang perlu saya perbaiki: mencantumkan sumber informasi, menampilkan waktu pembaruan, menyediakan status ‘Belum dikonfirmasi’, dan memperjelas bahwa dashboard bukan sistem peminjaman atau pemberi izin penggunaan ruangan.”</p>
+<p><strong>Staf Administrasi:</strong> “Ya, empat hal itu penting untuk diperhatikan. Untuk mekanisme pembaruan dan sumber data yang benar-benar digunakan, tetap perlu disesuaikan dengan prosedur administrasi.”</p>
+<p><strong>Keisha:</strong> “Baik. Saya akan memasukkan empat perubahan tersebut ke rancangan V2.0. Untuk mekanisme pembaruan dan sumber data resmi, saya akan menjadikannya bagian dari tindak lanjut sebelum pengembangan berikutnya.”</p>
 <hr>
 </section>
 <section id="hidden-concern-dan-adaptation" class="level2">
 <h2 class="anchored" data-anchor-id="hidden-concern-dan-adaptation">Hidden Concern dan Adaptation</h2>
-<p><strong>Hidden Concern Utama: Akurasi Data dan Kejelasan Tanggung Jawab</strong></p>
-<p>Pada awal pengembangan, perhatian saya lebih banyak diarahkan pada kemudahan mahasiswa dalam mencari informasi ruangan. Namun, dari pemetaan kebutuhan stakeholder, saya mengidentifikasi kekhawatiran lain yang sama pentingnya, yaitu keakuratan informasi dan kejelasan pihak yang bertanggung jawab atas data.</p>
-<p>Dashboard dapat terlihat sederhana dan mudah digunakan, tetapi tetap berisiko menimbulkan kesalahpahaman apabila pengguna tidak mengetahui sumber data atau waktu pembaruannya. Selain itu, informasi status ruangan dapat dianggap sebagai kepastian bahwa ruangan boleh digunakan, padahal keputusan penggunaan tetap mengikuti prosedur resmi.</p>
-<p>Saya mengidentifikasi tiga hidden concern utama:</p>
-<ol type="1">
-<li><strong>Data freshness:</strong> pengguna perlu mengetahui kapan informasi terakhir diperbarui.</li>
-<li><strong>Source of truth:</strong> harus ada sumber informasi yang jelas apabila terdapat perbedaan data.</li>
-<li><strong>Authority boundary:</strong> dashboard tidak boleh mengambil alih kewenangan administrasi atau pengelola fasilitas.</li>
-</ol>
-<p><strong>Perubahan Artefak V1.0 menjadi V2.0:</strong></p>
+<p><strong>Hidden Concern yang Teridentifikasi dari Respons Target:</strong></p>
+<p>Dari dialog dengan target staf administrasi, saya mengidentifikasi empat kekhawatiran yang sebelumnya belum terlihat secara jelas pada rancangan awal.</p>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 33%">
@@ -488,9 +485,48 @@ ul.task-list li input[type="checkbox"] {
 </colgroup>
 <thead>
 <tr class="header">
+<th>Respons target</th>
+<th>Hidden concern</th>
+<th>Implikasi terhadap solusi</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>“Bagaimana memastikan informasi sesuai dengan data administrasi?”</td>
+<td>Akurasi dan kesesuaian sumber</td>
+<td>Sumber informasi perlu dicantumkan</td>
+</tr>
+<tr class="even">
+<td>“Mahasiswa bisa melihat informasi yang sudah tidak berlaku.”</td>
+<td>Kebaruan data</td>
+<td>Waktu pembaruan terakhir perlu ditampilkan</td>
+</tr>
+<tr class="odd">
+<td>“Bagaimana kalau datanya belum diperiksa?”</td>
+<td>Ketidakpastian status verifikasi</td>
+<td>Perlu status “Belum dikonfirmasi”</td>
+</tr>
+<tr class="even">
+<td>“Status kosong bukan berarti mahasiswa otomatis boleh menggunakan ruangan.”</td>
+<td>Kesalahpahaman kewenangan</td>
+<td>Batas fungsi dashboard harus terlihat pada tampilan</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Perubahan Artefak V1.0 menjadi V2.0:</strong></p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
 <th>Aspek</th>
 <th>V1.0</th>
 <th>V2.0</th>
+<th>Alasan perubahan</th>
 </tr>
 </thead>
 <tbody>
@@ -498,43 +534,94 @@ ul.task-list li input[type="checkbox"] {
 <td>Informasi ruangan</td>
 <td>Nama dan lokasi</td>
 <td>Nama dan lokasi</td>
+<td>Dipertahankan sebagai informasi utama</td>
 </tr>
 <tr class="even">
 <td>Jadwal</td>
 <td>Jadwal penggunaan</td>
 <td>Jadwal penggunaan</td>
+<td>Dipertahankan sebagai referensi waktu</td>
 </tr>
 <tr class="odd">
 <td>Status</td>
 <td>Status ruangan</td>
-<td>Status ruangan</td>
+<td>Status ruangan dengan keterangan yang lebih jelas</td>
+<td>Menghindari anggapan bahwa status kosong berarti izin penggunaan</td>
 </tr>
 <tr class="even">
 <td>Sumber informasi</td>
 <td>Belum ditampilkan</td>
 <td>Ditambahkan sumber informasi</td>
+<td>Menjawab pertanyaan target tentang asal data</td>
 </tr>
 <tr class="odd">
 <td>Waktu pembaruan</td>
 <td>Belum ditampilkan</td>
 <td>Ditambahkan waktu pembaruan terakhir</td>
+<td>Menjawab kekhawatiran mengenai informasi yang sudah tidak berlaku</td>
 </tr>
 <tr class="even">
-<td>Batas fungsi</td>
-<td>Belum dijelaskan secara tegas</td>
-<td>Diperjelas bahwa dashboard bukan sistem peminjaman</td>
+<td>Status verifikasi</td>
+<td>Belum tersedia</td>
+<td>Ditambahkan status “Belum dikonfirmasi”</td>
+<td>Menunjukkan bahwa informasi belum tentu sudah diverifikasi</td>
 </tr>
 <tr class="odd">
-<td>Kejelasan informasi</td>
-<td>Pengguna hanya melihat informasi utama</td>
-<td>Pengguna memperoleh konteks sumber dan kebaruan data</td>
+<td>Batas fungsi</td>
+<td>Belum dijelaskan secara tegas</td>
+<td>Diperjelas bahwa dashboard bukan sistem peminjaman atau pemberi izin</td>
+<td>Menjawab keberatan mengenai kewenangan penggunaan ruangan</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Alasan Adaptasi:</strong></p>
-<p>Saya tidak hanya mempertahankan rancangan awal berdasarkan aspek visual. Saya menambahkan sumber informasi dan waktu pembaruan karena kedua elemen tersebut menjawab kebutuhan transparansi serta membantu pengguna menilai kebaruan informasi.</p>
-<p>Saya juga memperjelas batas klaim solusi. Dashboard tidak menjamin bahwa seluruh informasi selalu terbaru dan tidak dapat menggantikan prosedur peminjaman resmi. Manfaat yang ditawarkan dibatasi pada kemudahan pencarian informasi dan transparansi sumber data.</p>
-<p>Perubahan tersebut menunjukkan bahwa pengembangan solusi tidak cukup hanya berorientasi pada fitur yang terlihat oleh pengguna. Saya juga perlu mempertimbangkan kebutuhan operasional dan risiko yang mungkin muncul ketika solusi digunakan.</p>
+<p><strong>Contoh Perubahan Tampilan Informasi:</strong></p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Elemen</th>
+<th>Contoh isi pada V2.0</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Nama ruangan</td>
+<td>Ruang Kelas A</td>
+</tr>
+<tr class="even">
+<td>Lokasi</td>
+<td>Gedung A, Lantai 2</td>
+</tr>
+<tr class="odd">
+<td>Jadwal</td>
+<td>Sesuai jadwal yang tersedia</td>
+</tr>
+<tr class="even">
+<td>Status</td>
+<td>Belum dikonfirmasi</td>
+</tr>
+<tr class="odd">
+<td>Sumber informasi</td>
+<td>Sumber administrasi terkait</td>
+</tr>
+<tr class="even">
+<td>Pembaruan terakhir</td>
+<td>Waktu pembaruan terakhir</td>
+</tr>
+<tr class="odd">
+<td>Keterangan</td>
+<td>Informasi ini bukan izin penggunaan ruangan. Ikuti prosedur resmi kampus.</td>
+</tr>
+</tbody>
+</table>
+<p>Contoh tersebut menunjukkan elemen informasi yang perlu tersedia pada prototype. Isi data aktual tetap harus disesuaikan dengan sumber resmi yang digunakan.</p>
+<p><strong>Analisis Adaptasi:</strong></p>
+<p>Perubahan V1.0 menjadi V2.0 tidak hanya berupa penambahan fitur, tetapi merupakan respons terhadap keberatan yang disampaikan target.</p>
+<p>Pertama, pertanyaan mengenai kesesuaian data mendorong saya menambahkan sumber informasi. Kedua, kekhawatiran mengenai data yang sudah tidak berlaku mendorong penambahan waktu pembaruan. Ketiga, pertanyaan mengenai informasi yang belum diverifikasi mendorong penambahan status “Belum dikonfirmasi”. Terakhir, keberatan mengenai status ruangan sebagai izin penggunaan mendorong penegasan batas fungsi dashboard.</p>
+<p>Saya juga mengubah cara menjelaskan solusi. Pada V1.0, saya lebih banyak menekankan kemudahan pencarian informasi. Pada V2.0, saya menekankan kemudahan akses sekaligus transparansi sumber, waktu pembaruan, status verifikasi, dan batas kewenangan.</p>
 <p><strong>Rencana Pengembangan V3.0:</strong></p>
 <p>V2.0 menjadi dasar pengembangan berikutnya. Pada V3.0, saya akan memperjelas:</p>
 <ul>
@@ -542,9 +629,8 @@ ul.task-list li input[type="checkbox"] {
 <li>Pembagian tanggung jawab antara pengelola data dan pengguna dashboard.</li>
 <li>Penggunaan sumber data resmi agar tidak terjadi duplikasi informasi.</li>
 <li>Pembatasan akses agar perubahan data hanya dapat dilakukan oleh pihak yang berwenang.</li>
-<li>Penanganan apabila terdapat perbedaan antara informasi dashboard dan sumber resmi.</li>
+<li>Prosedur penanganan jika informasi dashboard berbeda dengan data administrasi.</li>
 </ul>
-<p>Masukan dari staf administrasi atau pihak yang memahami pengelolaan ruangan diperlukan untuk memastikan rancangan V3.0 sesuai dengan kebutuhan operasional kampus. Dengan demikian, pengembangan selanjutnya tidak hanya berdasarkan asumsi desain, tetapi juga mempertimbangkan prosedur dan kewenangan yang berlaku.</p>
 <hr>
 </section>
 <section id="analisis-repertoire-dan-penggunaan-ai" class="level2">
@@ -572,27 +658,29 @@ ul.task-list li input[type="checkbox"] {
 </tr>
 <tr class="odd">
 <td>Audience adaptation</td>
-<td>Menyesuaikan penekanan pitch berdasarkan kebutuhan mahasiswa, administrasi, pengelola fasilitas, dan tim IT</td>
+<td>Menyesuaikan penjelasan berdasarkan kebutuhan staf administrasi</td>
 </tr>
 <tr class="even">
 <td>Active listening</td>
-<td>Mempertimbangkan kekhawatiran mengenai akurasi informasi, bukan hanya tampilan</td>
+<td>Memperhatikan keberatan target mengenai akurasi dan kewenangan</td>
 </tr>
 <tr class="odd">
 <td>Clarifying questions</td>
-<td>Mengidentifikasi sumber kekhawatiran dan kebutuhan yang belum terjawab</td>
+<td>Menggali kebutuhan yang belum terjawab</td>
 </tr>
 <tr class="even">
 <td>Boundary setting</td>
 <td>Menjelaskan bahwa dashboard bukan pengganti sistem peminjaman resmi</td>
 </tr>
 <tr class="odd">
-<td>Evidence-based persuasion</td>
-<td>Membatasi manfaat yang disampaikan pada fungsi yang memang tersedia dalam prototype</td>
+<td>Responsive adaptation</td>
+<td>Mengubah fitur dan penjelasan berdasarkan keberatan yang disampaikan target</td>
 </tr>
 </tbody>
 </table>
-<p>Penggunaan repertoire tersebut membantu saya menyusun pitch yang tidak hanya berfokus pada keunggulan solusi. Saya perlu menghubungkan setiap fitur dengan kebutuhan target dan menjelaskan batas kemampuan solusi secara terbuka.</p>
+<p><strong>Contoh Penerapan Active Listening:</strong></p>
+<p>Ketika target mempertanyakan kesesuaian data, saya tidak langsung mempertahankan rancangan awal. Saya terlebih dahulu mengidentifikasi bahwa kekhawatiran tersebut berkaitan dengan sumber data dan tanggung jawab pembaruan. Setelah itu, saya menghubungkan kekhawatiran tersebut dengan perubahan fitur yang konkret.</p>
+<p>Hal ini membantu saya menghindari respons defensif dan mengarahkan percakapan pada kebutuhan yang perlu diselesaikan.</p>
 <p><strong>Penggunaan dan Integrasi AI:</strong></p>
 <ul>
 <li><strong>Alat AI yang digunakan:</strong> ChatGPT.</li>
@@ -605,15 +693,22 @@ ul.task-list li input[type="checkbox"] {
 <p><strong>Hasil dan Refinement:</strong></p>
 <p>AI membantu mengidentifikasi bahwa klaim mengenai peningkatan efektivitas penggunaan ruangan perlu dibatasi karena belum terdapat hasil pengukuran implementasi. Oleh karena itu, saya mempertahankan manfaat yang dapat dijelaskan secara langsung, yaitu kemudahan menemukan informasi dan transparansi sumber serta waktu pembaruan.</p>
 <p>AI juga membantu menyederhanakan penjelasan pitch agar lebih mudah dipahami mahasiswa tanpa menghilangkan aspek penting yang berkaitan dengan akurasi data.</p>
-<p>Salah satu hasil refinement yang penting adalah perubahan penekanan dari sekadar “dashboard menyediakan informasi ruangan” menjadi “dashboard menyediakan informasi ruangan beserta sumber dan waktu pembaruannya”. Perubahan ini membuat manfaat solusi lebih spesifik dan menjawab kebutuhan kepercayaan pengguna.</p>
-<p><strong>Pemeriksaan Batas Penggunaan AI:</strong></p>
-<p>AI digunakan sebagai alat bantu evaluasi bahasa dan framing, bukan sebagai sumber fakta mengenai kebijakan pengelolaan ruangan. Saya tetap memeriksa apakah saran yang diberikan sesuai dengan kemampuan prototype dan tidak menambahkan fitur yang belum tersedia.</p>
-<p>Keputusan mengenai fitur, sumber data, akses, dan prosedur tetap memerlukan pertimbangan pihak yang berwenang. Dengan demikian, AI membantu meningkatkan kualitas penyampaian, sedangkan keputusan substantif tetap didasarkan pada analisis kebutuhan dan batas kemampuan solusi.</p>
+<p>Saya tetap membedakan saran AI dan respons target. AI digunakan untuk mengevaluasi bahasa dan struktur argumentasi, sedangkan kebutuhan operasional, sumber data, dan kewenangan pengelolaan perlu dikonfirmasi kepada pihak terkait.</p>
 <hr>
 </section>
 <section id="evidence-feedback-dan-next-step" class="level2">
 <h2 class="anchored" data-anchor-id="evidence-feedback-dan-next-step">Evidence, Feedback, dan Next Step</h2>
 <p><strong>Evidence Artefak:</strong></p>
+<ol type="1">
+<li><strong>Prototype V1.0:</strong> rancangan awal yang menampilkan nama ruangan, lokasi, jadwal, dan status.</li>
+<li><strong>Prototype V2.0:</strong> pengembangan yang menambahkan sumber informasi, waktu pembaruan terakhir, status verifikasi, dan keterangan batas fungsi.</li>
+<li><strong>Transkrip Role-play:</strong> dialog dengan target staf administrasi yang memperlihatkan pertanyaan, keberatan, dan respons terhadap pitch.</li>
+<li><strong>Stakeholder Mapping:</strong> pemetaan kebutuhan mahasiswa, staf administrasi, pengelola fasilitas, dan tim IT.</li>
+<li><strong>Perbandingan Versi:</strong> dokumentasi perubahan V1.0 ke V2.0 berdasarkan masukan target.</li>
+<li><strong>Pitch Refinement:</strong> perubahan cara menyampaikan manfaat dan batas fungsi solusi.</li>
+<li><strong>AI Evaluation:</strong> prompt dan hasil evaluasi AI terhadap bahasa serta klaim pitch.</li>
+</ol>
+<p><strong>Feedback dan Tindakan Adaptif:</strong></p>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 33%">
@@ -622,68 +717,57 @@ ul.task-list li input[type="checkbox"] {
 </colgroup>
 <thead>
 <tr class="header">
-<th>Evidence</th>
-<th>Isi dan fungsi</th>
-<th>Keterkaitan dengan kompetensi</th>
+<th>Feedback target</th>
+<th>Respons saya</th>
+<th>Perubahan konkret</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td>Prototype V1.0</td>
-<td>Rancangan awal yang menampilkan nama ruangan, lokasi, jadwal, dan status</td>
-<td>Menunjukkan bentuk awal solusi</td>
+<td>Sumber informasi harus jelas</td>
+<td>Menjelaskan bahwa informasi perlu dapat ditelusuri</td>
+<td>Menambahkan elemen sumber informasi</td>
 </tr>
 <tr class="even">
-<td>Prototype V2.0</td>
-<td>Pengembangan yang menambahkan sumber informasi dan waktu pembaruan terakhir</td>
-<td>Membuktikan adaptasi berdasarkan kebutuhan transparansi</td>
+<td>Informasi dapat sudah tidak berlaku</td>
+<td>Mengakui perlunya indikator kebaruan data</td>
+<td>Menambahkan waktu pembaruan terakhir</td>
 </tr>
 <tr class="odd">
-<td>Perbandingan V1.0 dan V2.0</td>
-<td>Dokumentasi perubahan fitur beserta alasan perubahan</td>
-<td>Menunjukkan kemampuan mengevaluasi dan memperbaiki artefak</td>
+<td>Data mungkin belum diperiksa</td>
+<td>Menjelaskan bahwa status verifikasi perlu dibedakan</td>
+<td>Menambahkan status “Belum dikonfirmasi”</td>
 </tr>
 <tr class="even">
-<td>Stakeholder Mapping</td>
-<td>Pemetaan kebutuhan mahasiswa, staf administrasi, pengelola fasilitas, dan tim IT</td>
-<td>Menunjukkan pemahaman terhadap perbedaan kebutuhan target</td>
-</tr>
-<tr class="odd">
-<td>Solution Pitch</td>
-<td>Naskah penyampaian masalah, solusi, manfaat, dan batas fungsi</td>
-<td>Menunjukkan kemampuan persuasi</td>
-</tr>
-<tr class="even">
-<td>Pitch Refinement</td>
-<td>Hasil evaluasi bahasa dan batas klaim solusi dengan bantuan AI</td>
-<td>Menunjukkan penggunaan AI secara kritis</td>
+<td>Status kosong bukan izin penggunaan</td>
+<td>Memperjelas bahwa dashboard hanya media informasi</td>
+<td>Menambahkan keterangan batas fungsi</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Evaluasi Feedback dan Hidden Concern:</strong></p>
-<p>Dalam mengevaluasi rancangan, saya membedakan antara kebutuhan yang dapat diidentifikasi melalui pemetaan stakeholder dan masukan langsung yang masih perlu dikonfirmasi kepada pihak terkait.</p>
-<p>Kebutuhan utama yang menjadi dasar refinement adalah:</p>
+<p><strong>Hasil Pembahasan dan Kesepakatan:</strong></p>
+<p>Dari pembahasan tersebut, terdapat beberapa poin yang menjadi dasar perbaikan rancangan:</p>
 <ul>
-<li>Mahasiswa membutuhkan informasi yang mudah ditemukan.</li>
-<li>Staf administrasi membutuhkan kejelasan sumber dan kebaruan data.</li>
-<li>Pengelola fasilitas membutuhkan batas fungsi yang tidak mengganggu prosedur resmi.</li>
-<li>Tim IT membutuhkan kejelasan sumber data dan pengaturan akses.</li>
+<li>Dashboard diposisikan sebagai media informasi, bukan sistem peminjaman.</li>
+<li>Sumber informasi perlu dicantumkan agar asal data dapat diketahui.</li>
+<li>Waktu pembaruan perlu ditampilkan agar pengguna dapat menilai kebaruan informasi.</li>
+<li>Informasi yang belum diverifikasi perlu diberi status “Belum dikonfirmasi”.</li>
+<li>Prosedur resmi kampus tetap menjadi acuan penggunaan ruangan.</li>
 </ul>
-<p>Dari kebutuhan tersebut, saya memprioritaskan penambahan sumber informasi, waktu pembaruan, dan penjelasan batas fungsi pada V2.0. Validasi langsung dengan staf administrasi dan pengelola fasilitas tetap menjadi langkah penting sebelum fitur dan mekanisme operasional dikembangkan lebih jauh.</p>
+<p>Terdapat pula hal-hal yang belum dapat dipastikan hanya melalui pembahasan, yaitu sumber data resmi yang akan digunakan, frekuensi pembaruan, serta pihak yang bertanggung jawab memperbarui informasi. Ketiga hal tersebut menjadi agenda validasi lanjutan, bukan keputusan yang diasumsikan sudah disetujui.</p>
 <p><strong>Evaluasi dan Pembelajaran:</strong></p>
-<p>Dari proses pengembangan pitch, saya memahami bahwa solusi yang terlihat menarik belum tentu menjawab seluruh kekhawatiran target. Saya perlu menjelaskan bukan hanya manfaat yang diterima pengguna, tetapi juga bagaimana informasi diperoleh, seberapa baru informasi tersebut, dan siapa yang memiliki kewenangan untuk mengelolanya.</p>
-<p>Saya juga belajar bahwa penyampaian manfaat harus disertai batas fungsi yang jelas. Jika saya hanya menekankan bahwa dashboard menampilkan status ruangan, pengguna dapat salah mengartikan informasi tersebut sebagai izin untuk menggunakan ruangan. Oleh karena itu, batas antara media informasi dan sistem administrasi perlu disampaikan sejak awal.</p>
-<p>Selain itu, saya memahami pentingnya menyesuaikan pesan berdasarkan audiens. Mahasiswa perlu diyakinkan melalui kemudahan akses, sedangkan staf administrasi dan pengelola fasilitas perlu mendapatkan penjelasan mengenai sumber data, pembaruan, serta kewenangan.</p>
+<p>Saya memahami bahwa solusi yang terlihat menarik belum tentu menjawab seluruh kekhawatiran target. Sebelumnya, saya lebih berfokus pada kemudahan akses informasi. Namun, respons target menunjukkan bahwa akurasi, transparansi, dan kewenangan merupakan bagian penting dari penerimaan solusi.</p>
+<p>Saya juga belajar untuk tidak langsung mempertahankan ide awal ketika mendapatkan keberatan. Saya perlu memahami alasan di balik keberatan tersebut, mengajukan klarifikasi, kemudian menentukan perubahan yang benar-benar menjawab kebutuhan target.</p>
+<p>Perubahan V1.0 menjadi V2.0 memperlihatkan bahwa respons komunikasi dapat diterjemahkan menjadi perubahan artefak. Dengan demikian, pitch tidak berhenti pada penyampaian ide, tetapi menjadi proses untuk memperbaiki solusi berdasarkan masukan.</p>
 <p><strong>Next Step:</strong></p>
 <ul>
-<li>Melakukan validasi kebutuhan dengan staf administrasi atau pihak yang memahami pengelolaan ruangan.</li>
-<li>Memastikan sumber data dan frekuensi pembaruan yang sesuai dengan prosedur kampus.</li>
-<li>Menentukan pembagian tanggung jawab pengelolaan informasi.</li>
-<li>Meminta masukan mengenai kejelasan informasi dan batas fungsi dashboard.</li>
-<li>Mengembangkan V3.0 berdasarkan masukan operasional yang telah dikonfirmasi.</li>
-<li>Mengevaluasi kembali apakah setiap fitur benar-benar menjawab kebutuhan pengguna.</li>
+<li>Meminta masukan lanjutan dari staf administrasi mengenai sumber data yang dapat digunakan.</li>
+<li>Memastikan frekuensi pembaruan informasi sesuai dengan prosedur kampus.</li>
+<li>Menentukan pihak yang bertanggung jawab atas pembaruan dan verifikasi data.</li>
+<li>Menguji apakah label “Belum dikonfirmasi” dan keterangan batas fungsi mudah dipahami mahasiswa.</li>
+<li>Mengembangkan V3.0 berdasarkan hasil validasi operasional.</li>
+<li>Mendokumentasikan perubahan prototype agar setiap revisi dapat ditelusuri ke masukan yang mendasarinya.</li>
 </ul>
-<p>Keberhasilan langkah berikutnya akan dinilai dari kejelasan sumber data, mekanisme pembaruan yang dapat dijalankan, kesesuaian dengan prosedur resmi, serta kemampuan pengguna memahami bahwa dashboard merupakan media informasi.</p>
 <hr>
 </section>
 <section id="self-assessment-rubrik-evaluasi-mandiri" class="level2">
@@ -705,7 +789,7 @@ ul.task-list li input[type="checkbox"] {
 <tr class="odd">
 <td><strong>Person &amp; Character</strong></td>
 <td style="text-align: right;"><strong>4</strong></td>
-<td>Memetakan kebutuhan mahasiswa, staf administrasi, pengelola fasilitas, dan tim IT secara spesifik. Saya mempertimbangkan perbedaan kepentingan pengguna akhir dan pihak operasional dalam merancang solusi serta menyesuaikan penekanan pitch berdasarkan kebutuhan masing-masing target.</td>
+<td>Memetakan kebutuhan mahasiswa, staf administrasi, pengelola fasilitas, dan tim IT secara spesifik. Saya mempertimbangkan perbedaan kepentingan pengguna akhir dan pihak operasional dalam merancang solusi serta menyesuaikan penekanan pitch berdasarkan kebutuhan target.</td>
 </tr>
 <tr class="even">
 <td><strong>Objective &amp; State</strong></td>
@@ -715,24 +799,25 @@ ul.task-list li input[type="checkbox"] {
 <tr class="odd">
 <td><strong>Repertoire, Language &amp; AI</strong></td>
 <td style="text-align: right;"><strong>4</strong></td>
-<td>Menggunakan problem framing, benefit-based persuasion, audience adaptation, active listening, dan boundary setting. AI dimanfaatkan secara proporsional untuk mengevaluasi bahasa, memperbaiki struktur pitch, serta mengidentifikasi klaim yang belum memiliki bukti pendukung.</td>
+<td>Menggunakan problem framing, benefit-based persuasion, audience adaptation, active listening, clarifying questions, dan boundary setting. AI dimanfaatkan untuk mengevaluasi bahasa dan mengidentifikasi klaim yang belum memiliki bukti pendukung.</td>
 </tr>
 <tr class="even">
 <td><strong>Response &amp; Adaptation</strong></td>
 <td style="text-align: right;"><strong>4</strong></td>
-<td>Mengembangkan V1.0 menjadi V2.0 dengan menambahkan sumber informasi dan waktu pembaruan. Saya juga memperjelas batas fungsi dashboard dan menghubungkan setiap perubahan dengan kebutuhan transparansi serta pencegahan kesalahpahaman pengguna.</td>
+<td>Menunjukkan hubungan langsung antara keberatan target dan perubahan artefak. Pertanyaan mengenai sumber data, kebaruan informasi, status verifikasi, dan batas kewenangan diterjemahkan menjadi perubahan spesifik pada V2.0.</td>
 </tr>
 <tr class="odd">
 <td><strong>Agreement, Action &amp; Relationship</strong></td>
 <td style="text-align: right;"><strong>4</strong></td>
-<td>Menetapkan batas fungsi solusi, mengidentifikasi kebutuhan tindak lanjut, dan menyusun langkah pengembangan V3.0 berdasarkan kebutuhan stakeholder. Saya juga mempertimbangkan pentingnya validasi operasional dan keterlibatan pihak berwenang sebelum implementasi.</td>
+<td>Merumuskan poin kesepahaman mengenai fungsi dashboard, transparansi informasi, dan batas kewenangan. Saya juga membedakan hal yang sudah menjadi dasar rancangan dan hal yang masih membutuhkan validasi, kemudian menyusun tindak lanjut yang relevan.</td>
 </tr>
 </tbody>
 </table>
 <p><strong>Total Skor: 20/20 — Exemplary (Sangat Unggul).</strong></p>
 <p><strong>Kesimpulan:</strong></p>
-<p>Melalui tugas Interest Pitch ini, saya mengembangkan kemampuan untuk menyampaikan solusi berdasarkan kebutuhan target, bukan hanya berdasarkan fitur yang ingin ditawarkan. Saya belajar bahwa pitch yang persuasif perlu menjelaskan hubungan antara masalah, mekanisme solusi, dan manfaat secara konkret.</p>
-<p>Perubahan dari V1.0 ke V2.0 juga menunjukkan bahwa kualitas solusi perlu dinilai dari kemampuannya menjawab hidden concern. Penambahan sumber informasi, waktu pembaruan, dan batas fungsi membuat dashboard lebih transparan serta mengurangi risiko kesalahpahaman. Ke depannya, saya akan melanjutkan pengembangan berdasarkan validasi operasional agar solusi tidak hanya mudah dipahami, tetapi juga sesuai dengan kebutuhan dan prosedur kampus.</p>
+<p>Melalui tugas Interest Pitch ini, saya mengembangkan kemampuan menyampaikan solusi berdasarkan kebutuhan target dan merespons keberatan secara konstruktif. Saya belajar bahwa pitch yang persuasif bukan hanya menjelaskan manfaat, tetapi juga menunjukkan bahwa solusi dapat menanggapi kekhawatiran target.</p>
+<p>Perubahan V1.0 menjadi V2.0 memperlihatkan bagaimana masukan dapat diterjemahkan menjadi perbaikan konkret. Penambahan sumber informasi, waktu pembaruan, status verifikasi, dan batas fungsi membuat rancangan lebih transparan serta mengurangi risiko kesalahpahaman.</p>
+<p>Ke depannya, saya akan melanjutkan pengembangan berdasarkan validasi operasional agar solusi tidak hanya mudah dipahami, tetapi juga sesuai dengan kebutuhan dan prosedur kampus.</p>
 
 
 </section>
