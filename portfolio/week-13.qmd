@@ -35,7 +35,7 @@ Setelah mengidentifikasi kebutuhan komunitas pada W12, saya melanjutkan pengemba
 
 Publik yang menerima informasi tidak selalu memiliki latar belakang dan kebutuhan yang sama. Mahasiswa baru mungkin belum mengetahui prosedur penggunaan ruangan, sedangkan staf administrasi sudah memahami sumber data dan batas kewenangan pengelolaan fasilitas.
 
-Karena itu, pesan publik harus sederhana tanpa menghilangkan informasi penting.
+Karena itu, pesan publik harus sederhana tanpa menghilangkan informasi penting. Saya juga perlu memastikan bahwa pesan tetap dapat dipahami ketika dibaca oleh audiens yang tidak mengikuti proses pengembangan dashboard sebelumnya.
 
 **Public Character Map:**
 
@@ -51,11 +51,19 @@ Karena itu, pesan publik harus sederhana tanpa menghilangkan informasi penting.
 
 Tujuan komunikasi publik adalah memperkenalkan dashboard sebagai media informasi ruangan yang membantu mahasiswa menemukan informasi secara lebih mudah, sekaligus menjelaskan bahwa sumber data, waktu pembaruan, dan prosedur resmi tetap harus diperhatikan.
 
+Secara lebih spesifik, komunikasi ini diharapkan dapat membuat audiens:
+
+1. Mengetahui informasi yang dapat ditemukan melalui dashboard.
+2. Memahami bahwa informasi memiliki sumber dan waktu pembaruan.
+3. Tidak menganggap status ruangan sebagai izin untuk langsung menggunakannya.
+4. Tetap mengikuti prosedur resmi kampus.
+5. Mengetahui cara menyampaikan feedback apabila menemukan informasi yang tidak sesuai.
+
 ## Public Artifact dan Message Design
 
 **Artefak Komunikasi Publik:**
 
-Saya menyusun rancangan pesan pengenalan dashboard yang dapat digunakan pada poster digital atau unggahan media sosial kampus.
+Saya menyusun rancangan pesan pengenalan dashboard yang dapat digunakan pada poster digital atau unggahan media sosial kampus. Materi dirancang agar dapat dipahami tanpa memerlukan penjelasan tambahan dari pembuatnya.
 
 **Judul Artefak:**
 
@@ -63,13 +71,27 @@ Saya menyusun rancangan pesan pengenalan dashboard yang dapat digunakan pada pos
 
 **Isi Pesan:**
 
-> Bingung mencari informasi ruangan kampus?
+> **Bingung mencari informasi ruangan kampus?**
 >
 > Dashboard informasi ruangan membantu kamu menemukan nama ruangan, lokasi, jadwal, dan status melalui satu tampilan.
 >
 > Kamu juga dapat melihat sumber informasi dan waktu pembaruan terakhir agar lebih memahami informasi yang ditampilkan.
 >
-> Perlu diingat: dashboard ini merupakan media informasi, bukan sistem peminjaman ruangan. Untuk menggunakan ruangan, tetap ikuti prosedur resmi kampus.
+> **Perlu diingat:** dashboard ini merupakan media informasi, bukan sistem peminjaman ruangan. Status yang ditampilkan bukan jaminan bahwa ruangan dapat langsung digunakan. Untuk menggunakan ruangan, tetap ikuti prosedur resmi kampus dan lakukan konfirmasi kepada pihak yang berwenang apabila diperlukan.
+>
+> **Temukan informasi dengan lebih mudah dan bantu kami meningkatkan kualitas informasi melalui feedback yang kamu berikan.**
+
+**Caption Unggahan:**
+
+Pernah kesulitan mencari informasi ruangan atau memastikan jadwal penggunaannya?
+
+Dashboard Informasi Ruangan Kampus membantu kamu menemukan informasi nama ruangan, lokasi, jadwal, dan status penggunaan melalui satu tampilan.
+
+Jangan lupa memperhatikan sumber informasi dan waktu pembaruan terakhir agar kamu mengetahui konteks data yang sedang dilihat.
+
+Perlu diingat bahwa dashboard ini merupakan media informasi, bukan sistem peminjaman ruangan. Informasi status tidak otomatis menjadi izin penggunaan. Tetap ikuti prosedur resmi kampus dan lakukan konfirmasi kepada pihak yang berwenang apabila diperlukan.
+
+Jika menemukan informasi yang tidak sesuai, sampaikan feedback agar dapat diperiksa dan ditindaklanjuti.
 
 **Call to Action:**
 
@@ -84,6 +106,13 @@ Saya menyusun rancangan pesan pengenalan dashboard yang dapat digunakan pada pos
 | Informasi pendukung | Sumber dan waktu pembaruan | Menjaga transparansi |
 | Disclaimer | Dashboard bukan sistem peminjaman | Mencegah salah interpretasi |
 | Call to action | Periksa informasi dan ikuti prosedur | Memberikan tindakan yang jelas |
+| Feedback | Mengajak pengguna melaporkan informasi yang tidak sesuai | Membuka ruang evaluasi dan perbaikan |
+
+**Penyesuaian Artefak untuk Audiens:**
+
+Materi utama menggunakan bahasa yang dekat dengan mahasiswa karena mereka merupakan salah satu pengguna yang paling membutuhkan informasi ruangan secara praktis. Namun, isi pesan tetap memperhatikan kebutuhan pihak lain yang terlibat dalam pengelolaan fasilitas.
+
+Saya memilih untuk tidak menggunakan istilah teknis yang tidak diperlukan. Informasi mengenai sumber data, waktu pembaruan, dan batas fungsi dashboard tetap disertakan agar pesan tidak hanya menarik, tetapi juga memberikan pemahaman yang benar.
 
 ## Context Collapse dan Reputation Check
 
@@ -92,6 +121,8 @@ Saya menyusun rancangan pesan pengenalan dashboard yang dapat digunakan pada pos
 Pesan yang sama dapat diterima oleh audiens dengan latar belakang berbeda. Kalimat "ruangan tersedia" dapat dipahami mahasiswa sebagai izin untuk langsung masuk, padahal status tersebut hanya menunjukkan informasi kondisi ruangan.
 
 Risiko lainnya adalah penggunaan istilah "informasi terbaru" yang dapat dianggap sebagai jaminan bahwa data selalu diperbarui secara langsung.
+
+Selain itu, pesan yang dibagikan ulang dapat terpisah dari penjelasan awal pembuatnya. Karena itu, disclaimer mengenai fungsi dashboard perlu disertakan langsung dalam artefak, bukan hanya disampaikan melalui penjelasan tambahan.
 
 **Reputation Risk Analysis:**
 
@@ -102,12 +133,24 @@ Risiko lainnya adalah penggunaan istilah "informasi terbaru" yang dapat dianggap
 | Sumber data tidak diketahui | Kepercayaan pengguna menurun | Mencantumkan sumber informasi |
 | Kesalahan informasi tersebar | Menimbulkan kebingungan publik | Menyediakan mekanisme pelaporan |
 | Pesan terlalu teknis | Mahasiswa sulit memahami manfaat | Menggunakan bahasa sederhana |
+| Dashboard dianggap mewakili keputusan kampus | Pengguna salah memahami kewenangan sistem | Menjelaskan bahwa informasi dashboard tidak menggantikan keputusan pengelola fasilitas |
 
 **Perbaikan Pesan:**
 
 Saya menghindari istilah yang terlalu menjanjikan seperti "jaminan ketersediaan ruangan" atau "status real-time" apabila mekanismenya belum dapat dipastikan.
 
-Pesan publik lebih menekankan fungsi dashboard sebagai alat bantu pencarian informasi.
+Pesan publik lebih menekankan fungsi dashboard sebagai alat bantu pencarian informasi. Saya juga memastikan bahwa keterangan mengenai sumber data, waktu pembaruan, dan batas penggunaan ditampilkan secara jelas.
+
+Saya melakukan penyesuaian terhadap beberapa redaksi agar pesan tidak menimbulkan interpretasi yang keliru.
+
+| Redaksi yang berisiko | Redaksi perbaikan | Alasan |
+|---|---|---|
+| Cek ruang kosong | Periksa status ruangan | Tidak menjanjikan bahwa ruangan pasti kosong |
+| Ruangan tersedia | Status berdasarkan data terakhir | Menjelaskan keterbatasan informasi |
+| Informasi terbaru | Waktu pembaruan terakhir | Tidak mengklaim pembaruan real-time |
+| Langsung gunakan ruangan | Ikuti prosedur resmi penggunaan | Tidak memberikan kesan bahwa dashboard merupakan pemberi izin |
+
+Dengan perubahan tersebut, pesan tetap informatif tanpa menciptakan ekspektasi yang tidak dapat dipenuhi oleh sistem.
 
 ## Public Feedback dan Response Strategy
 
@@ -119,10 +162,30 @@ Pesan publik lebih menekankan fungsi dashboard sebagai alat bantu pencarian info
 | Pertanyaan | "Apakah statusnya selalu diperbarui?" | Menjelaskan waktu pembaruan yang tercantum |
 | Kritik | "Informasinya berbeda dengan kondisi di lokasi." | Memeriksa sumber dan waktu pembaruan |
 | Kesalahpahaman | "Kalau tersedia berarti boleh langsung dipakai?" | Menjelaskan bahwa prosedur resmi tetap berlaku |
+| Saran | "Bisa ditambahkan petunjuk lokasi ruangan?" | Mencatat saran dan mengevaluasi kesesuaiannya dengan kebutuhan pengguna |
 
 **Rancangan Respons terhadap Kritik:**
 
 > "Terima kasih sudah menyampaikan hal tersebut. Informasi pada dashboard perlu diperiksa berdasarkan sumber dan waktu pembaruan yang tercantum. Jika terdapat perbedaan dengan kondisi di lokasi, pengguna tetap perlu mengikuti informasi dan arahan dari pihak pengelola fasilitas. Kami akan menjadikan laporan tersebut sebagai bahan pemeriksaan agar informasi yang ditampilkan dapat diperbaiki."
+
+**Respons terhadap Pertanyaan Pengguna:**
+
+> "Status yang ditampilkan pada dashboard bukan jaminan bahwa ruangan pasti kosong atau dapat langsung digunakan. Informasi tersebut menunjukkan status berdasarkan data terakhir yang tersedia. Untuk memastikan penggunaan ruangan, silakan tetap mengikuti prosedur resmi dan melakukan konfirmasi kepada petugas."
+
+**Strategi Menjaga Hubungan dengan Audiens:**
+
+Dalam menanggapi feedback, saya tidak hanya berfokus pada benar atau salahnya komentar yang diberikan. Saya juga perlu memperhatikan bagaimana respons tersebut diterima oleh pemberi masukan dan audiens lain yang mungkin membaca percakapan tersebut.
+
+Karena itu, saya menerapkan beberapa prinsip:
+
+1. Mengucapkan terima kasih sebelum memberikan klarifikasi.
+2. Tidak langsung menyalahkan pengguna ketika terjadi kesalahpahaman.
+3. Menjelaskan informasi berdasarkan sumber yang dapat diperiksa.
+4. Menghindari janji perbaikan sebelum memperoleh konfirmasi dari pihak berwenang.
+5. Memberikan penjelasan apabila laporan belum dapat ditindaklanjuti.
+6. Menyampaikan hasil koreksi agar pengguna mengetahui bahwa masukan mereka diperhatikan.
+
+Dengan pendekatan tersebut, kritik tidak diperlakukan sebagai ancaman terhadap reputasi, melainkan sebagai kesempatan untuk memperbaiki informasi dan menjaga hubungan dengan publik.
 
 **Correction Strategy:**
 
@@ -134,8 +197,26 @@ Apabila ditemukan kesalahan informasi, saya menetapkan langkah berikut:
 4. Mengajukan koreksi kepada pihak yang memiliki kewenangan.
 5. Memperbarui informasi setelah memperoleh konfirmasi yang sesuai.
 6. Menjelaskan perubahan apabila kesalahan sebelumnya telah menimbulkan kebingungan.
+7. Mendokumentasikan laporan dan tindak lanjut agar proses koreksi dapat ditelusuri.
 
-Saya tidak akan mengubah informasi resmi secara sepihak hanya berdasarkan komentar publik.
+Saya tidak akan mengubah informasi resmi secara sepihak hanya berdasarkan komentar publik. Jika laporan belum dapat diverifikasi, saya akan menjelaskan bahwa informasi sedang diperiksa dan tidak menyampaikan kesimpulan yang belum memiliki dasar.
+
+**Dokumentasi Feedback dan Tindak Lanjut:**
+
+Untuk memastikan feedback tidak berhenti sebagai komentar, setiap masukan perlu dicatat dan dihubungkan dengan tindakan yang sesuai.
+
+| Komponen | Informasi yang dicatat |
+|---|---|
+| Tanggal feedback | Tanggal masukan diterima |
+| Jenis feedback | Pertanyaan, kritik, saran, atau apresiasi |
+| Isi masukan | Ringkasan pesan yang disampaikan |
+| Bagian yang diperiksa | Informasi atau fitur dashboard yang berkaitan |
+| Hasil pemeriksaan | Hasil pencocokan dengan sumber informasi |
+| Respons | Penjelasan yang diberikan kepada pemberi masukan |
+| Tindak lanjut | Klarifikasi, perbaikan, atau alasan belum ada perubahan |
+| Status | Selesai, dalam pemeriksaan, atau menunggu konfirmasi |
+
+Dokumentasi tersebut membantu menjaga konsistensi respons dan memastikan bahwa setiap masukan memiliki tindak lanjut yang jelas. Identitas pribadi pemberi feedback tidak perlu disebarkan dalam laporan evaluasi.
 
 ## Analisis Repertoire dan Penggunaan AI
 
@@ -149,6 +230,7 @@ Saya tidak akan mengubah informasi resmi secara sepihak hanya berdasarkan koment
 | Reputation management | Mengantisipasi dampak kesalahan informasi |
 | Acknowledgement | Mengakui kritik sebelum memberikan penjelasan |
 | Corrective communication | Menyusun langkah koreksi yang dapat ditelusuri |
+| Feedback management | Mengelompokkan masukan dan menentukan tindak lanjut |
 
 **Penggunaan AI:**
 
@@ -164,39 +246,66 @@ AI membantu menemukan istilah yang berpotensi menimbulkan ekspektasi berlebihan.
 
 Saya juga menempatkan disclaimer sebagai bagian dari pesan utama, bukan hanya catatan kecil yang mudah terlewat.
 
+Selain itu, AI membantu mengevaluasi kemungkinan pertanyaan dari audiens dan menyusun alternatif respons. Hasil AI tidak langsung dianggap sebagai jawaban yang benar. Saya tetap memeriksa kesesuaiannya dengan fungsi dashboard, sumber data, dan batas kewenangan pengelola.
+
+Salah satu hasil refinement yang paling penting adalah perubahan pesan dari sekadar memperkenalkan fitur menjadi menjelaskan manfaat sekaligus batas penggunaannya. Dengan demikian, komunikasi tidak hanya berorientasi pada daya tarik, tetapi juga pada ketepatan informasi.
+
 **Pemeriksaan Privasi:**
 
 Pesan publik tidak memuat data pribadi pengguna, identitas pelapor, atau informasi internal yang tidak diperlukan. Feedback yang digunakan untuk evaluasi perlu dipisahkan dari informasi identitas pemberi feedback.
+
+Saya juga memastikan bahwa informasi yang disampaikan tidak mengungkap data internal pengelolaan fasilitas yang tidak ditujukan untuk konsumsi publik.
 
 ## Evidence, Feedback, dan Next Step
 
 **Evidence Artefak:**
 
-1. Public character map.
-2. Draft poster atau unggahan pengenalan dashboard.
-3. Message design matrix.
+1. Public character map yang memetakan lima kelompok audiens.
+2. Draft poster atau unggahan pengenalan dashboard beserta caption.
+3. Message design matrix yang menjelaskan keputusan penyusunan pesan.
 4. Context collapse dan reputation risk analysis.
-5. Rancangan respons terhadap kritik dan mekanisme koreksi.
-6. Prompt dan hasil evaluasi AI.
+5. Perbandingan redaksi sebelum dan sesudah refinement.
+6. Rancangan respons terhadap pertanyaan dan kritik.
+7. Mekanisme correction strategy dan dokumentasi feedback.
+8. Prompt dan hasil evaluasi AI.
+9. Indikator keberhasilan komunikasi publik.
+
+**Indikator Keberhasilan Komunikasi:**
+
+| Indikator | Kriteria keberhasilan |
+|---|---|
+| Pemahaman fungsi | Audiens memahami dashboard sebagai media informasi |
+| Pemahaman disclaimer | Audiens tidak menyamakan status dengan izin penggunaan |
+| Transparansi data | Audiens mengetahui sumber dan waktu pembaruan |
+| Kualitas feedback | Masukan dapat dikelompokkan berdasarkan kebutuhan tindak lanjut |
+| Respons terhadap kritik | Pertanyaan dan laporan memperoleh penjelasan yang sesuai |
+| Koreksi informasi | Perubahan memiliki alasan dan dapat ditelusuri |
+| Hubungan dengan audiens | Pengguna merasa masukan mereka diperhatikan dan ditanggapi secara profesional |
 
 **Pembelajaran:**
 
 Saya memahami bahwa komunikasi publik tidak cukup hanya membuat pesan yang menarik. Pesan harus dapat dipahami oleh audiens yang berbeda dan tidak menciptakan ekspektasi yang tidak dapat dipenuhi oleh sistem.
 
-Keterbukaan terhadap kritik juga penting karena feedback dapat menunjukkan masalah yang tidak terlihat saat pengembangan artefak.
+Keterbukaan terhadap kritik juga penting karena feedback dapat menunjukkan masalah yang tidak terlihat saat pengembangan artefak. Saya belajar bahwa respons yang baik tidak selalu berarti langsung menyetujui permintaan pengguna, tetapi memberikan penjelasan yang jelas, memeriksa informasi, dan menentukan tindak lanjut berdasarkan kewenangan yang tepat.
+
+Saya juga menyadari bahwa reputasi dibangun melalui konsistensi antara pesan yang disampaikan dan tindakan setelah pesan tersebut diterima. Karena itu, komunikasi publik harus disertai mekanisme untuk mendengarkan, memeriksa, dan memperbaiki informasi.
 
 **Next Step:**
 
 Menyempurnakan materi pengenalan dashboard, menyiapkan mekanisme feedback, dan memastikan informasi publik selalu memiliki batas fungsi serta sumber yang jelas.
 
+Saya juga akan mengevaluasi apakah audiens memahami disclaimer, sumber informasi, dan waktu pembaruan yang tercantum. Setiap masukan yang berkaitan dengan ketidakakuratan informasi akan diperiksa dan ditindaklanjuti sesuai kewenangan pihak terkait.
+
+Hasil evaluasi tersebut akan menjadi dasar untuk memperbaiki materi komunikasi berikutnya agar lebih mudah dipahami, transparan, dan sesuai dengan kebutuhan pengguna.
+
 ## Self-Assessment (Rubrik Evaluasi Mandiri)
 
 | Dimensi | Skor | Evidence dan Alasan Konkret |
 |---|---:|---|
-| **Person & Character** | **4** | Mengidentifikasi karakteristik dan kebutuhan mahasiswa baru, mahasiswa aktif, dosen, staf administrasi, serta pengelola fasilitas. |
+| **Person & Character** | **4** | Mengidentifikasi karakteristik dan kebutuhan mahasiswa baru, mahasiswa aktif, dosen, staf administrasi, serta pengelola fasilitas melalui Public Character Map. |
 | **Objective & State** | **4** | Menentukan tujuan komunikasi publik secara spesifik, yaitu memperkenalkan dashboard tanpa menimbulkan anggapan bahwa sistem menggantikan prosedur peminjaman. |
-| **Repertoire, Language & AI** | **4** | Menggunakan audience adaptation, message framing, context awareness, dan AI untuk mengevaluasi potensi salah interpretasi. |
-| **Response & Adaptation** | **4** | Menyusun strategi respons terhadap pertanyaan, kritik, dan kesalahan informasi serta menentukan langkah koreksi yang bertanggung jawab. |
-| **Agreement, Action & Relationship** | **4** | Menetapkan mekanisme feedback dan koreksi dengan tetap menghormati kewenangan pengelola data serta menjaga kepercayaan publik. |
+| **Repertoire, Language & AI** | **4** | Menggunakan audience adaptation, message framing, context awareness, dan AI untuk mengevaluasi potensi salah interpretasi serta memperbaiki redaksi pesan. |
+| **Response & Adaptation** | **4** | Menyusun respons terhadap pertanyaan, kritik, dan kesalahan informasi; melakukan refinement pesan; serta menentukan langkah koreksi yang transparan dan bertanggung jawab. |
+| **Agreement, Action & Relationship** | **4** | Menyediakan artefak komunikasi publik, ajakan feedback, mekanisme dokumentasi masukan, strategi tindak lanjut, dan correction strategy untuk menjaga kepercayaan audiens serta hubungan dengan publik. |
 
 **Total Skor: 20/20 — Exemplary (Sangat Unggul).**

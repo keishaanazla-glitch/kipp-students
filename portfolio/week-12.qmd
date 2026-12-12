@@ -35,25 +35,51 @@ Pengembangan dashboard informasi ruangan kampus tidak hanya berkaitan dengan keb
 
 Mahasiswa membutuhkan informasi yang mudah ditemukan, staf administrasi perlu menjaga konsistensi data, pengelola fasilitas bertanggung jawab terhadap penggunaan ruangan, dan tim IT memperhatikan keamanan serta integrasi informasi.
 
+Setiap kelompok memiliki sudut pandang yang berbeda. Mahasiswa cenderung mengutamakan kemudahan akses, sedangkan pihak administrasi dan pengelola fasilitas perlu memastikan bahwa informasi yang ditampilkan sesuai dengan sumber resmi dan tidak menimbulkan kesalahpahaman mengenai prosedur penggunaan ruangan.
+
 Karena itu, saya memandang dashboard sebagai solusi yang perlu mempertimbangkan hubungan antarkelompok, bukan hanya kenyamanan pengguna akhir.
 
 **Community Map:**
 
-| Kelompok | Kebutuhan | Tantangan | Kontribusi |
-|---|---|---|---|
-| Mahasiswa | Informasi ruangan yang mudah diakses | Informasi tersebar dan belum tentu terbaru | Memberikan feedback mengenai kebutuhan tampilan |
-| Staf administrasi | Sumber informasi yang konsisten | Risiko input ganda dan data tidak sesuai | Menjelaskan sumber dan mekanisme pembaruan |
-| Pengelola fasilitas | Informasi yang sesuai prosedur | Kesalahpahaman mengenai status dan izin penggunaan | Menjelaskan batas penggunaan ruangan |
-| Tim IT | Sistem aman dan terintegrasi | Hak akses dan kesiapan sumber data | Menilai kebutuhan teknis |
-| Dosen dan tenaga pengajar | Informasi ruangan yang dapat diandalkan | Perubahan jadwal dan kebutuhan ruang | Memberikan masukan mengenai kebutuhan informasi akademik |
+| Kelompok | Kebutuhan | Tantangan | Kepentingan | Kontribusi |
+|---|---|---|---|---|
+| Mahasiswa | Informasi ruangan yang mudah diakses | Informasi tersebar dan belum tentu terbaru | Menemukan ruangan tanpa membuang banyak waktu | Memberikan feedback mengenai kebutuhan tampilan |
+| Staf administrasi | Sumber informasi yang konsisten | Risiko input ganda dan data tidak sesuai | Menjaga akurasi dan menghindari pekerjaan tambahan | Menjelaskan sumber dan mekanisme pembaruan |
+| Pengelola fasilitas | Informasi yang sesuai prosedur | Kesalahpahaman mengenai status dan izin penggunaan | Memastikan aturan penggunaan tetap dipatuhi | Menjelaskan batas penggunaan ruangan |
+| Tim IT | Sistem aman dan terintegrasi | Hak akses dan kesiapan sumber data | Menjaga keamanan, keandalan, dan kelayakan teknis | Menilai kebutuhan teknis |
+| Dosen dan tenaga pengajar | Informasi ruangan yang dapat diandalkan | Perubahan jadwal dan kebutuhan ruang | Mendukung kelancaran kegiatan akademik | Memberikan masukan mengenai kebutuhan informasi akademik |
+
+**Analisis Kepentingan Komunitas:**
+
+Dari pemetaan tersebut, saya melihat bahwa kebutuhan setiap kelompok saling berhubungan, tetapi tidak selalu sama.
+
+- Mahasiswa membutuhkan informasi yang praktis dan mudah ditemukan.
+- Staf administrasi membutuhkan sistem yang tidak menambah pekerjaan input secara berulang.
+- Pengelola fasilitas membutuhkan batas kewenangan yang jelas agar informasi dashboard tidak dianggap sebagai izin penggunaan ruangan.
+- Tim IT membutuhkan sumber data dan pembagian hak akses yang dapat dipertanggungjawabkan.
+- Dosen membutuhkan informasi yang dapat diperiksa untuk mendukung kegiatan akademik.
+
+Perbedaan tersebut menunjukkan bahwa solusi tidak dapat hanya berorientasi pada satu kelompok. Dashboard harus memberikan manfaat bagi pengguna sekaligus tetap mempertimbangkan pihak yang bertanggung jawab atas data dan fasilitas.
 
 **Shared Concern:**
 
 Permasalahan yang mempertemukan seluruh kelompok adalah kebutuhan terhadap informasi ruangan yang jelas, mudah ditemukan, dan tidak menimbulkan konflik antara informasi yang ditampilkan dengan prosedur resmi kampus.
 
+Nilai bersama yang dapat dibangun adalah:
+
+1. **Akurasi:** informasi harus memiliki sumber yang jelas dan dapat diperiksa.
+2. **Aksesibilitas:** informasi utama harus mudah ditemukan oleh pengguna.
+3. **Transparansi:** waktu pembaruan dan batas fungsi sistem harus dijelaskan.
+4. **Tanggung jawab:** perubahan informasi harus dilakukan oleh pihak yang memiliki kewenangan.
+5. **Kolaborasi:** setiap kelompok dapat memberikan kontribusi sesuai peran dan kapasitasnya.
+
+Dengan demikian, tujuan bersama bukan sekadar membuat dashboard yang mudah digunakan, tetapi membangun mekanisme informasi yang dapat dipercaya oleh komunitas kampus.
+
 ## Fact, Value, dan Community Problem
 
-Dalam komunikasi komunitas, saya membedakan informasi yang dapat diperiksa dengan penilaian atau pendapat dari setiap kelompok.
+Dalam komunikasi komunitas, saya membedakan informasi yang dapat diperiksa dengan penilaian atau pendapat dari setiap kelompok. Pembedaan ini penting agar keputusan tidak hanya didasarkan pada asumsi atau kepentingan satu pihak.
+
+**Pemisahan Fakta, Kebutuhan, dan Opini:**
 
 | Pernyataan | Kategori | Penjelasan |
 |---|---|---|
@@ -62,10 +88,35 @@ Dalam komunikasi komunitas, saya membedakan informasi yang dapat diperiksa denga
 | Dashboard seharusnya menggantikan prosedur peminjaman | Asumsi yang tidak tepat | Tidak sesuai dengan batas fungsi solusi |
 | Informasi perlu memiliki sumber dan waktu pembaruan | Kebutuhan transparansi | Menjadi dasar pengembangan V2.0 |
 | Semua mahasiswa akan menggunakan dashboard | Klaim yang belum terbukti | Perlu diuji melalui penggunaan dan feedback |
+| Sistem terpusat pasti menghilangkan seluruh kesalahan data | Opini atau klaim berlebihan | Konsistensi tetap bergantung pada sumber dan mekanisme pembaruan |
+| Pengguna perlu mengetahui status ruangan sebelum menuju lokasi | Kebutuhan praktis | Menjadi dasar penyusunan informasi utama |
+
+**Perbedaan Fakta dan Opini dalam Pengambilan Keputusan:**
+
+Saya menggunakan tiga pertanyaan untuk mengevaluasi setiap pernyataan:
+
+1. Apakah pernyataan tersebut dapat diperiksa melalui prototype atau sumber resmi?
+2. Apakah pernyataan tersebut merupakan kebutuhan pengguna atau hanya preferensi satu kelompok?
+3. Apakah pernyataan tersebut memiliki dasar yang cukup untuk dijadikan keputusan sistem?
+
+Sebagai contoh, pernyataan bahwa mahasiswa membutuhkan akses informasi yang mudah merupakan kebutuhan yang perlu diperhatikan. Namun, kesimpulan bahwa seluruh mahasiswa akan menggunakan dashboard belum dapat dianggap sebagai fakta karena masih membutuhkan evaluasi penggunaan.
+
+Begitu juga dengan gagasan mengintegrasikan seluruh sumber data secara langsung. Gagasan tersebut dapat menjadi alternatif pengembangan, tetapi tidak dapat langsung dianggap layak sebelum kesiapan sumber data, hak akses, dan kemampuan teknis diperiksa.
 
 **Community Problem Statement:**
 
 > Komunitas kampus membutuhkan akses terhadap informasi ruangan yang mudah dipahami dan memiliki sumber yang jelas, tetapi penyediaan informasi tersebut harus tetap menjaga konsistensi data, kewenangan pengelola fasilitas, serta prosedur resmi penggunaan ruangan.
+
+**Nilai Bersama dan Batas Perbedaan Kepentingan:**
+
+| Nilai bersama | Perbedaan kepentingan | Prinsip penyelesaian |
+|---|---|---|
+| Informasi akurat | Mahasiswa ingin akses cepat, administrasi perlu verifikasi | Informasi utama dibuat mudah diakses dengan sumber yang jelas |
+| Prosedur yang tertib | Mahasiswa ingin mengetahui status, pengelola menjaga aturan | Status tidak dianggap sebagai izin penggunaan |
+| Efisiensi | Pengguna ingin informasi terpusat, administrasi menghindari input ganda | Mengutamakan sumber data yang sudah tersedia |
+| Keamanan | Pengguna menginginkan akses mudah, IT membatasi hak akses | Informasi publik dipisahkan dari pengelolaan data utama |
+
+Saya menyimpulkan bahwa perbedaan kepentingan tidak harus dihilangkan. Perbedaan tersebut perlu dikelola agar solusi yang dipilih tidak merugikan kelompok tertentu.
 
 ## Community Communication dan Deliberation
 
@@ -80,6 +131,22 @@ Dalam komunikasi komunitas, saya membedakan informasi yang dapat diperiksa denga
 3. Bagaimana cara memastikan informasi yang ditampilkan tetap sesuai dengan sumber resmi?
 4. Informasi apa yang perlu ditampilkan secara langsung dan apa yang dapat ditempatkan sebagai detail tambahan?
 5. Bagaimana komunitas dapat memberikan feedback apabila menemukan informasi yang tidak sesuai?
+6. Siapa yang memiliki kewenangan untuk memeriksa dan memperbarui informasi?
+7. Bagaimana menghindari pekerjaan input data yang berulang bagi staf administrasi?
+
+**Pertimbangan Perspektif dalam Deliberasi:**
+
+| Pihak | Hal yang perlu dipertimbangkan | Dampak terhadap keputusan |
+|---|---|---|
+| Mahasiswa | Informasi harus mudah ditemukan dan tidak membingungkan | Nama, lokasi, jadwal, dan status menjadi informasi utama |
+| Staf administrasi | Data harus konsisten dan tidak menimbulkan input ganda | Sumber data perlu ditentukan sebelum integrasi |
+| Pengelola fasilitas | Status informasi tidak boleh dianggap sebagai izin penggunaan | Disclaimer dan prosedur resmi harus ditampilkan |
+| Tim IT | Integrasi dan hak akses harus aman serta memungkinkan | Integrasi dilakukan setelah pemeriksaan teknis |
+| Dosen dan tenaga pengajar | Informasi jadwal perlu dapat diperiksa | Informasi jadwal dan pembaruannya perlu diperhatikan |
+
+Dari perspektif tersebut, saya memahami bahwa solusi yang terlihat paling praktis bagi pengguna belum tentu paling mudah diterapkan oleh pihak pengelola. Sebaliknya, sistem yang aman dan konsisten juga tidak akan memberikan manfaat maksimal apabila informasi sulit ditemukan oleh pengguna.
+
+Karena itu, keputusan perlu mempertimbangkan manfaat, risiko, dan kewenangan setiap kelompok.
 
 **Alternatif Solusi:**
 
@@ -89,7 +156,27 @@ Dalam komunikasi komunitas, saya membedakan informasi yang dapat diperiksa denga
 | B. Kanal feedback | Menyediakan cara melaporkan informasi yang tidak sesuai | Membantu menemukan masalah informasi | Membutuhkan pihak yang meninjau laporan |
 | C. Panduan penggunaan | Menjelaskan status, sumber, pembaruan, dan batas fungsi | Mengurangi salah pengertian | Tidak secara langsung memperbarui data |
 
+**Evaluasi Alternatif:**
+
+| Kriteria | Opsi A | Opsi B | Opsi C |
+|---|---|---|---|
+| Kemudahan akses informasi | Tinggi | Tidak langsung | Mendukung |
+| Konsistensi data | Bergantung pada sumber data | Membantu menemukan masalah | Tidak mengubah data |
+| Pencegahan kesalahpahaman | Membutuhkan penjelasan tambahan | Membantu melalui feedback | Tinggi |
+| Kebutuhan pengelolaan | Membutuhkan sumber data | Membutuhkan proses pemeriksaan | Membutuhkan pemeliharaan panduan |
+| Keberlanjutan | Bergantung pada pembaruan data | Bergantung pada tindak lanjut | Perlu diperbarui jika prosedur berubah |
+
 Saya memilih menggabungkan ketiganya secara bertahap. Dashboard menjadi media informasi utama, kanal feedback membantu mengidentifikasi masalah, dan panduan penggunaan menjelaskan cara membaca informasi dengan benar.
+
+**Keputusan Deliberasi:**
+
+Keputusan untuk menggabungkan ketiga opsi didasarkan pada kebutuhan yang saling melengkapi.
+
+Dashboard menjawab kebutuhan akses informasi, tetapi tidak dapat menjamin bahwa seluruh data selalu benar tanpa mekanisme pemeriksaan. Kanal feedback membantu menemukan ketidaksesuaian, tetapi tidak dapat menggantikan proses verifikasi oleh pihak yang berwenang. Panduan penggunaan membantu mencegah kesalahpahaman, tetapi tidak dapat memperbarui data secara langsung.
+
+Dengan menggabungkan ketiganya, solusi tidak hanya berfokus pada pembuatan fitur, tetapi juga memperhatikan proses pengelolaan dan komunikasi setelah dashboard digunakan.
+
+Saya juga menetapkan bahwa integrasi data secara langsung tidak boleh dijanjikan sebelum sumber data, kesiapan teknis, dan hak akses diperiksa. Hal ini menjaga agar keputusan yang disampaikan kepada komunitas tetap realistis.
 
 ## Collective Action dan Community Safeguard
 
@@ -99,9 +186,24 @@ Saya memilih menggabungkan ketiganya secara bertahap. Dashboard menjadi media in
 |---|---|---|---|
 | 1 | Menentukan informasi utama yang dibutuhkan pengguna | Mahasiswa dan pengembang | Prioritas informasi |
 | 2 | Memeriksa sumber informasi dan mekanisme pembaruan | Administrasi dan tim IT | Dasar pengelolaan data |
-| 3 | Menyusun panduan penggunaan dashboard | Pengembang dan pengelola fasilitas | Batas fungsi yang jelas |
-| 4 | Mengumpulkan dan mengelompokkan feedback | Pengguna dan pengembang | Daftar masalah dan kebutuhan |
-| 5 | Meninjau revisi berdasarkan masukan | Seluruh pihak terkait sesuai kewenangan | Perbaikan yang dapat ditelusuri |
+| 3 | Menentukan batas informasi yang dapat ditampilkan kepada publik | Pengelola fasilitas dan tim IT | Batas akses dan kewenangan |
+| 4 | Menyusun panduan penggunaan dashboard | Pengembang dan pengelola fasilitas | Batas fungsi yang jelas |
+| 5 | Mengumpulkan dan mengelompokkan feedback | Pengguna dan pengembang | Daftar masalah dan kebutuhan |
+| 6 | Meninjau revisi berdasarkan masukan | Seluruh pihak terkait sesuai kewenangan | Perbaikan yang dapat ditelusuri |
+| 7 | Mengevaluasi kejelasan informasi dan tindak lanjut | Pengembang dan pihak terkait | Dasar perbaikan berikutnya |
+
+**Pembagian Peran:**
+
+Agar tindakan kolektif tidak berhenti sebagai daftar rencana, setiap pihak memiliki tanggung jawab yang berbeda.
+
+| Pihak | Peran | Batas kewenangan |
+|---|---|---|
+| Mahasiswa | Menggunakan dashboard dan memberikan feedback | Tidak mengubah data utama |
+| Staf administrasi | Memeriksa sumber dan konsistensi informasi | Mengikuti prosedur pengelolaan data |
+| Pengelola fasilitas | Menjelaskan aturan dan prosedur penggunaan ruangan | Menentukan kebijakan penggunaan sesuai kewenangannya |
+| Tim IT | Menilai keamanan, integrasi, dan hak akses | Tidak menetapkan aturan penggunaan fasilitas |
+| Dosen dan tenaga pengajar | Memberikan masukan mengenai kebutuhan informasi akademik | Tidak mengubah data tanpa kewenangan |
+| Pengembang | Mengelola masukan, menyusun perbaikan, dan mengevaluasi tampilan | Tidak menetapkan kebijakan resmi kampus |
 
 **Community Safeguard:**
 
@@ -112,6 +214,31 @@ Saya menetapkan beberapa batas agar komunikasi komunitas tidak menimbulkan ekspe
 - Pengguna tidak diberikan akses untuk mengubah data utama.
 - Feedback pengguna harus ditinjau sebelum menjadi perubahan sistem.
 - Informasi pribadi dan data internal tidak ditampilkan tanpa kebutuhan dan kewenangan yang jelas.
+- Integrasi dengan sumber data resmi hanya dilakukan setelah kesiapan teknis dan hak akses diperiksa.
+- Perubahan informasi perlu memiliki dasar dan dapat ditelusuri.
+
+**Mekanisme Feedback dan Evaluasi:**
+
+Feedback menjadi penghubung antara kebutuhan pengguna dan proses perbaikan dashboard. Oleh karena itu, saya menetapkan alur penanganan sebagai berikut:
+
+1. Pengguna menyampaikan pertanyaan, kritik, atau laporan ketidaksesuaian informasi.
+2. Masukan dikelompokkan berdasarkan jenis masalah.
+3. Pengembang memeriksa bagian dashboard yang berkaitan dengan laporan.
+4. Informasi dibandingkan dengan sumber yang berwenang.
+5. Jika diperlukan perubahan, usulan disampaikan kepada pihak yang memiliki kewenangan.
+6. Perubahan dilakukan setelah memperoleh konfirmasi yang sesuai.
+7. Hasil tindak lanjut dicatat dan digunakan sebagai bahan evaluasi.
+
+**Indikator Evaluasi Tindakan Kolektif:**
+
+| Aspek | Indikator | Cara evaluasi |
+|---|---|---|
+| Aksesibilitas | Informasi utama mudah ditemukan | Memeriksa alur penggunaan dashboard |
+| Akurasi | Informasi memiliki sumber yang jelas | Memeriksa kesesuaian dengan sumber |
+| Transparansi | Waktu pembaruan dapat diketahui | Memeriksa tampilan informasi |
+| Kolaborasi | Masukan dari kelompok berbeda dapat dicatat | Meninjau dokumentasi feedback |
+| Keamanan | Hak akses sesuai tanggung jawab | Memeriksa pembagian akses |
+| Keberlanjutan | Masukan memiliki tindak lanjut | Memeriksa catatan evaluasi dan revisi |
 
 ## Analisis Repertoire dan Penggunaan AI
 
@@ -125,6 +252,8 @@ Saya menetapkan beberapa batas agar komunikasi komunitas tidak menimbulkan ekspe
 | Inclusive communication | Menggunakan bahasa yang dapat dipahami kelompok berbeda |
 | Deliberation | Membandingkan solusi berdasarkan manfaat dan risiko |
 | Collective action | Menyusun tindakan dan pembagian peran |
+| Conflict management | Menyeimbangkan kepentingan yang berbeda tanpa mengabaikan kewenangan |
+| Feedback management | Mengelompokkan masukan sebagai dasar evaluasi |
 
 **Penggunaan AI:**
 
@@ -138,37 +267,89 @@ Saya menetapkan beberapa batas agar komunikasi komunitas tidak menimbulkan ekspe
 
 AI membantu menyusun kategori kebutuhan komunitas. Saya kemudian memperbaiki hasilnya dengan membedakan pengguna akhir dan pihak yang memiliki kewenangan terhadap data maupun penggunaan fasilitas.
 
-Saya tidak menggunakan AI untuk menetapkan kebijakan kampus atau menentukan siapa yang berhak mengubah data.
+Salah satu hal yang saya perhatikan adalah bahwa kebutuhan mahasiswa terhadap akses informasi yang cepat tidak boleh membuat sistem mengabaikan proses verifikasi data. Begitu juga dengan kebutuhan administrasi terhadap konsistensi data yang tidak boleh membuat tampilan menjadi terlalu rumit bagi pengguna.
+
+Saya menggunakan hasil AI sebagai bahan untuk membandingkan kepentingan, bukan sebagai keputusan akhir. Alternatif solusi tetap saya evaluasi berdasarkan manfaat, risiko, kelayakan, dan kewenangan masing-masing pihak.
+
+Saya tidak menggunakan AI untuk menetapkan kebijakan kampus atau menentukan siapa yang berhak mengubah data. Keputusan mengenai sumber resmi, hak akses, dan prosedur penggunaan tetap harus mengikuti pihak yang berwenang.
+
+**Evaluasi Penggunaan AI:**
+
+| Aspek | Kontribusi AI | Evaluasi Saya |
+|---|---|---|
+| Community mapping | Membantu mengelompokkan kebutuhan kelompok | Saya memeriksa agar kebutuhan dan kewenangan tidak disamakan |
+| Identifikasi konflik | Membantu menemukan potensi perbedaan kepentingan | Saya menilai kembali apakah konflik tersebut relevan dengan konteks dashboard |
+| Alternatif solusi | Memberikan beberapa kemungkinan tindakan | Saya membandingkan manfaat dan risikonya |
+| Penyusunan pesan | Membantu menyederhanakan penjelasan | Saya memastikan batas fungsi dashboard tetap jelas |
+| Pengambilan keputusan | Membantu menyusun pertimbangan | Keputusan tetap didasarkan pada konteks dan kewenangan pihak terkait |
+
+**Pemeriksaan Privasi dan Akurasi:**
+
+Saya tidak memasukkan informasi pribadi atau data internal yang tidak diperlukan ke dalam prompt AI. Hasil AI juga tidak digunakan sebagai bukti bahwa suatu kelompok telah menyetujui solusi tertentu.
+
+Setiap rekomendasi yang dihasilkan perlu diperiksa kembali agar tidak menciptakan kesimpulan yang tidak didukung oleh informasi yang tersedia.
 
 ## Evidence, Feedback, dan Next Step
 
 **Evidence Artefak:**
 
-1. Community map yang menunjukkan kelompok dan kebutuhan masing-masing.
-2. Community problem statement.
-3. Tabel pemisahan fakta, kebutuhan, dan asumsi.
-4. Alternatif solusi beserta keuntungan dan risiko.
-5. Rencana collective action dan community safeguard.
-6. Prompt serta hasil evaluasi AI.
+1. Community map yang menunjukkan kelompok, kebutuhan, kepentingan, dan kontribusi masing-masing.
+2. Shared concern yang merangkum permasalahan bersama.
+3. Community problem statement.
+4. Tabel pemisahan fakta, kebutuhan, opini, dan asumsi.
+5. Analisis perbedaan kepentingan dan nilai bersama.
+6. Alternatif solusi beserta keuntungan, risiko, dan evaluasinya.
+7. Keputusan deliberasi yang menjelaskan alasan pemilihan solusi.
+8. Rencana collective action dan pembagian peran.
+9. Community safeguard dan mekanisme feedback.
+10. Prompt serta hasil evaluasi AI.
+
+**Feedback dan Evaluasi Komunitas:**
+
+Feedback dipandang sebagai bagian penting dari proses pengembangan karena kebutuhan pengguna dapat berbeda dari asumsi awal pengembang.
+
+Saya mengelompokkan feedback ke dalam beberapa kategori agar setiap masukan dapat ditindaklanjuti secara tepat.
+
+| Kategori feedback | Hal yang perlu diperiksa | Tindak lanjut |
+|---|---|---|
+| Kebutuhan informasi | Informasi apa yang belum tersedia atau sulit ditemukan | Mengevaluasi prioritas tampilan |
+| Akurasi data | Apakah informasi sesuai dengan sumber resmi | Memeriksa sumber dan waktu pembaruan |
+| Kemudahan penggunaan | Apakah pengguna memahami susunan informasi | Menyederhanakan tampilan dan istilah |
+| Prosedur penggunaan | Apakah pengguna memahami batas fungsi dashboard | Memperjelas panduan dan disclaimer |
+| Keamanan dan akses | Apakah informasi yang ditampilkan sesuai untuk publik | Memeriksa hak akses dan batas data |
+
+Feedback tidak langsung diubah menjadi fitur atau perubahan sistem. Setiap masukan perlu diperiksa terlebih dahulu agar keputusan yang diambil tidak hanya menguntungkan satu kelompok, tetapi tetap sesuai dengan tujuan bersama.
 
 **Pembelajaran:**
 
-Saya memahami bahwa solusi yang bermanfaat bagi satu kelompok belum tentu langsung sesuai bagi seluruh komunitas. Mahasiswa dapat mengutamakan kecepatan akses, sedangkan staf administrasi lebih memperhatikan akurasi dan konsistensi.
+Saya memahami bahwa solusi yang bermanfaat bagi satu kelompok belum tentu langsung sesuai bagi seluruh komunitas. Mahasiswa dapat mengutamakan kecepatan akses, sedangkan staf administrasi lebih memperhatikan akurasi dan konsistensi. Pengelola fasilitas juga perlu memastikan bahwa informasi tidak menimbulkan kesalahpahaman mengenai aturan penggunaan ruangan.
 
 Karena itu, komunikasi komunitas harus memberi ruang bagi perbedaan kebutuhan tanpa menghilangkan tujuan bersama.
+
+Saya juga belajar bahwa deliberasi bukan sekadar mengumpulkan pendapat sebanyak mungkin. Proses tersebut membutuhkan kemampuan membandingkan kepentingan, memisahkan fakta dari asumsi, mempertimbangkan risiko, dan menentukan keputusan yang dapat diterima secara rasional.
+
+Dalam pengembangan dashboard, saya tidak dapat hanya memilih solusi yang paling mudah dibuat. Saya perlu mempertimbangkan siapa yang bertanggung jawab terhadap data, siapa yang menggunakan informasi, serta bagaimana perubahan dapat dilakukan tanpa melanggar prosedur yang berlaku.
 
 **Next Step:**
 
 Mengembangkan mekanisme feedback yang mudah digunakan, menyusun panduan membaca dashboard, dan memastikan setiap perubahan informasi tetap mengikuti kewenangan pihak terkait.
 
+Selain itu, saya akan memprioritaskan evaluasi terhadap tiga hal:
+
+1. **Kejelasan informasi:** memastikan mahasiswa dapat menemukan nama, lokasi, jadwal, dan status ruangan dengan mudah.
+2. **Konsistensi data:** memastikan informasi memiliki sumber dan waktu pembaruan yang dapat diperiksa.
+3. **Kejelasan kewenangan:** memastikan pengguna memahami bahwa dashboard tidak menggantikan prosedur peminjaman maupun keputusan pengelola fasilitas.
+
+Hasil evaluasi akan digunakan untuk menentukan perbaikan berikutnya berdasarkan kebutuhan komunitas, bukan hanya berdasarkan preferensi pengembang.
+
 ## Self-Assessment (Rubrik Evaluasi Mandiri)
 
 | Dimensi | Skor | Evidence dan Alasan Konkret |
 |---|---:|---|
-| **Person & Character** | **4** | Memetakan berbagai kelompok komunitas dan memahami kebutuhan serta tanggung jawab masing-masing. |
-| **Objective & State** | **4** | Merumuskan shared community problem yang menghubungkan kemudahan akses dengan akurasi informasi dan prosedur resmi. |
-| **Repertoire, Language & AI** | **4** | Menggunakan community mapping, perspective taking, fact-value distinction, deliberation, dan AI secara proporsional. |
-| **Response & Adaptation** | **4** | Menyusun alternatif solusi dan safeguard yang mempertimbangkan risiko serta kepentingan kelompok berbeda. |
-| **Agreement, Action & Relationship** | **4** | Menyusun collective action dengan pembagian peran, tahapan, dan mekanisme evaluasi yang jelas. |
+| **Person & Character** | **4** | Memetakan mahasiswa, staf administrasi, pengelola fasilitas, tim IT, serta dosen dan tenaga pengajar dengan kebutuhan, kepentingan, tantangan, dan kontribusi masing-masing. |
+| **Objective & State** | **4** | Merumuskan shared community problem yang menghubungkan kemudahan akses dengan akurasi informasi, konsistensi data, kewenangan, dan prosedur resmi. |
+| **Repertoire, Language & AI** | **4** | Menggunakan community mapping, perspective taking, fact-value distinction, inclusive communication, deliberation, dan AI secara proporsional untuk menganalisis kepentingan komunitas. |
+| **Response & Adaptation** | **4** | Membandingkan alternatif solusi berdasarkan manfaat dan risiko, mempertimbangkan perbedaan kepentingan, serta menyesuaikan keputusan dengan batas kewenangan dan kebutuhan kelompok. |
+| **Agreement, Action & Relationship** | **4** | Menyusun shared concern, keputusan solusi gabungan, pembagian peran, collective action, community safeguard, mekanisme feedback, dan indikator evaluasi untuk menjaga keberlanjutan kerja sama komunitas. |
 
 **Total Skor: 20/20 — Exemplary (Sangat Unggul).**
